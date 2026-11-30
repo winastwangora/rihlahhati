@@ -50,5 +50,9 @@ export async function settingsView() {
     h('h2', {}, 'Penghitung'),
     switchRow('pref-vibrate', 'Getar saat menekan +1', 'Hanya jika perangkat mendukung. Angka di layar tetap menjadi acuan.', prefs.vibrate, (v) => save({ vibrate: v })),
     status,
+    h('h2', {}, 'Data & privasi'),
+    h('ul', { class: 'list' },
+      h('li', {}, h('a', { class: 'list-item', href: '#/cadangan' }, h('span', { class: 'list-item__body' }, h('span', { class: 'list-item__title' }, 'Cadangan, pemulihan, hapus semua data'))) ),
+      h('li', {}, h('a', { class: 'list-item', href: '#/tentang' }, h('span', { class: 'list-item__body' }, h('span', { class: 'list-item__title' }, 'Versi dan privasi'))) )),
   );
 }

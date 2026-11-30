@@ -1,5 +1,5 @@
 // FR-11: Pilgrim Safety — help cards (offline, full screen, printable).
-import { h, icon } from '../core/dom.js';
+import { h, icon, fill } from '../core/dom.js';
 import { getSetting, setSetting } from '../core/storage.js';
 import { getEmergency, getPhrases, isDraft } from '../core/content.js';
 import { getActiveJourney } from '../features/journeys.js';
@@ -111,7 +111,7 @@ export async function safetyCardView({ params }) {
       fields.meetingPoint && journey?.contact?.meetingPoint ? h('div', { class: 'help-card__block' }, h('p', { class: 'card__eyebrow' }, 'Titik temu rombongan'), h('p', { class: 'help-card__big' }, journey.contact.meetingPoint)) : null,
     ];
 
-  root.append(
+  fill(root,
     h('div', { class: 'toolbar no-print' },
       h('a', { class: 'btn btn--secondary', href: '#/bantuan' }, '← Bantuan'),
       document.fullscreenEnabled ? h('button', {
@@ -120,7 +120,7 @@ export async function safetyCardView({ params }) {
       }, icon('maximize', { size: 'sm' }), 'Layar penuh') : null,
       h('button', { type: 'button', class: 'btn btn--secondary', id: 'card-print', onClick: () => window.print() }, icon('printer', { size: 'sm' }), 'Cetak / simpan PDF'),
     ),
-    ...body,
+    body,
   );
   return root;
 }

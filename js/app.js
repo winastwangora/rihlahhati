@@ -1,5 +1,5 @@
 import { createRouter } from './router.js';
-import { h, icon, clear } from './core/dom.js';
+import { h, icon, clear, fill } from './core/dom.js';
 import { announce, focusHeading } from './core/a11y.js';
 import { loadPrefs, applyPrefs, readMirror } from './core/storage.js';
 import { registerSW, events as swEvents, applyUpdate } from './core/offline.js';
@@ -51,7 +51,7 @@ async function render() {
   if (token !== renderToken) { myHandlers.forEach((fn) => fn()); return; } // a newer navigation won
   leaveHandlers = myHandlers;
 
-  clear(main).append(await devBanner(), view);
+  fill(main, await devBanner(), view);
   const title = main.querySelector('h1')?.textContent;
   document.title = title ? `${title} · Rihlah Hati` : 'Rihlah Hati';
   if (!firstRender) {

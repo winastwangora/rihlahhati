@@ -157,13 +157,20 @@ export async function journeyFormView({ params }) {
 export function journeyCard(j, onPhase) {
   const d = daysUntil(j.dates.depart);
   const id = 'home-phase';
+  const status = h('p', { class: 'field__hint', role: 'status', id: 'home-phase-status' });
   return h('div', { class: 'card card--accent' },
     h('p', { class: 'card__eyebrow' }, 'Perjalanan aktif'),
     h('h2', {}, j.nickname || 'Perjalanan saya'),
     d !== null && d > 0 ? h('p', {}, `${d} hari lagi menuju keberangkatan (${j.dates.depart}).`) : null,
     h('div', { class: 'field' },
       h('label', { for: id }, 'Tahap perjalanan'),
-      h('select', { id, class: 'input', onChange: (e) => onPhase(e.target.value) }, MODES.map(([k, t]) => h('option', { value: k, selected: k === j.phase }, t))),
+      h('select', {
+        id, class: 'input',
+        onChange: async (e) => {
+          try { await onPhase(e.target.value); status.textContent = 'Tersimpan.'; } catch (err) { status.textContent = `Gagal menyimpan: ${err.message}`; }
+        },
+      }, MODES.map(([k, t]) => h('option', { value: k, selected: k === j.phase }, t))),
+      status,
     ),
     h('a', { href: `#/perjalanan/${j.id}` }, 'Ubah detail perjalanan'),
   );

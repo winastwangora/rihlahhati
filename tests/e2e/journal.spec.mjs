@@ -37,9 +37,9 @@ test('T10: journal CRUD offline-capable, draft restored after reload, no outgoin
   await expect(page.locator('#journal-save-state')).toContainText('Tersimpan');
   await page.goto('./#/jurnal');
   await expect(page.getByRole('list', { name: 'Daftar catatan' }).getByRole('listitem')).toHaveCount(2);
-  await page.getByLabel('Cari').fill('kesehatan');
+  await page.locator('#j-search').fill('kesehatan');
   await expect(page.getByRole('list', { name: 'Daftar catatan' }).getByRole('listitem')).toHaveCount(1);
-  await page.getByLabel('Cari').fill('');
+  await page.locator('#j-search').fill('');
   await page.getByLabel('Kategori').selectOption('refleksi');
   await expect(page.getByRole('list', { name: 'Daftar catatan' })).toContainText('Pusat perhatian');
 

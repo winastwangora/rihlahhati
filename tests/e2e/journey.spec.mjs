@@ -37,6 +37,7 @@ test('create, validate, edit phase, persist and delete a journey', async ({ page
 
   await expect(page.getByRole('heading', { level: 2, name: 'Umrah Keluarga' })).toBeVisible();
   await page.getByLabel('Tahap perjalanan').selectOption('makkah');
+  await expect(page.locator('#home-phase-status')).toHaveText('Tersimpan.');
   await page.reload();
   await expect(page.getByLabel('Tahap perjalanan')).toHaveValue('makkah');
 

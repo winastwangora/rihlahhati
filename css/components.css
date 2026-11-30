@@ -263,3 +263,5 @@ body.has-audio .app-main { padding-bottom: calc(var(--nav-h) + env(safe-area-ins
   body { background: #fff; color: #000; }
   .help-card__block, .help-card__phrase { break-inside: avoid; border-color: #000; }
 }
+.bookmark-row { display: flex; align-items: center; gap: var(--s-2); }
+.bookmark-row .list-item { flex: 1; margin-bottom: var(--s-2); }

@@ -11,6 +11,7 @@ import { checklistView, agendaListView, agendaFormView } from './prepare.js';
 import { journalListView, journalEditorView } from './journal.js';
 import { duaListView, duaDetailView, tasbihView } from './dua.js';
 import { safetyView, safetyCardView } from './safety.js';
+import { searchView, bookmarksView, backupView } from './tools.js';
 import { notFoundView } from './notfound.js';
 
 export const routes = [
@@ -39,6 +40,9 @@ export const routes = [
   { path: '/perjalanan/baru', tab: 'lainnya', view: journeyFormView },
   { path: '/perjalanan/:id', tab: 'lainnya', view: journeyFormView },
   { path: '/pengaturan', tab: 'lainnya', view: settingsView },
+  { path: '/cari', tab: null, view: searchView },
+  { path: '/tanda', tab: 'lainnya', view: bookmarksView },
+  { path: '/cadangan', tab: 'lainnya', view: backupView },
   { path: '/sumber', tab: 'lainnya', view: sourcesView },
   { path: '/offline', tab: 'lainnya', view: offlineView },
   { path: '/tentang', tab: 'lainnya', view: aboutView },

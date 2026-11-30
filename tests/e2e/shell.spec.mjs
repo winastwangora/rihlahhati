@@ -66,16 +66,28 @@ test('no false "ready" when a precached file fails checksum', async ({ browser }
   await context.close();
 });
 
-for (const route of ['#/', '#/belajar', '#/belajar/m01', '#/ibadah', '#/lainnya', '#/pengaturan', '#/offline', '#/sumber', '#/tentang']) {
+for (const route of ['#/', '#/belajar', '#/belajar/m01', '#/belajar/hakikat', '#/belajar/m10/lesson-m10-01', '#/ibadah', '#/doa', '#/doa/talbiyah', '#/tasbih', '#/jurnal', '#/jurnal/baru', '#/bantuan', '#/bantuan/kartu/hotel', '#/bantuan/kartu/tolong', '#/persiapan', '#/agenda', '#/perjalanan', '#/perjalanan/baru', '#/mulai', '#/cari', '#/tanda', '#/cadangan', '#/lainnya', '#/pengaturan', '#/offline', '#/sumber', '#/tentang']) {
   test(`320px has no horizontal scroll: ${route}`, async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 640 });
     await page.goto('./' + route);
     await expect(page.locator('main h1')).toBeVisible();
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
     expect(overflow).toBeLessThanOrEqual(0);
-    await expect(page.locator('main')).not.toContainText(/\bnull\b|\bundefined\b/);
+    await expect(page.locator('main')).not.toContainText(/\bnull\b|\bundefined\b|\bfalse\b|\[object /);
   });
 }
+
+test('help card with partial journey data renders no stray values', async ({ page }) => {
+  await page.goto('./#/perjalanan/baru');
+  await page.getByLabel('Nama hotel', { exact: true }).first().fill('Hotel A');
+  await page.locator('#journey-save').click();
+  await expect(page.locator('#home-phase')).toBeVisible();
+  for (const r of ['#/bantuan/kartu/hotel', '#/bantuan/kartu/tolong', '#/bantuan', '#/']) {
+    await page.goto('./' + r);
+    await expect(page.locator('main h1')).toBeVisible();
+    await expect(page.locator('main')).not.toContainText(/\bnull\b|\bundefined\b|\bfalse\b|\[object /);
+  }
+});
 
 test('keyboard: first Tab reaches skip link, which moves focus to main', async ({ page }) => {
   await page.goto('./');

@@ -39,6 +39,19 @@ Build development menampilkan banner dan label **DRAFT**. Runtime produksi juga 
 | Pendidikan spiritual | hikmah dan refleksi |
 | Kesehatan | materi keselamatan dan kondisi khusus |
 
-Berkas konten saat ini: `modules.json`, `references.json`, `lessons/`, `rituals.json` (panduan Mode Ibadah).
+Berkas konten saat ini (lihat `data/content-manifest.json`):
+
+| Berkas | Isi | Penelaah |
+|---|---|---|
+| `modules.json`, `lessons/` | Kurikulum, pelajaran, kuis | Fikih, Qur'an/hadis, sirah, pendidikan |
+| `reflections.json` | Jalur Hakikat (tema & pertanyaan dari PRD) | Pendidikan spiritual |
+| `rituals.json` | Panduan Mode Ibadah | Fikih |
+| `duas.json` | Katalog doa — **teks masih kosong** | Qur'an/hadis |
+| `references.json` | Sumber | Semua |
+| `checklist.json` | Contoh checklist (tidak wajib approved) | Kesehatan, praktis |
+| `emergency.json` | Kontak darurat (nomor kosong) + tips keselamatan | Kesehatan, verifikasi kontak resmi |
+| `phrases.json` | Frasa Arab kartu bantuan | Penutur bahasa Arab kompeten |
+
+Nomor darurat hanya tampil bila `number`, `source` dan `verifiedAt` terisi (dipaksa schema dan runtime).
 
 Status saat ini: **semua konten berstatus draft. Belum ada telaah ahli.**

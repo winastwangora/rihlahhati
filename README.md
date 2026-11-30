@@ -2,7 +2,7 @@
 
 PWA statis, offline-first, tanpa akun dan tanpa backend. Spesifikasi: PRD v1.0.
 
-> **Status: Fase 2 selesai (counter, Mode Ibadah, Offline Manager).** Semua konten berstatus DRAFT dan belum ditelaah ahli. Ini bukan panduan ibadah yang disahkan.
+> **Status: Fase 3 selesai — seluruh modul P0 tersedia dalam bentuk DRAFT.** Semua konten berstatus DRAFT dan belum ditelaah ahli. Ini bukan panduan ibadah yang disahkan.
 
 ## Menjalankan
 
@@ -56,6 +56,18 @@ Service worker butuh `localhost` atau HTTPS.
   - Pembaruan paket ditunda selama sesi ibadah aktif. Hapus paket tidak menyentuh data pengguna.
   - Tombol "Periksa kesiapan" mendeteksi berkas yang dihapus browser.
 - `BUILD_FIXTURES=1` menambah paket contoh `demo` (dari `tests/fixtures/package-demo`) khusus pengujian. Ditolak pada build produksi.
+
+## Fase 3: modul P0 lainnya
+
+| PRD | Layar | Catatan |
+|---|---|---|
+| FR-01 | `#/mulai`, `#/perjalanan` | Onboarding bisa dilewati; beberapa perjalanan; tahap bisa diubah di Beranda. Tidak meminta paspor/NIK. |
+| FR-02/03 | `#/belajar/...`, `#/belajar/hakikat` | Pembaca pelajaran berlabel DALIL/FIKIH/…, kuis dengan penjelasan, tanda selesai eksplisit, resume bagian terakhir. Progres belajar milik orang (journeyId `umum`), tidak hilang saat ganti perjalanan. |
+| FR-04 | `#/persiapan`, `#/agenda` | Checklist contoh per perjalanan (tambah/ubah/hapus/reset). Agenda kronologis dengan zona waktu eksplisit. Tidak ada pengingat. |
+| FR-07 | `#/doa`, `#/tasbih` | Katalog doa berisi **placeholder** (tidak ada teks yang dikarang). Ukuran huruf Arab. Mini-player audio global: satu audio aktif, 0.75–1.5×, ulangi, transkrip, tanpa autoplay. |
+| FR-08 | `#/jurnal` | CRUD, draf autosave (dipulihkan setelah reload), cari & saring, hapus semua dengan konfirmasi. Tidak dienkripsi — dinyatakan di UI. |
+| FR-11 | `#/bantuan` | Kartu hotel & kartu minta bantuan (layar penuh, cetak), pilih data yang tampil, tombol `tel:`. Nomor darurat tidak ditampilkan sebelum ada sumber + tanggal validasi. |
+| FR-20 | `#/cari`, `#/tanda`, `#/cadangan` | Pencarian lokal, daftar tanda, ekspor JSON (jurnal opt-in), impor dengan pratinjau + validasi ketat + gabung/ganti (cadangan otomatis sebelum ganti), hapus semua data. |
 
 ## Struktur
 
