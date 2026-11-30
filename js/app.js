@@ -10,6 +10,13 @@ const main = document.getElementById('main');
 const router = createRouter(routes, { notFound });
 let firstRender = true;
 let renderToken = 0;
+let leaveHandlers = [];
+
+function runLeaveHandlers() {
+  const hs = leaveHandlers;
+  leaveHandlers = [];
+  for (const fn of hs) { try { fn(); } catch (e) { console.error(e); } }
+}
 
 applyPrefs(readMirror());
 
@@ -22,9 +29,12 @@ async function render() {
     else a.removeAttribute('aria-current');
   }
 
+  runLeaveHandlers();
+  const myHandlers = [];
+  const onLeave = (fn) => myHandlers.push(fn);
   let view;
   try {
-    view = await route.view({ params, query });
+    view = await route.view({ params, query, onLeave });
   } catch (err) {
     console.error(err);
     view = h('section', { class: 'state' },
@@ -34,7 +44,8 @@ async function render() {
       h('a', { class: 'btn btn--secondary', href: '#/' }, 'Kembali ke Beranda'),
     );
   }
-  if (token !== renderToken) return; // a newer navigation won
+  if (token !== renderToken) { myHandlers.forEach((fn) => fn()); return; } // a newer navigation won
+  leaveHandlers = myHandlers;
 
   clear(main).append(await devBanner(), view);
   const title = main.querySelector('h1')?.textContent;

@@ -1,0 +1,40 @@
+{
+  "$id": "rituals.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["schemaVersion", "version", "steps"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "version": { "$ref": "common.schema.json#/definitions/semver" },
+    "steps": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "counter", "before", "during", "recommended", "reflection", "review"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "enum": ["ihram", "tawaf", "sai", "tahallul", "selesai"] },
+          "title": { "$ref": "common.schema.json#/definitions/plainText" },
+          "counter": { "enum": ["tawaf", "sai", null] },
+          "before": { "type": "array", "items": { "$ref": "common.schema.json#/definitions/plainText" } },
+          "during": { "type": "array", "minItems": 1, "items": { "$ref": "common.schema.json#/definitions/plainText" } },
+          "recommended": {
+            "type": "array",
+            "items": {
+              "type": "object", "required": ["title", "text"], "additionalProperties": false,
+              "properties": { "title": { "$ref": "common.schema.json#/definitions/plainText" }, "text": { "$ref": "common.schema.json#/definitions/plainText" } }
+            }
+          },
+          "reflection": {
+            "type": "object", "required": ["theme", "question"], "additionalProperties": false,
+            "properties": { "theme": { "$ref": "common.schema.json#/definitions/plainText" }, "question": { "$ref": "common.schema.json#/definitions/plainText" } }
+          },
+          "review": { "$ref": "common.schema.json#/definitions/review" }
+        }
+      }
+    }
+  }
+}

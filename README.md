@@ -2,7 +2,7 @@
 
 PWA statis, offline-first, tanpa akun dan tanpa backend. Spesifikasi: PRD v1.0.
 
-> **Status: Fase 1 (Foundation).** Semua konten berstatus DRAFT dan belum ditelaah ahli. Ini bukan panduan ibadah yang disahkan.
+> **Status: Fase 2 selesai (counter, Mode Ibadah, Offline Manager).** Semua konten berstatus DRAFT dan belum ditelaah ahli. Ini bukan panduan ibadah yang disahkan.
 
 ## Menjalankan
 
@@ -23,7 +23,7 @@ Service worker butuh `localhost` atau HTTPS.
 | `npm run build:prod` | Build produksi. **Gagal** selama konten wajib belum approved |
 | `npm run validate` | Validasi konten (JSON Schema + referensi silang) |
 | `npm test` | Unit test (`node:test`, IndexedDB via fake-indexeddb) |
-| `npm run test:e2e` | Build + E2E Playwright (Chromium) |
+| `npm run test:e2e` | Build (dengan paket contoh) + E2E Playwright (Chromium) |
 | `npm run vendor` | Salin font + buat sprite ikon dari devDependencies |
 | `node scripts/gen-icons.mjs` | Render ikon PNG dari SVG |
 
@@ -39,6 +39,23 @@ Service worker butuh `localhost` atau HTTPS.
   - Tidak pernah `skipWaiting` otomatis. Update hanya setelah pengguna setuju **dan** tidak ada sesi ritual `active`.
 - **Keamanan:** CSP ketat via meta (tanpa inline script/style, tanpa eval). DOM dibangun dengan `h()` (`js/core/dom.js`) memakai `textContent`; `innerHTML` dilarang.
 - **Preferensi:** IndexedDB sebagai sumber kebenaran. Mirror di localStorage hanya untuk diterapkan sebelum render pertama (`js/prefs-boot.js`).
+
+## Fase 2: fitur inti ibadah
+
+- **Counter tawaf & sa'i (FR-06)** — `js/features/counter.js` (logika murni), `ritual-model.js` (reducer), `ritual-store.js` (persistensi).
+  - Angka hanya berubah lewat tombol: clamp 0..7, guard ketukan ganda 300 ms, undo, reset dengan konfirmasi.
+  - Setiap perubahan = satu transaksi IndexedDB: cek `revision`, tulis sesi, tambah event log. Revisi usang → `ConflictError`, UI memuat ulang angka dari penyimpanan dan memberi tahu pengguna (tidak ada pembaruan yang hilang diam-diam).
+  - BroadcastChannel menyegarkan tab lain. Gagal simpan selalu terlihat dan angka dikembalikan.
+- **Mode Ibadah (FR-05)** — `#/ibadah`, `#/ibadah/sesi/:id`.
+  - 5 tahap: ihram → tawaf → sa'i → tahallul → selesai. Pindah tahap hanya dengan konfirmasi; tidak ada perpindahan otomatis.
+  - Status sesi active/paused/completed/archived. Kartu "Lanjutkan sesi" di Beranda. Wake Lock opsional.
+  - Panduan dari `data/rituals.json` (DRAFT). Teks fikih yang belum ditelaah berupa placeholder.
+- **Offline Manager (FR-09)** — `js/features/packages.js`, layar `#/offline`.
+  - Paket opsional = berkas di `assets/audio/`, `assets/maps/`, `assets/models/` (dibuat otomatis oleh build bila ada isinya).
+  - Unduh ke cache staging → verifikasi sha256 tiap berkas → promosi ke cache aktif → hapus versi lama. Unduhan terputus bisa dilanjutkan; gagal tidak mengganggu versi aktif; error kuota punya pesan jelas.
+  - Pembaruan paket ditunda selama sesi ibadah aktif. Hapus paket tidak menyentuh data pengguna.
+  - Tombol "Periksa kesiapan" mendeteksi berkas yang dihapus browser.
+- `BUILD_FIXTURES=1` menambah paket contoh `demo` (dari `tests/fixtures/package-demo`) khusus pengujian. Ditolak pada build produksi.
 
 ## Struktur
 

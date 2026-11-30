@@ -15,6 +15,16 @@ const COPY = ['index.html', 'manifest.webmanifest', 'sw.js', 'css', 'js', 'data'
 const EXCLUDE = [/^data\/schemas\//, /\.gitkeep$/, /(^|\/)\./];
 const NOT_PRECACHED = new Set(['sw.js', 'sw-version.js', 'asset-manifest.json']);
 
+// Optional packages (FR-09): files under these prefixes are NOT in the core precache.
+// They are downloaded on demand by the Offline Manager. Empty packages are omitted.
+const OPTIONAL_PACKAGES = [
+  { prefix: 'assets/audio/', id: 'audio-inti', title: 'Audio inti', description: 'Instruksi manasik dan pelafalan doa', readiness: true },
+  { prefix: 'assets/maps/', id: 'peta', title: 'Peta & denah', description: 'Denah offline', readiness: false },
+  { prefix: 'assets/models/', id: 'model-3d', title: 'Model 3D', description: 'Simulasi 3D', readiness: false },
+  // Test fixture only; copied when BUILD_FIXTURES=1 (never in production).
+  { prefix: 'assets/demo/', id: 'demo', title: 'Paket contoh (pengujian)', description: 'Hanya untuk pengujian Offline Manager', readiness: false },
+];
+
 const sha256 = (buf) => createHash('sha256').update(buf).digest('hex');
 
 async function walk(dir) {
@@ -47,6 +57,11 @@ export async function build({ prod = false } = {}) {
     });
   }
 
+  if (process.env.BUILD_FIXTURES === '1') {
+    if (prod) throw new Error('BUILD_FIXTURES is not allowed in production builds');
+    await cp(join(root, 'tests/fixtures/package-demo'), join(dist, 'assets/demo'), { recursive: true });
+  }
+
   const pkg = JSON.parse(await readFile(join(root, 'package.json'), 'utf8'));
   const contentManifest = JSON.parse(await readFile(join(root, 'data/content-manifest.json'), 'utf8'));
 
@@ -56,9 +71,12 @@ export async function build({ prod = false } = {}) {
   };
 
   let files = [];
+  const optional = OPTIONAL_PACKAGES.map((p) => ({ ...p, files: [] }));
   for (const abs of await walk(dist)) {
     const f = await describe(abs);
-    if (!NOT_PRECACHED.has(f.path)) files.push(f);
+    if (NOT_PRECACHED.has(f.path)) continue;
+    const opt = optional.find((p) => f.path.startsWith(p.prefix));
+    (opt ? opt.files : files).push(f);
   }
   // sw.js changes must also change the version
   const swHash = sha256(await readFile(join(dist, 'sw.js')));
@@ -74,7 +92,14 @@ export async function build({ prod = false } = {}) {
   const totalBytes = files.reduce((n, f) => n + f.bytes, 0);
   const assetManifest = {
     schemaVersion: 1,
-    packages: [{ id: 'core', title: 'Paket inti', version, required: true, dependencies: [], bytes: totalBytes, files }],
+    packages: [
+      { id: 'core', title: 'Paket inti', description: 'Aplikasi, 16 modul, panduan ibadah, sumber', version, required: true, readiness: true, dependencies: [], bytes: totalBytes, files },
+      ...optional.filter((p) => p.files.length).map((p) => {
+        p.files.sort((a, b) => a.path.localeCompare(b.path));
+        const v = sha256(p.files.map((f) => `${f.path}:${f.sha256}`).join('\n')).slice(0, 12);
+        return { id: p.id, title: p.title, description: p.description, version: v, required: false, readiness: p.readiness, dependencies: ['core'], bytes: p.files.reduce((n, f) => n + f.bytes, 0), files: p.files };
+      }),
+    ],
   };
   await writeFile(join(dist, 'asset-manifest.json'), JSON.stringify(assetManifest, null, 2) + '\n');
   await writeFile(
@@ -83,6 +108,7 @@ export async function build({ prod = false } = {}) {
   );
 
   console.log(`built ${buildInfo.mode} ${version}: ${files.length} precached files, ${(totalBytes / 1024).toFixed(0)} KB → dist/`);
+  for (const p of assetManifest.packages.slice(1)) console.log(`  optional package ${p.id} ${p.version}: ${p.files.length} files, ${(p.bytes / 1024).toFixed(0)} KB`);
   return buildInfo;
 }
 

@@ -161,3 +161,18 @@ dialog.dialog::backdrop { background: rgb(0 0 0 / 0.5); }
 .state .icon { width: 40px; height: 40px; color: var(--primary); margin-bottom: var(--s-3); }
 .page-intro { color: var(--text-muted); }
 .meta-row { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; font-size: var(--fs-sm); color: var(--text-muted); }
+
+/* ---------- Offline Manager packages ---------- */
+.pkg__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-2); }
+.pkg__head h3 { margin: 0; }
+.pkg__state--ready { color: var(--ok); }
+.pkg__state--failed, .pkg__state--partial { color: var(--danger); }
+.pkg__state--update_available, .pkg__state--downloading { color: var(--primary); }
+.pkg__error { color: var(--danger); font-weight: 600; font-size: var(--fs-sm); }
+.pkg__progress { display: grid; gap: var(--s-1); margin: var(--s-3) 0; font-size: var(--fs-sm); }
+.pkg__progress progress { width: 100%; height: 12px; accent-color: var(--primary); }
+.pkg__actions { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-top: var(--s-3); }
+.check-list { list-style: none; padding: 0; margin: var(--s-3) 0 0; }
+.check-list li { display: flex; gap: var(--s-2); align-items: flex-start; padding: var(--s-2) 0; border-bottom: 1px solid var(--border); }
+.check-list .is-ok .icon { color: var(--ok); }
+.check-list .is-bad .icon { color: var(--danger); }

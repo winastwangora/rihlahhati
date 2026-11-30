@@ -6,13 +6,15 @@ import { settingsView } from './settings.js';
 import { sourcesView } from './sources.js';
 import { offlineView } from './offline.js';
 import { aboutView } from './about.js';
+import { ritualHubView, ritualSessionView } from './ritual.js';
 import { notFoundView } from './notfound.js';
 
 export const routes = [
   { path: '/', tab: 'beranda', view: homeView },
   { path: '/belajar', tab: 'belajar', view: catalogView },
   { path: '/belajar/:moduleId', tab: 'belajar', view: moduleView },
-  { path: '/ibadah', tab: 'ibadah', view: placeholderView('Ibadah', 'Panduan manasik, penghitung tawaf & sa\'i, doa dan audio.', 'Fase 2') },
+  { path: '/ibadah', tab: 'ibadah', view: ritualHubView },
+  { path: '/ibadah/sesi/:id', tab: 'ibadah', view: ritualSessionView },
   { path: '/doa', tab: 'ibadah', view: placeholderView('Doa & Zikir', 'Katalog doa dengan teks Arab, transliterasi, terjemahan dan sumber.', 'Fase 3') },
   { path: '/jurnal', tab: 'jurnal', view: placeholderView('Jurnal', 'Muhasabah pribadi yang tersimpan hanya di perangkat ini.', 'Fase 3') },
   { path: '/bantuan', tab: 'lainnya', view: placeholderView('Bantuan', 'Kartu hotel, kontak pembimbing dan kartu permintaan bantuan.', 'Fase 3') },

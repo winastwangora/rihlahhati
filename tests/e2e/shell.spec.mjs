@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { execFileSync } from 'node:child_process';
+import { waitForReady as _w } from './helpers.mjs';
 
 async function waitForReady(page) {
   await page.goto('./');
@@ -66,13 +67,14 @@ test('no false "ready" when a precached file fails checksum', async ({ browser }
   await context.close();
 });
 
-for (const route of ['#/', '#/belajar', '#/belajar/m01', '#/lainnya', '#/pengaturan', '#/offline', '#/sumber', '#/tentang']) {
+for (const route of ['#/', '#/belajar', '#/belajar/m01', '#/ibadah', '#/lainnya', '#/pengaturan', '#/offline', '#/sumber', '#/tentang']) {
   test(`320px has no horizontal scroll: ${route}`, async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 640 });
     await page.goto('./' + route);
     await expect(page.locator('main h1')).toBeVisible();
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
     expect(overflow).toBeLessThanOrEqual(0);
+    await expect(page.locator('main')).not.toContainText(/\bnull\b|\bundefined\b/);
   });
 }
 

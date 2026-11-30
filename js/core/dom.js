@@ -58,3 +58,10 @@ export function clear(el) {
   el.replaceChildren();
   return el;
 }
+
+/** Replace children, skipping null/false like h() does. */
+export function fill(el, ...children) {
+  el.replaceChildren();
+  append(el, children);
+  return el;
+}

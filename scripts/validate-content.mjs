@@ -13,7 +13,7 @@ export async function validateContent({ prod = false } = {}) {
   const warnings = [];
   const ajv = new Ajv({ allErrors: true, strict: false });
   ajv.addFormat('date', /^\d{4}-\d{2}-\d{2}$/);
-  for (const s of ['common', 'modules', 'lesson', 'references', 'fiqh-tree']) {
+  for (const s of ['common', 'modules', 'lesson', 'references', 'fiqh-tree', 'rituals']) {
     ajv.addSchema(await readJSON(`data/schemas/${s}.schema.json`));
   }
 
@@ -34,6 +34,11 @@ export async function validateContent({ prod = false } = {}) {
   const references = byType('references').flatMap((d) => d.doc.references || []);
   const lessons = byType('lesson').map((d) => d.doc);
   const trees = byType('fiqh-tree');
+  for (const d of byType('rituals')) {
+    const ids = d.doc.steps.map((s) => s.id);
+    const order = ['ihram', 'tawaf', 'sai', 'tahallul', 'selesai'];
+    if (ids.join() !== order.join()) errors.push(`${d.path}: steps must be in order ${order.join(' → ')}`);
+  }
 
   for (const [label, items] of [['module', modules], ['reference', references], ['lesson', lessons]]) {
     for (const id of findDuplicateIds(items)) errors.push(`duplicate ${label} id: ${id}`);
@@ -60,6 +65,7 @@ export async function validateContent({ prod = false } = {}) {
     if (!d.required) continue;
     const items = d.schema === 'modules' ? d.doc.modules
       : d.schema === 'references' ? d.doc.references
+        : d.schema === 'rituals' ? d.doc.steps
         : d.schema === 'fiqh-tree' ? d.doc.nodes.map((n) => ({ id: n.id, review: { status: n.reviewStatus } }))
           : [d.doc];
     for (const it of items || []) if (!isPublishableStatus(it.review?.status)) unapproved.push(`${d.path}#${it.id} (${it.review?.status})`);

@@ -39,4 +39,6 @@ Build development menampilkan banner dan label **DRAFT**. Runtime produksi juga 
 | Pendidikan spiritual | hikmah dan refleksi |
 | Kesehatan | materi keselamatan dan kondisi khusus |
 
+Berkas konten saat ini: `modules.json`, `references.json`, `lessons/`, `rituals.json` (panduan Mode Ibadah).
+
 Status saat ini: **semua konten berstatus draft. Belum ada telaah ahli.**

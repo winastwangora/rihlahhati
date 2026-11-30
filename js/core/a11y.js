@@ -45,3 +45,26 @@ export function confirmDialog({ title, message, confirmLabel = 'Ya', cancelLabel
     cancel.focus(); // safe default for destructive dialogs
   });
 }
+
+/** Informational dialog with a single close button. */
+export function infoDialog({ title, paragraphs = [], closeLabel = 'Tutup' }) {
+  const opener = document.activeElement;
+  return new Promise((resolve) => {
+    const titleId = `dlg-${Math.random().toString(36).slice(2)}`;
+    const close = h('button', { type: 'button', class: 'btn' }, closeLabel);
+    const dlg = h('dialog', { class: 'dialog', aria: { labelledby: titleId } },
+      h('h2', { id: titleId }, title),
+      paragraphs.map((p) => h('p', {}, p)),
+      h('div', { class: 'dialog__actions' }, close),
+    );
+    close.addEventListener('click', () => dlg.close());
+    dlg.addEventListener('close', () => {
+      dlg.remove();
+      if (opener && typeof opener.focus === 'function') opener.focus();
+      resolve();
+    });
+    document.body.append(dlg);
+    dlg.showModal();
+    close.focus();
+  });
+}

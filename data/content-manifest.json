@@ -16,6 +16,11 @@
       "path": "data/lessons/lesson-m10-01.json",
       "schema": "lesson",
       "required": true
+    },
+    {
+      "path": "data/rituals.json",
+      "schema": "rituals",
+      "required": true
     }
   ]
 }

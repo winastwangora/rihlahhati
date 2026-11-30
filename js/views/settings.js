@@ -47,6 +47,8 @@ export async function settingsView() {
     radioGroup('theme', 'Tema', [['system', 'Ikuti perangkat'], ['light', 'Terang'], ['dark', 'Gelap']], prefs.theme, (v) => save({ theme: v })),
     switchRow('pref-contrast', 'Kontras tinggi', null, prefs.contrast === 'high', (v) => save({ contrast: v ? 'high' : 'normal' })),
     switchRow('pref-motion', 'Kurangi animasi', 'Animasi juga dikurangi bila perangkat memintanya.', prefs.reducedMotion, (v) => save({ reducedMotion: v })),
+    h('h2', {}, 'Penghitung'),
+    switchRow('pref-vibrate', 'Getar saat menekan +1', 'Hanya jika perangkat mendukung. Angka di layar tetap menjadi acuan.', prefs.vibrate, (v) => save({ vibrate: v })),
     status,
   );
 }

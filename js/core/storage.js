@@ -8,6 +8,7 @@ export const PREF_DEFAULTS = Object.freeze({
   textScale: '1',         // '1' | '1.15' | '1.3' | '1.5'
   senior: false,
   reducedMotion: false,
+  vibrate: false,         // optional haptic feedback on counter (FR-06)
 });
 
 const ALLOWED = {
@@ -16,6 +17,7 @@ const ALLOWED = {
   textScale: ['1', '1.15', '1.3', '1.5'],
   senior: [true, false],
   reducedMotion: [true, false],
+  vibrate: [true, false],
 };
 
 const MIRROR_KEY = 'rh.prefs';

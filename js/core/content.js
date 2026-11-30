@@ -46,3 +46,14 @@ export async function getReferences() {
 export function isDraft(item) {
   return !isPublishable(item?.review);
 }
+
+/** Ritual guide. Steps are always returned (the flow needs all five); in production
+ *  unapproved text is replaced by a neutral notice instead of being shown. */
+export async function getRitualGuide() {
+  const data = await fetchJSON('./data/rituals.json');
+  if (!(await isProduction())) return data.steps;
+  return data.steps.map((s) => (isPublishable(s.review) ? s : {
+    ...s, before: [], recommended: [],
+    during: ['Panduan untuk tahap ini belum tersedia. Ikuti arahan pembimbing Anda.'],
+  }));
+}

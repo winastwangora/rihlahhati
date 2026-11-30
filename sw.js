@@ -43,6 +43,10 @@ async function precache() {
       }
     };
     await Promise.all(Array.from({ length: 6 }, worker));
+    // Package metadata for the Offline Manager, kept with the shell version it
+    // belongs to (served cache-first like the rest of the shell).
+    const meta = await fetch(new Request(scopeURL('./asset-manifest.json'), { cache: 'reload' }));
+    if (meta.ok) await cache.put(scopeURL('./asset-manifest.json'), meta);
   } catch (err) {
     // Controlled cleanup of the partial download; old version untouched.
     await caches.delete(SHELL_CACHE);
@@ -80,7 +84,13 @@ self.addEventListener('fetch', (event) => {
   event.respondWith((async () => {
     const cached = await caches.match(req, { cacheName: SHELL_CACHE });
     if (cached) return cached;
-    return fetch(req); // not cached on purpose (only verified precache is stored)
+    // Verified optional packages (never staging caches).
+    for (const name of await caches.keys()) {
+      if (!name.startsWith('rh-pkg-')) continue;
+      const hit = await caches.match(req, { cacheName: name });
+      if (hit) return hit;
+    }
+    return fetch(req); // not cached on purpose (only verified files are stored)
   })());
 });
 

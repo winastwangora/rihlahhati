@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "version": "0.1.0",
+  "steps": [
+    {
+      "id": "ihram",
+      "title": "Miqat & niat ihram",
+      "counter": null,
+      "before": [
+        "[DRAFT — PLACEHOLDER] Persiapan ihram, batas miqat dan larangan ihram akan diisi dari tuntunan resmi setelah telaah ahli.",
+        "Pelajari Modul M06 sebelum berangkat."
+      ],
+      "during": [
+        "[DRAFT — PLACEHOLDER] Lafal niat ditampilkan setelah teks dan sumbernya ditelaah.",
+        "Bila ragu, tanyakan pembimbing rombongan."
+      ],
+      "recommended": [],
+      "reflection": {
+        "theme": "Kesetaraan, kesederhanaan, pengendalian diri",
+        "question": "Apa yang perlu saya lepaskan dari ego saya?"
+      },
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "tawaf",
+      "title": "Tawaf",
+      "counter": "tawaf",
+      "before": [
+        "Pelajari Modul M08 untuk urutan dan ketentuan tawaf.",
+        "[DRAFT — PLACEHOLDER] Ketentuan kondisi khusus (wudu, haid, sakit) menunggu telaah ahli."
+      ],
+      "during": [
+        "Putaran dimulai dari arah Hajar Aswad.",
+        "Berjalan berlawanan arah jarum jam, Ka'bah di sebelah kiri Anda.",
+        "Tidak perlu memaksakan diri mendekati Hajar Aswad saat ramai.",
+        "Tekan +1 setiap kali Anda menyelesaikan satu putaran.",
+        "Aplikasi tidak menetapkan bacaan khusus untuk tiap putaran."
+      ],
+      "recommended": [
+        {
+          "title": "Maqam Ibrahim dan salat sunah",
+          "text": "[DRAFT — PLACEHOLDER] Rincian amalan menunggu telaah ahli."
+        },
+        {
+          "title": "Air Zamzam",
+          "text": "[DRAFT — PLACEHOLDER] Rincian adab menunggu telaah ahli."
+        }
+      ],
+      "reflection": {
+        "theme": "Orientasi kepada Allah",
+        "question": "Apa yang menjadi pusat perhatian hidup saya?"
+      },
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "sai",
+      "title": "Sa'i",
+      "counter": "sai",
+      "before": [
+        "Pelajari Modul M10 untuk urutan dan hikmah sa'i."
+      ],
+      "during": [
+        "Perjalanan ganjil: Safa → Marwah. Perjalanan genap: Marwah → Safa.",
+        "Perjalanan ketujuh berakhir di Marwah.",
+        "Tekan +1 setiap kali Anda tiba di ujung lintasan."
+      ],
+      "recommended": [],
+      "reflection": {
+        "theme": "Ikhtiar, sabar dan tawakal",
+        "question": "Sudahkah saya berusaha dengan sungguh-sungguh?"
+      },
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "tahallul",
+      "title": "Tahallul",
+      "counter": null,
+      "before": [
+        "Pelajari Modul M11."
+      ],
+      "during": [
+        "[DRAFT — PLACEHOLDER] Ketentuan mencukur atau memotong rambut menunggu telaah ahli."
+      ],
+      "recommended": [],
+      "reflection": {
+        "theme": "Momentum memperbaiki diri",
+        "question": "Kebiasaan apa yang ingin saya ubah?"
+      },
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "selesai",
+      "title": "Selesai",
+      "counter": null,
+      "before": [],
+      "during": [
+        "Anda telah menandai rangkaian ini selesai.",
+        "Aplikasi tidak menentukan sah atau diterimanya ibadah. Bila ragu, tanyakan pembimbing."
+      ],
+      "recommended": [],
+      "reflection": {
+        "theme": "Istikamah",
+        "question": "Apa komitmen kecil yang realistis?"
+      },
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    }
+  ]
+}
