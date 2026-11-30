@@ -3,6 +3,9 @@ import { readMirror } from '../core/storage.js';
 import { readinessCard } from './offline.js';
 import { resumeCard } from './ritual.js';
 import { findResumable } from '../features/ritual-store.js';
+import { getActiveJourney, setPhase } from '../features/journeys.js';
+import { journeyCard } from './journeys.js';
+import { announce } from '../core/a11y.js';
 
 function tile(href, iconName, label) {
   return h('a', { class: 'tile', href }, icon(iconName), h('span', {}, label));
@@ -11,7 +14,8 @@ function tile(href, iconName, label) {
 export async function homeView() {
   const prefs = readMirror();
   let resumable = null;
-  try { resumable = await findResumable(); } catch { /* storage unavailable */ }
+  let journey = null;
+  try { [resumable, journey] = await Promise.all([findResumable(), getActiveJourney()]); } catch { /* storage unavailable */ }
 
   if (prefs.senior) {
     // Senior Mode: simplified home (FR-10)
@@ -34,11 +38,14 @@ export async function homeView() {
 
     resumable ? resumeCard(resumable) : null,
 
-    h('div', { class: 'card card--accent' },
-      h('p', { class: 'card__eyebrow' }, 'Tahap perjalanan'),
-      h('h2', {}, 'Belum diatur'),
-      h('p', {}, 'Pengaturan perjalanan tersedia pada tahap berikutnya. Anda tetap dapat belajar tanpa akun.'),
-    ),
+    journey
+      ? journeyCard(journey, async (phase) => { await setPhase(journey.id, phase); announce('Tahap perjalanan disimpan'); })
+      : h('div', { class: 'card card--accent' },
+        h('p', { class: 'card__eyebrow' }, 'Perjalanan'),
+        h('h2', {}, 'Belum ada perjalanan'),
+        h('p', {}, 'Anda tetap dapat belajar tanpa mengisi apa pun.'),
+        h('a', { class: 'btn btn--secondary', href: '#/perjalanan/baru' }, 'Siapkan perjalanan'),
+      ),
 
     await readinessCard({ compact: true }),
 

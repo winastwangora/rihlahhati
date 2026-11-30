@@ -8,6 +8,7 @@ import { MAX, canIncrement, canUndo, saiNext, saiPosition, createTapGuard } from
 import { STEPS, reduce, adjacentStep } from '../features/ritual-model.js';
 import { createSession, getSession, listSessions, dispatch, onRemoteChange, ConflictError } from '../features/ritual-store.js';
 import { notFoundView } from './notfound.js';
+import { getActiveJourneyId } from '../features/journeys.js';
 
 const STATUS_LABEL = { draft: 'Draf', active: 'Aktif', paused: 'Dijeda', completed: 'Selesai', archived: 'Diarsipkan' };
 const STEP_STATUS_LABEL = { not_started: 'Belum dimulai', in_progress: 'Sedang berjalan', user_marked_done: 'Ditandai selesai' };
@@ -35,7 +36,7 @@ export async function ritualHubView() {
         try { await dispatch(s.id, s.revision, { type: 'session/pause' }); } catch { /* changed elsewhere; still safe */ }
       }
     }
-    const s = await createSession();
+    const s = await createSession({ journeyId: await getActiveJourneyId().catch(() => null) });
     navigate(`/ibadah/sesi/${s.id}`);
   };
 

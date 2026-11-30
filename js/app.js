@@ -5,6 +5,9 @@ import { loadPrefs, applyPrefs, readMirror } from './core/storage.js';
 import { registerSW, events as swEvents, applyUpdate } from './core/offline.js';
 import { getBuildInfo } from './core/content.js';
 import { routes, notFound } from './views/index.js';
+import './core/install.js';
+import { getSetting } from './core/storage.js';
+import { navigate } from './router.js';
 
 const main = document.getElementById('main');
 const router = createRouter(routes, { notFound });
@@ -103,6 +106,12 @@ window.addEventListener('offline', updateNetStatus);
 swEvents.addEventListener('update-available', showUpdateBar);
 
 updateNetStatus();
-render();
+// First launch: show onboarding unless a deep link was opened.
+const onboardedMirror = (() => { try { return localStorage.getItem('rh.onboarded') === '1'; } catch { return false; } })();
+(onboardedMirror ? Promise.resolve(true) : getSetting('onboarded', false).catch(() => true))
+  .then((done) => {
+    if (!done && (location.hash === '' || location.hash === '#/' || location.hash === '#')) navigate('/mulai');
+    else render();
+  });
 loadPrefs().then(applyPrefs).catch(() => { /* IDB unavailable: mirror/defaults stay */ });
 registerSW();

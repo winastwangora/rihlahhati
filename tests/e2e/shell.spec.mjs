@@ -1,6 +1,5 @@
-import { test, expect } from '@playwright/test';
+import { test, expect, newCtx } from './fixtures.mjs';
 import { execFileSync } from 'node:child_process';
-import { waitForReady as _w } from './helpers.mjs';
 
 async function waitForReady(page) {
   await page.goto('./');
@@ -33,7 +32,7 @@ test('development build shows DRAFT banner', async ({ page }) => {
 });
 
 test('T02: offline cold start after core package is ready', async ({ browser }) => {
-  const context = await browser.newContext();
+  const context = await newCtx(browser);
   const page = await context.newPage();
   await waitForReady(page);
   await page.close();
@@ -51,7 +50,7 @@ test('T02: offline cold start after core package is ready', async ({ browser }) 
 });
 
 test('no false "ready" when a precached file fails checksum', async ({ browser }) => {
-  const context = await browser.newContext();
+  const context = await newCtx(browser);
   await context.route('**/css/base.css', (route) => route.fulfill({ status: 200, contentType: 'text/css', body: '/* tampered */' }));
   const page = await context.newPage();
   await page.goto('./');

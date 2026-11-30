@@ -1,11 +1,11 @@
-import { test, expect } from '@playwright/test';
+import { test, expect, newCtx } from './fixtures.mjs';
 import { waitForReady, startSession, goToStep, tap } from './helpers.mjs';
 
 const card = (page) => page.locator('[data-pkg="demo"]');
 const state = (page) => card(page).locator('.pkg__state');
 
 test('install optional package → verified, ready, served offline', async ({ browser }) => {
-  const context = await browser.newContext();
+  const context = await newCtx(browser);
   const page = await context.newPage();
   await waitForReady(page);
   await page.goto('./#/offline');

@@ -7,6 +7,7 @@ import { sourcesView } from './sources.js';
 import { offlineView } from './offline.js';
 import { aboutView } from './about.js';
 import { ritualHubView, ritualSessionView } from './ritual.js';
+import { onboardingView, journeyListView, journeyFormView } from './journeys.js';
 import { notFoundView } from './notfound.js';
 
 export const routes = [
@@ -19,6 +20,10 @@ export const routes = [
   { path: '/jurnal', tab: 'jurnal', view: placeholderView('Jurnal', 'Muhasabah pribadi yang tersimpan hanya di perangkat ini.', 'Fase 3') },
   { path: '/bantuan', tab: 'lainnya', view: placeholderView('Bantuan', 'Kartu hotel, kontak pembimbing dan kartu permintaan bantuan.', 'Fase 3') },
   { path: '/lainnya', tab: 'lainnya', view: moreView },
+  { path: '/mulai', tab: 'beranda', view: onboardingView },
+  { path: '/perjalanan', tab: 'lainnya', view: journeyListView },
+  { path: '/perjalanan/baru', tab: 'lainnya', view: journeyFormView },
+  { path: '/perjalanan/:id', tab: 'lainnya', view: journeyFormView },
   { path: '/pengaturan', tab: 'lainnya', view: settingsView },
   { path: '/sumber', tab: 'lainnya', view: sourcesView },
   { path: '/offline', tab: 'lainnya', view: offlineView },

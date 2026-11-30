@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect, newCtx } from './fixtures.mjs';
 import { waitForReady, startSession, goToStep, tap, count } from './helpers.mjs';
 
 test('T04/T06: tawaf counter — 7/7 cap, undo, cancelled and confirmed reset', async ({ page }) => {
@@ -128,7 +128,7 @@ test('T08: two tabs on one session never lose an update', async ({ context }) =>
 });
 
 test('ritual mode works in airplane mode (cold start)', async ({ browser }) => {
-  const context = await browser.newContext();
+  const context = await newCtx(browser);
   const page = await context.newPage();
   await waitForReady(page);
   await page.close();

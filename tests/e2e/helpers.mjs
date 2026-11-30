@@ -1,4 +1,4 @@
-import { expect } from '@playwright/test';
+import { expect } from './fixtures.mjs';
 
 export async function waitForReady(page) {
   await page.goto('./');
