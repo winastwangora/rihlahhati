@@ -26,6 +26,11 @@
       "path": "data/reflections.json",
       "schema": "reflections",
       "required": true
+    },
+    {
+      "path": "data/checklist.json",
+      "schema": "checklist",
+      "required": false
     }
   ]
 }

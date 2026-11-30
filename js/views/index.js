@@ -8,6 +8,7 @@ import { offlineView } from './offline.js';
 import { aboutView } from './about.js';
 import { ritualHubView, ritualSessionView } from './ritual.js';
 import { onboardingView, journeyListView, journeyFormView } from './journeys.js';
+import { checklistView, agendaListView, agendaFormView } from './prepare.js';
 import { notFoundView } from './notfound.js';
 
 export const routes = [
@@ -23,6 +24,10 @@ export const routes = [
   { path: '/bantuan', tab: 'lainnya', view: placeholderView('Bantuan', 'Kartu hotel, kontak pembimbing dan kartu permintaan bantuan.', 'Fase 3') },
   { path: '/lainnya', tab: 'lainnya', view: moreView },
   { path: '/mulai', tab: 'beranda', view: onboardingView },
+  { path: '/persiapan', tab: 'lainnya', view: checklistView },
+  { path: '/agenda', tab: 'lainnya', view: agendaListView },
+  { path: '/agenda/baru', tab: 'lainnya', view: agendaFormView },
+  { path: '/agenda/:id', tab: 'lainnya', view: agendaFormView },
   { path: '/perjalanan', tab: 'lainnya', view: journeyListView },
   { path: '/perjalanan/baru', tab: 'lainnya', view: journeyFormView },
   { path: '/perjalanan/:id', tab: 'lainnya', view: journeyFormView },

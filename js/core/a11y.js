@@ -68,3 +68,31 @@ export function infoDialog({ title, paragraphs = [], closeLabel = 'Tutup' }) {
     close.focus();
   });
 }
+
+/** Text prompt dialog. Resolves the new value, or null if cancelled. */
+export function promptDialog({ title, label, value = '', confirmLabel = 'Simpan', maxlength = 200 }) {
+  const opener = document.activeElement;
+  return new Promise((resolve) => {
+    const id = `dlg-${Math.random().toString(36).slice(2)}`;
+    const input = h('input', { id: `${id}-in`, class: 'input', value, maxlength, autocomplete: 'off' });
+    let result = null;
+    const form = h('form', { method: 'dialog' },
+      h('h2', { id }, title),
+      h('div', { class: 'field' }, h('label', { for: `${id}-in` }, label), input),
+      h('div', { class: 'dialog__actions' },
+        h('button', { type: 'button', class: 'btn btn--secondary', onClick: () => dlg.close() }, 'Batal'),
+        h('button', { type: 'submit', class: 'btn' }, confirmLabel)),
+    );
+    form.addEventListener('submit', (e) => { e.preventDefault(); result = input.value; dlg.close(); });
+    const dlg = h('dialog', { class: 'dialog', aria: { labelledby: id } }, form);
+    dlg.addEventListener('close', () => {
+      dlg.remove();
+      if (opener && typeof opener.focus === 'function') opener.focus();
+      resolve(result);
+    });
+    document.body.append(dlg);
+    dlg.showModal();
+    input.focus();
+    input.select();
+  });
+}

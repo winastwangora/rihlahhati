@@ -13,7 +13,7 @@ export async function validateContent({ prod = false } = {}) {
   const warnings = [];
   const ajv = new Ajv({ allErrors: true, strict: false });
   ajv.addFormat('date', /^\d{4}-\d{2}-\d{2}$/);
-  for (const s of ['common', 'modules', 'lesson', 'references', 'fiqh-tree', 'rituals', 'reflections']) {
+  for (const s of ['common', 'modules', 'lesson', 'references', 'fiqh-tree', 'rituals', 'reflections', 'checklist']) {
     ajv.addSchema(await readJSON(`data/schemas/${s}.schema.json`));
   }
 

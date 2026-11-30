@@ -2,6 +2,8 @@ import { h, icon } from '../core/dom.js';
 
 const items = [
   ['#/perjalanan', 'compass', 'Perjalanan saya', 'Tanggal, hotel, kontak pembimbing'],
+  ['#/persiapan', 'list-checks', 'Persiapan', 'Checklist dokumen, kesehatan, perlengkapan'],
+  ['#/agenda', 'calendar', 'Agenda', 'Jadwal perjalanan dengan zona waktu'],
   ['#/bantuan', 'life-buoy', 'Bantuan & keselamatan', 'Kartu hotel, kontak, permintaan bantuan'],
   ['#/offline', 'download', 'Kesiapan offline', 'Status paket dan tes mode pesawat'],
   ['#/pengaturan', 'settings', 'Pengaturan', 'Ukuran teks, kontras, Mode Lansia'],

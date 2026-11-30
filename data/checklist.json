@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "note": "Contoh daftar. Bukan daftar resmi travel atau pemerintah.",
+  "categories": [
+    {
+      "id": "dokumen",
+      "title": "Dokumen",
+      "items": [
+        {
+          "id": "dokumen-1",
+          "text": "Paspor masih berlaku (cek ketentuan masa berlaku terbaru ke travel atau sumber resmi)"
+        },
+        {
+          "id": "dokumen-2",
+          "text": "Visa atau izin umrah sesuai ketentuan terbaru"
+        },
+        {
+          "id": "dokumen-3",
+          "text": "Tiket dan jadwal penerbangan"
+        },
+        {
+          "id": "dokumen-4",
+          "text": "Salinan dokumen penting disimpan terpisah dari aslinya"
+        }
+      ]
+    },
+    {
+      "id": "kesehatan",
+      "title": "Kesehatan",
+      "items": [
+        {
+          "id": "kesehatan-1",
+          "text": "Konsultasi kondisi kesehatan dengan tenaga kesehatan"
+        },
+        {
+          "id": "kesehatan-2",
+          "text": "Vaksinasi sesuai ketentuan resmi terbaru"
+        },
+        {
+          "id": "kesehatan-3",
+          "text": "Obat pribadi dan salinan resep"
+        }
+      ]
+    },
+    {
+      "id": "fisik",
+      "title": "Fisik",
+      "items": [
+        {
+          "id": "fisik-1",
+          "text": "Latihan berjalan secara bertahap"
+        },
+        {
+          "id": "fisik-2",
+          "text": "Alas kaki nyaman yang sudah dicoba"
+        }
+      ]
+    },
+    {
+      "id": "perlengkapan",
+      "title": "Perlengkapan",
+      "items": [
+        {
+          "id": "perlengkapan-1",
+          "text": "Pakaian ihram atau pakaian sesuai tuntunan"
+        },
+        {
+          "id": "perlengkapan-2",
+          "text": "Tas kecil untuk barang penting"
+        },
+        {
+          "id": "perlengkapan-3",
+          "text": "Botol minum"
+        }
+      ]
+    },
+    {
+      "id": "keluarga",
+      "title": "Keluarga",
+      "items": [
+        {
+          "id": "keluarga-1",
+          "text": "Kontak keluarga di rumah dicatat"
+        },
+        {
+          "id": "keluarga-2",
+          "text": "Pesan dan amanah keluarga dicatat"
+        }
+      ]
+    },
+    {
+      "id": "spiritual",
+      "title": "Spiritual",
+      "items": [
+        {
+          "id": "spiritual-1",
+          "text": "Mempelajari panduan manasik di Academy"
+        },
+        {
+          "id": "spiritual-2",
+          "text": "Menuliskan niat dan harapan di Jurnal"
+        }
+      ]
+    },
+    {
+      "id": "digital",
+      "title": "Kesiapan digital",
+      "items": [
+        {
+          "id": "digital-1",
+          "text": "Aplikasi diuji dalam mode pesawat"
+        },
+        {
+          "id": "digital-2",
+          "text": "Paket offline diunduh dan diperiksa"
+        },
+        {
+          "id": "digital-3",
+          "text": "Kartu bantuan diisi (hotel, pembimbing)"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  }
+}

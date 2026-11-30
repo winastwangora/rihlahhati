@@ -210,3 +210,14 @@ textarea.input { min-height: 8rem; resize: vertical; line-height: var(--lh); }
 .quiz__feedback[data-result="ok"] { color: var(--ok); }
 .quiz__feedback[data-result="bad"] { color: var(--danger); }
 .bookmark-btn[aria-pressed="true"] { background: var(--surface-2); }
+.check-items { list-style: none; margin: 0; padding: 0; }
+.check-item { display: flex; align-items: center; gap: var(--s-2); min-height: var(--tap); border-bottom: 1px solid var(--border); }
+.check-item:last-child { border-bottom: 0; }
+.check-item input[type="checkbox"] { width: 26px; height: 26px; flex: none; accent-color: var(--primary); }
+.check-item label { flex: 1; padding: var(--s-2) 0; cursor: pointer; }
+.check-item input:checked + label { color: var(--text-muted); text-decoration: line-through; }
+.icon-btn {
+  min-width: var(--tap-min); min-height: var(--tap-min); display: inline-grid; place-items: center;
+  border: 0; background: transparent; color: var(--text-muted); border-radius: var(--radius-sm); cursor: pointer;
+}
+.icon-btn:hover { color: var(--primary); background: var(--surface-2); }

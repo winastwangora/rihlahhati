@@ -1,0 +1,62 @@
+{
+  "$id": "checklist.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "note",
+    "categories",
+    "review"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "note": {
+      "$ref": "common.schema.json#/definitions/plainText"
+    },
+    "review": {
+      "$ref": "common.schema.json#/definitions/review"
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "items"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/definitions/id"
+          },
+          "title": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "text"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "$ref": "common.schema.json#/definitions/id"
+                },
+                "text": {
+                  "$ref": "common.schema.json#/definitions/plainText"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
