@@ -1,6 +1,6 @@
 // Content loader. Content is static JSON shipped with the app (precached).
 // In production builds, unapproved items are filtered out (PRD FR-02, §8).
-import { isPublishable } from './validation.js';
+import { isPublishable, isSafeId } from './validation.js';
 
 const cache = new Map();
 let buildInfo = null;
@@ -56,4 +56,27 @@ export async function getRitualGuide() {
     ...s, before: [], recommended: [],
     during: ['Panduan untuk tahap ini belum tersedia. Ikuti arahan pembimbing Anda.'],
   }));
+}
+
+/** One lesson; null if missing or (in production) not approved. */
+export async function getLesson(id) {
+  if (!isSafeId(id)) return null;
+  try {
+    const l = await fetchJSON(`./data/lessons/${id}.json`);
+    if ((await isProduction()) && !isPublishable(l.review)) return null;
+    return l;
+  } catch {
+    return null;
+  }
+}
+
+/** Lessons of a module, ordered. */
+export async function getModuleLessons(module) {
+  const all = await Promise.all((module.lessonIds || []).map(getLesson));
+  return all.filter(Boolean).sort((a, b) => a.order - b.order);
+}
+
+export async function getReflectionPrompts() {
+  const data = await fetchJSON('./data/reflections.json');
+  return (await gate(data.prompts)).sort((a, b) => a.order - b.order);
 }

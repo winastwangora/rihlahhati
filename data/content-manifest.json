@@ -21,6 +21,11 @@
       "path": "data/rituals.json",
       "schema": "rituals",
       "required": true
+    },
+    {
+      "path": "data/reflections.json",
+      "schema": "reflections",
+      "required": true
     }
   ]
 }

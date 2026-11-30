@@ -1,0 +1,57 @@
+{
+  "$id": "reflections.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "prompts"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "prompts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "order",
+          "stage",
+          "theme",
+          "question",
+          "referenceIds",
+          "review"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/definitions/id"
+          },
+          "order": {
+            "type": "integer"
+          },
+          "stage": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "theme": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "question": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "referenceIds": {
+            "type": "array",
+            "items": {
+              "$ref": "common.schema.json#/definitions/id"
+            }
+          },
+          "review": {
+            "$ref": "common.schema.json#/definitions/review"
+          }
+        }
+      }
+    }
+  }
+}

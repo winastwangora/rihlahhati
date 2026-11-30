@@ -1,19 +1,60 @@
 {
   "id": "lesson-m10-01",
   "moduleId": "m10",
+  "order": 1,
   "title": "Sa'i: Ikhtiar dan Tawakal",
   "durationMinutes": 10,
   "version": "0.1.0",
   "sections": [
     {
+      "type": "tujuan",
+      "text": "Setelah pelajaran ini, Anda dapat menjelaskan urutan perjalanan sa'i dan merenungkan makna ikhtiar.",
+      "referenceIds": []
+    },
+    {
       "type": "praktis",
-      "text": "[DRAFT — PLACEHOLDER] Ringkasan praktis sa'i akan diisi dari sumber yang sah setelah telaah ahli.",
+      "text": "Sa'i terdiri dari tujuh perjalanan antara Safa dan Marwah. Perjalanan ganjil dari Safa ke Marwah, perjalanan genap dari Marwah ke Safa, dan perjalanan ketujuh berakhir di Marwah.",
+      "referenceIds": []
+    },
+    {
+      "type": "dalil",
+      "text": "[DRAFT — PLACEHOLDER] Teks ayat dan terjemahan akan dimuat dari sumber resmi setelah ditelaah.",
+      "referenceIds": [
+        "quran-2-158"
+      ]
+    },
+    {
+      "type": "sejarah",
+      "text": "[DRAFT — PLACEHOLDER] Kisah Hajar dan Ismail akan ditulis dari rujukan sirah yang ditelaah.",
+      "referenceIds": []
+    },
+    {
+      "type": "hikmah",
+      "text": "[DRAFT — PLACEHOLDER] Penjelasan hikmah menunggu telaah ahli pendidikan spiritual.",
       "referenceIds": []
     },
     {
       "type": "refleksi",
       "text": "Apa usaha baik yang dapat saya lakukan dengan lebih sungguh-sungguh?",
       "referenceIds": []
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Di mana perjalanan sa'i yang ketujuh berakhir?",
+      "options": [
+        {
+          "text": "Safa",
+          "correct": false,
+          "explanation": "Perjalanan genap berakhir di Safa. Perjalanan ketujuh adalah perjalanan ganjil."
+        },
+        {
+          "text": "Marwah",
+          "correct": true,
+          "explanation": "Perjalanan ganjil berakhir di Marwah, sehingga perjalanan ketujuh berakhir di Marwah."
+        }
+      ]
     }
   ],
   "referenceIds": [

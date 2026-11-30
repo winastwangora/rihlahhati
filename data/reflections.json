@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "prompts": [
+    {
+      "id": "persiapan",
+      "order": 1,
+      "stage": "Persiapan",
+      "theme": "Taubat dan niat",
+      "question": "Apa tujuan saya berangkat?",
+      "referenceIds": [],
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "ihram",
+      "order": 2,
+      "stage": "Miqat/ihram",
+      "theme": "Kesetaraan, kesederhanaan, pengendalian diri",
+      "question": "Apa yang perlu saya lepaskan dari ego saya?",
+      "referenceIds": [],
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "talbiyah",
+      "order": 3,
+      "stage": "Talbiyah",
+      "theme": "Penghambaan dan tauhid",
+      "question": "Bagaimana saya merespons panggilan kebaikan?",
+      "referenceIds": [],
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "tawaf",
+      "order": 4,
+      "stage": "Tawaf",
+      "theme": "Orientasi kepada Allah",
+      "question": "Apa yang menjadi pusat perhatian hidup saya?",
+      "referenceIds": [],
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "maqam-ibrahim",
+      "order": 5,
+      "stage": "Maqam Ibrahim",
+      "theme": "Keteguhan dan ketaatan",
+      "question": "Nilai apa yang ingin saya pertahankan?",
+      "referenceIds": [],
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "zamzam",
+      "order": 6,
+      "stage": "Zamzam",
+      "theme": "Syukur dan harapan",
+      "question": "Nikmat apa yang perlu saya syukuri?",
+      "referenceIds": [],
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "sai",
+      "order": 7,
+      "stage": "Sa'i",
+      "theme": "Ikhtiar, sabar dan tawakal",
+      "question": "Sudahkah saya berusaha dengan sungguh-sungguh?",
+      "referenceIds": [],
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "tahallul",
+      "order": 8,
+      "stage": "Tahallul",
+      "theme": "Momentum memperbaiki diri",
+      "question": "Kebiasaan apa yang ingin saya ubah?",
+      "referenceIds": [],
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "madinah",
+      "order": 9,
+      "stage": "Madinah",
+      "theme": "Teladan Rasulullah dan adab",
+      "question": "Akhlak apa yang ingin saya praktikkan?",
+      "referenceIds": [],
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "pulang",
+      "order": 10,
+      "stage": "Pulang",
+      "theme": "Istikamah",
+      "question": "Apa komitmen kecil yang realistis?",
+      "referenceIds": [],
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    }
+  ]
+}

@@ -17,7 +17,9 @@ const fonts = [
 export const ICONS = [
   'house', 'book-open', 'compass', 'notebook-pen', 'ellipsis', 'settings', 'wifi-off',
   'circle-check', 'triangle-alert', 'chevron-right', 'life-buoy', 'hand-heart', 'info',
-  'external-link', 'refresh-cw', 'x', 'library', 'download',
+  'external-link', 'refresh-cw', 'x', 'library', 'download', 'bookmark', 'search', 'printer', 'maximize',
+  'play', 'pause', 'trash-2', 'plus', 'pencil', 'upload', 'list-checks', 'calendar', 'phone', 'languages',
+  'building-2', 'repeat', 'rotate-ccw', 'minus', 'volume-2', 'heart', 'map-pin',
 ];
 
 await mkdir(join(root, 'assets/fonts'), { recursive: true });

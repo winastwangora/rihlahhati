@@ -1,5 +1,5 @@
 import { homeView } from './home.js';
-import { catalogView, moduleView } from './learn.js';
+import { catalogView, moduleView, lessonView, hakikatView } from './learn.js';
 import { placeholderView } from './placeholder.js';
 import { moreView } from './more.js';
 import { settingsView } from './settings.js';
@@ -13,7 +13,9 @@ import { notFoundView } from './notfound.js';
 export const routes = [
   { path: '/', tab: 'beranda', view: homeView },
   { path: '/belajar', tab: 'belajar', view: catalogView },
+  { path: '/belajar/hakikat', tab: 'belajar', view: hakikatView },
   { path: '/belajar/:moduleId', tab: 'belajar', view: moduleView },
+  { path: '/belajar/:moduleId/:lessonId', tab: 'belajar', view: lessonView },
   { path: '/ibadah', tab: 'ibadah', view: ritualHubView },
   { path: '/ibadah/sesi/:id', tab: 'ibadah', view: ritualSessionView },
   { path: '/doa', tab: 'ibadah', view: placeholderView('Doa & Zikir', 'Katalog doa dengan teks Arab, transliterasi, terjemahan dan sumber.', 'Fase 3') },

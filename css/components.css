@@ -200,3 +200,13 @@ textarea.input { min-height: 8rem; resize: vertical; line-height: var(--lh); }
 .chip[aria-pressed="true"] { border-color: var(--primary); background: var(--primary); color: var(--on-primary); }
 .progress-bar { width: 100%; height: 10px; accent-color: var(--primary); }
 .label-tag { display: inline-block; font-size: calc(0.75rem * var(--text-scale)); font-weight: 700; letter-spacing: 0.06em; color: var(--primary); margin-bottom: var(--s-1); }
+
+/* ---------- Lesson reader ---------- */
+.lesson-section { padding: var(--s-4) 0; border-bottom: 1px solid var(--border); scroll-margin-top: 80px; }
+.lesson-section:focus { outline: none; box-shadow: inset 4px 0 0 var(--accent); }
+.translit { font-style: italic; color: var(--text-muted); }
+.segmented--stack { flex-direction: column; align-items: stretch; }
+.quiz__feedback { font-weight: 600; margin-top: var(--s-2); }
+.quiz__feedback[data-result="ok"] { color: var(--ok); }
+.quiz__feedback[data-result="bad"] { color: var(--danger); }
+.bookmark-btn[aria-pressed="true"] { background: var(--surface-2); }

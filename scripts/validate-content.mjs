@@ -13,7 +13,7 @@ export async function validateContent({ prod = false } = {}) {
   const warnings = [];
   const ajv = new Ajv({ allErrors: true, strict: false });
   ajv.addFormat('date', /^\d{4}-\d{2}-\d{2}$/);
-  for (const s of ['common', 'modules', 'lesson', 'references', 'fiqh-tree', 'rituals']) {
+  for (const s of ['common', 'modules', 'lesson', 'references', 'fiqh-tree', 'rituals', 'reflections']) {
     ajv.addSchema(await readJSON(`data/schemas/${s}.schema.json`));
   }
 
@@ -54,6 +54,11 @@ export async function validateContent({ prod = false } = {}) {
     const ids = [...l.referenceIds, ...l.sections.flatMap((s) => s.referenceIds)];
     for (const id of findMissingRefs(ids, refIds)) errors.push(`lesson ${l.id}: unknown reference ${id}`);
   }
+  for (const l of lessons) {
+    for (const q of l.quiz || []) {
+      if (q.options.filter((o) => o.correct).length !== 1) errors.push(`lesson ${l.id} quiz ${q.id}: exactly one correct option required`);
+    }
+  }
   for (const t of trees) {
     for (const e of checkDecisionTree(t.doc)) errors.push(`${t.path}: ${e}`);
     for (const n of t.doc.nodes) for (const id of findMissingRefs(n.referenceIds || [], refIds)) errors.push(`${t.path} node ${n.id}: unknown reference ${id}`);
@@ -66,6 +71,7 @@ export async function validateContent({ prod = false } = {}) {
     const items = d.schema === 'modules' ? d.doc.modules
       : d.schema === 'references' ? d.doc.references
         : d.schema === 'rituals' ? d.doc.steps
+        : d.schema === 'reflections' ? d.doc.prompts
         : d.schema === 'fiqh-tree' ? d.doc.nodes.map((n) => ({ id: n.id, review: { status: n.reviewStatus } }))
           : [d.doc];
     for (const it of items || []) if (!isPublishableStatus(it.review?.status)) unapproved.push(`${d.path}#${it.id} (${it.review?.status})`);
