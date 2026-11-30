@@ -1,0 +1,103 @@
+{
+  "$id": "emergency.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "contacts",
+    "safetyTips",
+    "tipsReview"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "tipsReview": {
+      "$ref": "common.schema.json#/definitions/review"
+    },
+    "safetyTips": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/definitions/plainText"
+      }
+    },
+    "contacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "country",
+          "region",
+          "number",
+          "source",
+          "verifiedAt",
+          "note",
+          "review"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/definitions/id"
+          },
+          "name": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "country": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          },
+          "region": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "number": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[+0-9 ]{2,20}$"
+          },
+          "source": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "verifiedAt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "note": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "review": {
+            "$ref": "common.schema.json#/definitions/review"
+          }
+        },
+        "if": {
+          "properties": {
+            "number": {
+              "type": "string"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verifiedAt": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

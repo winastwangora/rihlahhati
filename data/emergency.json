@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "contacts": [
+    {
+      "id": "darurat-saudi",
+      "name": "Layanan darurat Arab Saudi",
+      "country": "SA",
+      "region": "Nasional",
+      "number": null,
+      "source": null,
+      "verifiedAt": null,
+      "note": "Nomor belum diverifikasi untuk rilis ini. Tanyakan petugas, resepsionis hotel atau pembimbing.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "perwakilan-ri",
+      "name": "Perwakilan Republik Indonesia di Arab Saudi",
+      "country": "SA",
+      "region": "Riyadh / Jeddah",
+      "number": null,
+      "source": null,
+      "verifiedAt": null,
+      "note": "Kontak resmi belum diverifikasi untuk rilis ini. Periksa situs resmi Kementerian Luar Negeri RI.",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    }
+  ],
+  "safetyTips": [
+    "Jika kondisi gawat (sesak napas, nyeri dada, pingsan), segera minta bantuan petugas atau layanan medis resmi terdekat.",
+    "Aplikasi tidak mengirim SOS atau lokasi Anda secara otomatis.",
+    "Tombol panggil hanya membuka aplikasi telepon dan memerlukan sinyal seluler.",
+    "Simpan kartu hotel dan kontak pembimbing sebelum berangkat."
+  ],
+  "tipsReview": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  }
+}

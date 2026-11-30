@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "note": "Frasa perlu diperiksa penutur bahasa Arab yang kompeten sebelum rilis.",
+  "phrases": [
+    {
+      "id": "tersesat",
+      "category": "bantuan",
+      "indonesian": "Saya tersesat. Tolong bantu saya.",
+      "arabic": "لقد ضللت الطريق، من فضلك ساعدني.",
+      "transliteration": "Laqad dalaltu ath-thariq, min fadhlik sa'idni.",
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "antar-hotel",
+      "category": "hotel",
+      "indonesian": "Tolong antarkan saya ke hotel ini.",
+      "arabic": "من فضلك، أوصلني إلى هذا الفندق.",
+      "transliteration": "Min fadhlik, aushilni ila hadzal funduq.",
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "terpisah",
+      "category": "rombongan",
+      "indonesian": "Saya terpisah dari rombongan saya.",
+      "arabic": "لقد انفصلت عن مجموعتي.",
+      "transliteration": "Laqad infashaltu 'an majmu'ati.",
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "hubungi",
+      "category": "bantuan",
+      "indonesian": "Tolong hubungi nomor ini.",
+      "arabic": "من فضلك، اتصل بهذا الرقم.",
+      "transliteration": "Min fadhlik, ittashil bi hadzar raqm.",
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "dokter",
+      "category": "kesehatan",
+      "indonesian": "Saya butuh dokter.",
+      "arabic": "أحتاج إلى طبيب.",
+      "transliteration": "Ahtaju ila thabib.",
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    }
+  ]
+}

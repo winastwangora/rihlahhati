@@ -1,6 +1,5 @@
 import { homeView } from './home.js';
 import { catalogView, moduleView, lessonView, hakikatView } from './learn.js';
-import { placeholderView } from './placeholder.js';
 import { moreView } from './more.js';
 import { settingsView } from './settings.js';
 import { sourcesView } from './sources.js';
@@ -11,6 +10,7 @@ import { onboardingView, journeyListView, journeyFormView } from './journeys.js'
 import { checklistView, agendaListView, agendaFormView } from './prepare.js';
 import { journalListView, journalEditorView } from './journal.js';
 import { duaListView, duaDetailView, tasbihView } from './dua.js';
+import { safetyView, safetyCardView } from './safety.js';
 import { notFoundView } from './notfound.js';
 
 export const routes = [
@@ -27,7 +27,8 @@ export const routes = [
   { path: '/jurnal', tab: 'jurnal', view: journalListView },
   { path: '/jurnal/baru', tab: 'jurnal', view: journalEditorView },
   { path: '/jurnal/:id', tab: 'jurnal', view: journalEditorView },
-  { path: '/bantuan', tab: 'lainnya', view: placeholderView('Bantuan', 'Kartu hotel, kontak pembimbing dan kartu permintaan bantuan.', 'Fase 3') },
+  { path: '/bantuan', tab: 'lainnya', view: safetyView },
+  { path: '/bantuan/kartu/:type', tab: 'lainnya', view: safetyCardView },
   { path: '/lainnya', tab: 'lainnya', view: moreView },
   { path: '/mulai', tab: 'beranda', view: onboardingView },
   { path: '/persiapan', tab: 'lainnya', view: checklistView },

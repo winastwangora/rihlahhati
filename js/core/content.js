@@ -85,3 +85,19 @@ export async function getDuas() {
   const data = await fetchJSON('./data/duas.json');
   return (await gate(data.duas)).sort((a, b) => a.order - b.order);
 }
+
+/** Emergency contacts: a number is shown ONLY if it has a source and a validation date. */
+export async function getEmergency() {
+  const data = await fetchJSON('./data/emergency.json');
+  const prod = await isProduction();
+  return {
+    contacts: data.contacts.map((c) => ((c.number && c.source && c.verifiedAt && (!prod || isPublishable(c.review))) ? c : { ...c, number: null })),
+    safetyTips: !prod || isPublishable(data.tipsReview) ? data.safetyTips : [],
+    tipsDraft: !isPublishable(data.tipsReview),
+  };
+}
+
+export async function getPhrases() {
+  const data = await fetchJSON('./data/phrases.json');
+  return { note: data.note, phrases: await gate(data.phrases) };
+}

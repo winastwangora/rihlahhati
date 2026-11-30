@@ -36,6 +36,16 @@
       "path": "data/duas.json",
       "schema": "duas",
       "required": true
+    },
+    {
+      "path": "data/emergency.json",
+      "schema": "emergency",
+      "required": true
+    },
+    {
+      "path": "data/phrases.json",
+      "schema": "phrases",
+      "required": true
     }
   ]
 }

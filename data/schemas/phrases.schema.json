@@ -1,0 +1,66 @@
+{
+  "$id": "phrases.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "note",
+    "phrases"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "note": {
+      "$ref": "common.schema.json#/definitions/plainText"
+    },
+    "phrases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "category",
+          "indonesian",
+          "arabic",
+          "transliteration",
+          "audio",
+          "review"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/definitions/id"
+          },
+          "category": {
+            "enum": [
+              "bantuan",
+              "hotel",
+              "rombongan",
+              "kesehatan",
+              "transportasi",
+              "arah",
+              "makanan"
+            ]
+          },
+          "indonesian": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "arabic": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "transliteration": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "audio": {
+            "type": "null"
+          },
+          "review": {
+            "$ref": "common.schema.json#/definitions/review"
+          }
+        }
+      }
+    }
+  }
+}

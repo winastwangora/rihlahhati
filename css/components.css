@@ -246,3 +246,20 @@ textarea.input { min-height: 8rem; resize: vertical; line-height: var(--lh); }
 body.has-audio .app-main { padding-bottom: calc(var(--nav-h) + env(safe-area-inset-bottom) + 180px); }
 .dua-arabic { margin-bottom: var(--s-4); }
 .dua-text p:last-child { margin-bottom: 0; }
+
+/* ---------- Help cards (FR-11) ---------- */
+.help-card { background: var(--bg); }
+.help-card:fullscreen { overflow: auto; padding: var(--s-5); }
+.help-card__block, .help-card__phrase { border: 2px solid var(--text); border-radius: var(--radius); padding: var(--s-4); margin-bottom: var(--s-4); background: var(--surface); }
+.help-card__ar { font-size: calc(var(--fs-ar) * 1.25); line-height: 1.8; margin: 0 0 var(--s-2); }
+.help-card__id { font-size: var(--fs-lg); font-weight: 600; margin: 0; }
+.help-card__big { font-size: var(--fs-xl); font-weight: 700; margin: 0 0 var(--s-2); overflow-wrap: anywhere; }
+.emergency-item { padding: var(--s-3) 0; border-bottom: 1px solid var(--border); }
+.emergency-item p { margin: 0 0 var(--s-1); }
+
+@media print {
+  .app-header, .bottom-nav, .skip-link, .banner, .no-print, #update-slot, #audio-slot { display: none !important; }
+  .app-main { padding: 0 !important; margin: 0 !important; max-width: none; }
+  body { background: #fff; color: #000; }
+  .help-card__block, .help-card__phrase { break-inside: avoid; border-color: #000; }
+}
