@@ -10,6 +10,7 @@ import { ritualHubView, ritualSessionView } from './ritual.js';
 import { onboardingView, journeyListView, journeyFormView } from './journeys.js';
 import { checklistView, agendaListView, agendaFormView } from './prepare.js';
 import { journalListView, journalEditorView } from './journal.js';
+import { duaListView, duaDetailView, tasbihView } from './dua.js';
 import { notFoundView } from './notfound.js';
 
 export const routes = [
@@ -20,7 +21,9 @@ export const routes = [
   { path: '/belajar/:moduleId/:lessonId', tab: 'belajar', view: lessonView },
   { path: '/ibadah', tab: 'ibadah', view: ritualHubView },
   { path: '/ibadah/sesi/:id', tab: 'ibadah', view: ritualSessionView },
-  { path: '/doa', tab: 'ibadah', view: placeholderView('Doa & Zikir', 'Katalog doa dengan teks Arab, transliterasi, terjemahan dan sumber.', 'Fase 3') },
+  { path: '/doa', tab: 'ibadah', view: duaListView },
+  { path: '/doa/:id', tab: 'ibadah', view: duaDetailView },
+  { path: '/tasbih', tab: 'ibadah', view: tasbihView },
   { path: '/jurnal', tab: 'jurnal', view: journalListView },
   { path: '/jurnal/baru', tab: 'jurnal', view: journalEditorView },
   { path: '/jurnal/:id', tab: 'jurnal', view: journalEditorView },

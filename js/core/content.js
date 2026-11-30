@@ -80,3 +80,8 @@ export async function getReflectionPrompts() {
   const data = await fetchJSON('./data/reflections.json');
   return (await gate(data.prompts)).sort((a, b) => a.order - b.order);
 }
+
+export async function getDuas() {
+  const data = await fetchJSON('./data/duas.json');
+  return (await gate(data.duas)).sort((a, b) => a.order - b.order);
+}

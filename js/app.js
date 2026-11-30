@@ -6,6 +6,7 @@ import { registerSW, events as swEvents, applyUpdate } from './core/offline.js';
 import { getBuildInfo } from './core/content.js';
 import { routes, notFound } from './views/index.js';
 import './core/install.js';
+import { mountAudioPlayer } from './views/audio-player.js';
 import { getSetting } from './core/storage.js';
 import { navigate } from './router.js';
 
@@ -106,6 +107,7 @@ window.addEventListener('offline', updateNetStatus);
 swEvents.addEventListener('update-available', showUpdateBar);
 
 updateNetStatus();
+mountAudioPlayer(document.getElementById('audio-slot'));
 // First launch: show onboarding unless a deep link was opened.
 const onboardedMirror = (() => { try { return localStorage.getItem('rh.onboarded') === '1'; } catch { return false; } })();
 (onboardedMirror ? Promise.resolve(true) : getSetting('onboarded', false).catch(() => true))

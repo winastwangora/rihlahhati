@@ -9,6 +9,7 @@ export const PREF_DEFAULTS = Object.freeze({
   senior: false,
   reducedMotion: false,
   vibrate: false,         // optional haptic feedback on counter (FR-06)
+  arabicScale: '1',       // Arabic text size (FR-07)
 });
 
 const ALLOWED = {
@@ -18,6 +19,7 @@ const ALLOWED = {
   senior: [true, false],
   reducedMotion: [true, false],
   vibrate: [true, false],
+  arabicScale: ['1', '1.25', '1.5', '2'],
 };
 
 const MIRROR_KEY = 'rh.prefs';
@@ -40,6 +42,7 @@ export function applyPrefs(prefs, root = document.documentElement) {
   root.dataset.textScale = p.textScale;
   root.dataset.senior = String(p.senior);
   root.dataset.reducedMotion = String(p.reducedMotion);
+  root.dataset.arabicScale = p.arabicScale;
 }
 
 export function readMirror() {

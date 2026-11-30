@@ -40,7 +40,8 @@
   --fs-lg: calc(1.125rem * var(--text-scale));
   --fs-xl: calc(1.375rem * var(--text-scale));
   --fs-2xl: calc(1.75rem * var(--text-scale));
-  --fs-ar: calc(1.5rem * var(--text-scale));
+  --ar-scale: 1;
+  --fs-ar: calc(1.5rem * var(--text-scale) * var(--ar-scale));
   --lh: 1.6;
 
   /* Space (4/8 grid) */
@@ -101,3 +102,7 @@
 :root[data-text-scale="1.15"] { --text-scale: 1.15; }
 :root[data-text-scale="1.3"]  { --text-scale: 1.3; }
 :root[data-text-scale="1.5"]  { --text-scale: 1.5; }
+
+:root[data-arabic-scale="1.25"] { --ar-scale: 1.25; }
+:root[data-arabic-scale="1.5"]  { --ar-scale: 1.5; }
+:root[data-arabic-scale="2"]    { --ar-scale: 2; }

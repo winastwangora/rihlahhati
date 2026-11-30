@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "duas": [
+    {
+      "id": "talbiyah",
+      "order": 1,
+      "context": "ihram",
+      "title": "Talbiyah",
+      "arabic": null,
+      "transliteration": null,
+      "translation": null,
+      "status": "belum_ditetapkan",
+      "sourceNote": "Lafal, transliterasi dan terjemahan akan diambil dari sumber yang sah setelah ditelaah.",
+      "referenceIds": [],
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "doa-safar",
+      "order": 2,
+      "context": "perjalanan",
+      "title": "Doa bepergian",
+      "arabic": null,
+      "transliteration": null,
+      "translation": null,
+      "status": "belum_ditetapkan",
+      "sourceNote": "Teks menunggu kurasi dari sumber yang sah.",
+      "referenceIds": [],
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "doa-masuk-masjid",
+      "order": 3,
+      "context": "umum",
+      "title": "Doa masuk masjid",
+      "arabic": null,
+      "transliteration": null,
+      "translation": null,
+      "status": "belum_ditetapkan",
+      "sourceNote": "Teks menunggu kurasi dari sumber yang sah.",
+      "referenceIds": [],
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "zikir-tawaf",
+      "order": 4,
+      "context": "tawaf",
+      "title": "Zikir dan doa saat tawaf",
+      "arabic": null,
+      "transliteration": null,
+      "translation": null,
+      "status": "belum_ditetapkan",
+      "sourceNote": "Tidak ada doa khusus yang diwajibkan untuk tiap putaran. Rincian bacaan yang dianjurkan menunggu telaah ahli.",
+      "referenceIds": [],
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "doa-safa-marwah",
+      "order": 5,
+      "context": "sai",
+      "title": "Bacaan di Safa dan Marwah",
+      "arabic": null,
+      "transliteration": null,
+      "translation": null,
+      "status": "belum_ditetapkan",
+      "sourceNote": "Teks menunggu kurasi dari sumber yang sah.",
+      "referenceIds": [],
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "doa-ziarah-madinah",
+      "order": 6,
+      "context": "madinah",
+      "title": "Adab dan doa di Madinah",
+      "arabic": null,
+      "transliteration": null,
+      "translation": null,
+      "status": "belum_ditetapkan",
+      "sourceNote": "Teks menunggu kurasi dari sumber yang sah.",
+      "referenceIds": [],
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    }
+  ]
+}

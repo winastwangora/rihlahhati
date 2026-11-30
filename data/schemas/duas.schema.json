@@ -1,0 +1,131 @@
+{
+  "$id": "duas.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "duas"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "duas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "order",
+          "context",
+          "title",
+          "arabic",
+          "transliteration",
+          "translation",
+          "status",
+          "sourceNote",
+          "referenceIds",
+          "audio",
+          "review"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/definitions/id"
+          },
+          "order": {
+            "type": "integer"
+          },
+          "context": {
+            "enum": [
+              "umum",
+              "perjalanan",
+              "ihram",
+              "tawaf",
+              "sai",
+              "madinah"
+            ]
+          },
+          "title": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "arabic": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "common.schema.json#/definitions/plainText"
+              }
+            ]
+          },
+          "transliteration": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "common.schema.json#/definitions/plainText"
+              }
+            ]
+          },
+          "translation": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "common.schema.json#/definitions/plainText"
+              }
+            ]
+          },
+          "status": {
+            "enum": [
+              "bersumber",
+              "umum",
+              "anjuran",
+              "belum_ditetapkan"
+            ]
+          },
+          "sourceNote": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "referenceIds": {
+            "type": "array",
+            "items": {
+              "$ref": "common.schema.json#/definitions/id"
+            }
+          },
+          "audio": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "path",
+                  "packageId"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "path": {
+                    "type": "string",
+                    "pattern": "^assets/audio/[a-z0-9/_-]+\\.(mp3|m4a|ogg|wav)$"
+                  },
+                  "packageId": {
+                    "type": "string"
+                  }
+                }
+              }
+            ]
+          },
+          "review": {
+            "$ref": "common.schema.json#/definitions/review"
+          }
+        }
+      }
+    }
+  }
+}
