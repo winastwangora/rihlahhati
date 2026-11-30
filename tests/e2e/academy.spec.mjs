@@ -34,7 +34,7 @@ test('catalog search filters modules; Home offers continue learning', async ({ p
   await page.getByLabel('Cari modul').fill('madinah');
   await expect(page.getByRole('list', { name: 'Daftar modul' }).getByRole('listitem')).toHaveCount(1);
   await page.goto('./#/belajar/m10/lesson-m10-01');
-  await expect(page.locator('h1')).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: "Sa'i: Ikhtiar dan Tawakal" })).toBeVisible();
   await page.goto('./#/');
   await page.locator('#continue-learning').click();
   await expect(page.getByRole('heading', { level: 1, name: "Sa'i: Ikhtiar dan Tawakal" })).toBeVisible();

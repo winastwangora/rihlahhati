@@ -9,6 +9,7 @@ import { aboutView } from './about.js';
 import { ritualHubView, ritualSessionView } from './ritual.js';
 import { onboardingView, journeyListView, journeyFormView } from './journeys.js';
 import { checklistView, agendaListView, agendaFormView } from './prepare.js';
+import { journalListView, journalEditorView } from './journal.js';
 import { notFoundView } from './notfound.js';
 
 export const routes = [
@@ -20,7 +21,9 @@ export const routes = [
   { path: '/ibadah', tab: 'ibadah', view: ritualHubView },
   { path: '/ibadah/sesi/:id', tab: 'ibadah', view: ritualSessionView },
   { path: '/doa', tab: 'ibadah', view: placeholderView('Doa & Zikir', 'Katalog doa dengan teks Arab, transliterasi, terjemahan dan sumber.', 'Fase 3') },
-  { path: '/jurnal', tab: 'jurnal', view: placeholderView('Jurnal', 'Muhasabah pribadi yang tersimpan hanya di perangkat ini.', 'Fase 3') },
+  { path: '/jurnal', tab: 'jurnal', view: journalListView },
+  { path: '/jurnal/baru', tab: 'jurnal', view: journalEditorView },
+  { path: '/jurnal/:id', tab: 'jurnal', view: journalEditorView },
   { path: '/bantuan', tab: 'lainnya', view: placeholderView('Bantuan', 'Kartu hotel, kontak pembimbing dan kartu permintaan bantuan.', 'Fase 3') },
   { path: '/lainnya', tab: 'lainnya', view: moreView },
   { path: '/mulai', tab: 'beranda', view: onboardingView },

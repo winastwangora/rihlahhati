@@ -256,7 +256,8 @@ export async function ritualSessionView({ params, onLeave }) {
           h('summary', {}, 'Sesudahnya: refleksi (opsional)'),
           h('p', { class: 'card__eyebrow' }, `REFLEKSI · ${g.reflection.theme}`),
           h('p', {}, g.reflection.question),
-          h('p', { class: 'field__hint' }, 'Tidak wajib diisi. Jurnal tersedia pada tahap berikutnya.'),
+          h('a', { class: 'btn btn--secondary', href: `#/jurnal/baru?prompt=${g.id === 'selesai' ? 'pulang' : g.id}` }, 'Tulis di jurnal'),
+          h('p', { class: 'field__hint' }, 'Tidak wajib diisi.'),
         ),
         editable ? h('button', {
           type: 'button', id: 'mark-step', class: 'btn btn--secondary',
