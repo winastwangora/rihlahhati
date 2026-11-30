@@ -1,0 +1,33 @@
+{
+  "$id": "lesson.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["id", "moduleId", "title", "durationMinutes", "version", "sections", "referenceIds", "review", "assets"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "$ref": "common.schema.json#/definitions/id" },
+    "moduleId": { "$ref": "common.schema.json#/definitions/id" },
+    "title": { "$ref": "common.schema.json#/definitions/plainText" },
+    "durationMinutes": { "type": "integer", "minimum": 1, "maximum": 30 },
+    "version": { "$ref": "common.schema.json#/definitions/semver" },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["type", "text", "referenceIds"],
+        "additionalProperties": false,
+        "properties": {
+          "type": { "enum": ["tujuan", "ringkasan", "materi", "dalil", "fikih", "sejarah", "hikmah", "refleksi", "praktis", "contoh", "penjelasan"] },
+          "text": { "$ref": "common.schema.json#/definitions/plainText" },
+          "arabic": { "$ref": "common.schema.json#/definitions/plainText" },
+          "transliteration": { "$ref": "common.schema.json#/definitions/plainText" },
+          "referenceIds": { "type": "array", "items": { "$ref": "common.schema.json#/definitions/id" } }
+        }
+      }
+    },
+    "referenceIds": { "type": "array", "items": { "$ref": "common.schema.json#/definitions/id" } },
+    "review": { "$ref": "common.schema.json#/definitions/review" },
+    "assets": { "type": "array", "items": { "type": "string" } }
+  }
+}

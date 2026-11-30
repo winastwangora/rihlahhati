@@ -1,0 +1,27 @@
+import { h, icon } from '../core/dom.js';
+
+const items = [
+  ['#/bantuan', 'life-buoy', 'Bantuan & keselamatan', 'Kartu hotel, kontak, permintaan bantuan'],
+  ['#/offline', 'download', 'Kesiapan offline', 'Status paket dan tes mode pesawat'],
+  ['#/pengaturan', 'settings', 'Pengaturan', 'Ukuran teks, kontras, Mode Lansia'],
+  ['#/sumber', 'library', 'Sumber & rujukan', 'Nusuk, Kemenag, Al-Qur\'an, hadis'],
+  ['#/tentang', 'info', 'Tentang aplikasi', 'Versi, batasan, privasi'],
+];
+
+export function moreView() {
+  return h('section', {},
+    h('h1', {}, 'Lainnya'),
+    h('ul', { class: 'list' },
+      items.map(([href, ic, title, meta]) => h('li', {},
+        h('a', { class: 'list-item', href },
+          icon(ic),
+          h('span', { class: 'list-item__body' },
+            h('span', { class: 'list-item__title' }, title),
+            h('span', { class: 'list-item__meta' }, meta),
+          ),
+          icon('chevron-right', { size: 'sm' }),
+        ),
+      )),
+    ),
+  );
+}

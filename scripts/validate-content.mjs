@@ -1,0 +1,83 @@
+// Validates all content against JSON Schema plus cross-file rules.
+// --prod: fail if any required content is not approved/published (PRD §8, T15).
+import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import Ajv from 'ajv';
+import { findDuplicateIds, findMissingRefs, findMarkup, isPublishableStatus, checkDecisionTree } from './lib/content-checks.mjs';
+
+const root = new URL('..', import.meta.url).pathname;
+const readJSON = async (p) => JSON.parse(await readFile(join(root, p), 'utf8'));
+
+export async function validateContent({ prod = false } = {}) {
+  const errors = [];
+  const warnings = [];
+  const ajv = new Ajv({ allErrors: true, strict: false });
+  ajv.addFormat('date', /^\d{4}-\d{2}-\d{2}$/);
+  for (const s of ['common', 'modules', 'lesson', 'references', 'fiqh-tree']) {
+    ajv.addSchema(await readJSON(`data/schemas/${s}.schema.json`));
+  }
+
+  const manifest = await readJSON('data/content-manifest.json');
+  const docs = new Map();
+  for (const f of manifest.files) {
+    let doc;
+    try { doc = await readJSON(f.path); } catch (e) { errors.push(`${f.path}: cannot read/parse (${e.message})`); continue; }
+    const validate = ajv.getSchema(`${f.schema}.schema.json`);
+    if (!validate) { errors.push(`${f.path}: unknown schema ${f.schema}`); continue; }
+    if (!validate(doc)) for (const e of validate.errors) errors.push(`${f.path}${e.instancePath}: ${e.message}`);
+    for (const p of findMarkup(doc)) errors.push(`${f.path} ${p}: markup/script not allowed in content`);
+    docs.set(f.path, { ...f, doc });
+  }
+
+  const byType = (schema) => [...docs.values()].filter((d) => d.schema === schema);
+  const modules = byType('modules').flatMap((d) => d.doc.modules || []);
+  const references = byType('references').flatMap((d) => d.doc.references || []);
+  const lessons = byType('lesson').map((d) => d.doc);
+  const trees = byType('fiqh-tree');
+
+  for (const [label, items] of [['module', modules], ['reference', references], ['lesson', lessons]]) {
+    for (const id of findDuplicateIds(items)) errors.push(`duplicate ${label} id: ${id}`);
+  }
+
+  const moduleIds = new Set(modules.map((m) => m.id));
+  const refIds = new Set(references.map((r) => r.id));
+  const lessonIds = new Set(lessons.map((l) => l.id));
+
+  for (const m of modules) for (const id of findMissingRefs(m.lessonIds, lessonIds)) errors.push(`module ${m.id}: unknown lesson ${id}`);
+  for (const l of lessons) {
+    if (!moduleIds.has(l.moduleId)) errors.push(`lesson ${l.id}: unknown module ${l.moduleId}`);
+    const ids = [...l.referenceIds, ...l.sections.flatMap((s) => s.referenceIds)];
+    for (const id of findMissingRefs(ids, refIds)) errors.push(`lesson ${l.id}: unknown reference ${id}`);
+  }
+  for (const t of trees) {
+    for (const e of checkDecisionTree(t.doc)) errors.push(`${t.path}: ${e}`);
+    for (const n of t.doc.nodes) for (const id of findMissingRefs(n.referenceIds || [], refIds)) errors.push(`${t.path} node ${n.id}: unknown reference ${id}`);
+  }
+
+  // Review gate
+  const unapproved = [];
+  for (const d of docs.values()) {
+    if (!d.required) continue;
+    const items = d.schema === 'modules' ? d.doc.modules
+      : d.schema === 'references' ? d.doc.references
+        : d.schema === 'fiqh-tree' ? d.doc.nodes.map((n) => ({ id: n.id, review: { status: n.reviewStatus } }))
+          : [d.doc];
+    for (const it of items || []) if (!isPublishableStatus(it.review?.status)) unapproved.push(`${d.path}#${it.id} (${it.review?.status})`);
+  }
+  if (unapproved.length) {
+    const msg = `${unapproved.length} required item(s) not approved`;
+    if (prod) errors.push(`PRODUCTION GATE: ${msg}:\n    ${unapproved.join('\n    ')}`);
+    else warnings.push(`${msg} — shown with DRAFT label in development builds only`);
+  }
+
+  return { errors, warnings, files: docs.size };
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const prod = process.argv.includes('--prod');
+  const { errors, warnings, files } = await validateContent({ prod });
+  for (const w of warnings) console.warn(`warn: ${w}`);
+  for (const e of errors) console.error(`error: ${e}`);
+  console.log(`${files} content file(s) checked, ${errors.length} error(s), ${warnings.length} warning(s)${prod ? ' [prod]' : ''}`);
+  process.exit(errors.length ? 1 : 0);
+}

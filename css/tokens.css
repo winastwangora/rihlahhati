@@ -1,0 +1,103 @@
+/* Design tokens — PRD §6.1. Gold is decoration/accent only, never small text. */
+@font-face { font-family: 'Plus Jakarta Sans'; src: url('../assets/fonts/plus-jakarta-sans-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Plus Jakarta Sans'; src: url('../assets/fonts/plus-jakarta-sans-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Plus Jakarta Sans'; src: url('../assets/fonts/plus-jakarta-sans-700.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Noto Naskh Arabic'; src: url('../assets/fonts/noto-naskh-arabic-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Noto Naskh Arabic'; src: url('../assets/fonts/noto-naskh-arabic-700.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+
+:root {
+  /* Brand palette */
+  --c-emerald: #175C48;
+  --c-deep-green: #103C31;
+  --c-gold: #C5A46D;
+  --c-ivory: #FAF9F5;
+  --c-charcoal: #29322E;
+
+  /* Semantic (light) */
+  --bg: var(--c-ivory);
+  --surface: #FFFFFF;
+  --surface-2: #F1EFE7;
+  --text: var(--c-charcoal);
+  --text-muted: #56615C;          /* 6.1:1 on ivory */
+  --primary: var(--c-emerald);    /* 7.4:1 on ivory */
+  --primary-strong: var(--c-deep-green);
+  --on-primary: #FFFFFF;
+  --accent: var(--c-gold);
+  --border: #DAD6C8;
+  --focus: #0B5FFF;
+  --warn-bg: #FFF4D6;
+  --warn-text: #5C4300;
+  --danger: #A32020;
+  --ok: #1E6B3A;
+  --shadow: 0 1px 2px rgb(16 60 49 / 0.06), 0 4px 12px rgb(16 60 49 / 0.06);
+
+  /* Type */
+  --font-ui: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-ar: 'Noto Naskh Arabic', 'Geeza Pro', 'Traditional Arabic', serif;
+  --text-scale: 1;
+  --fs-sm: calc(0.875rem * var(--text-scale));
+  --fs-base: calc(1rem * var(--text-scale));
+  --fs-lg: calc(1.125rem * var(--text-scale));
+  --fs-xl: calc(1.375rem * var(--text-scale));
+  --fs-2xl: calc(1.75rem * var(--text-scale));
+  --fs-ar: calc(1.5rem * var(--text-scale));
+  --lh: 1.6;
+
+  /* Space (4/8 grid) */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px;
+
+  /* Shape */
+  --radius-sm: 12px;
+  --radius: 16px;
+  --radius-lg: 20px;
+
+  /* Touch targets (FR-10) */
+  --tap-min: 48px;
+  --tap: 56px;
+
+  --nav-h: 64px;
+  --read-max: 42rem;
+  --dur: 160ms;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0E1C18; --surface: #15261F; --surface-2: #1C3129;
+    --text: #EDEBE3; --text-muted: #B4BDB8;
+    --primary: #6CC4A3; --primary-strong: #8FD6BB; --on-primary: #0B1A15;
+    --border: #2C443A; --focus: #8AB4FF;
+    --warn-bg: #3A2F10; --warn-text: #F3DFA6; --danger: #FF8A8A; --ok: #7FD49B;
+    --shadow: none;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0E1C18; --surface: #15261F; --surface-2: #1C3129;
+  --text: #EDEBE3; --text-muted: #B4BDB8;
+  --primary: #6CC4A3; --primary-strong: #8FD6BB; --on-primary: #0B1A15;
+  --border: #2C443A; --focus: #8AB4FF;
+  --warn-bg: #3A2F10; --warn-text: #F3DFA6; --danger: #FF8A8A; --ok: #7FD49B;
+  --shadow: none;
+  color-scheme: dark;
+}
+
+/* High contrast (FR-10) */
+:root[data-contrast="high"] {
+  --bg: #FFFFFF; --surface: #FFFFFF; --surface-2: #F2F2F2;
+  --text: #000000; --text-muted: #1A1A1A;
+  --primary: #0A3D2F; --primary-strong: #000000; --on-primary: #FFFFFF;
+  --border: #000000; --focus: #0040FF;
+  color-scheme: light;
+}
+:root[data-contrast="high"][data-theme="dark"] {
+  --bg: #000000; --surface: #000000; --surface-2: #141414;
+  --text: #FFFFFF; --text-muted: #F0F0F0;
+  --primary: #9CF2CF; --primary-strong: #FFFFFF; --on-primary: #000000;
+  --border: #FFFFFF; --focus: #FFD400;
+  color-scheme: dark;
+}
+
+:root[data-text-scale="1.15"] { --text-scale: 1.15; }
+:root[data-text-scale="1.3"]  { --text-scale: 1.3; }
+:root[data-text-scale="1.5"]  { --text-scale: 1.5; }

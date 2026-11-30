@@ -1,0 +1,26 @@
+import { homeView } from './home.js';
+import { catalogView, moduleView } from './learn.js';
+import { placeholderView } from './placeholder.js';
+import { moreView } from './more.js';
+import { settingsView } from './settings.js';
+import { sourcesView } from './sources.js';
+import { offlineView } from './offline.js';
+import { aboutView } from './about.js';
+import { notFoundView } from './notfound.js';
+
+export const routes = [
+  { path: '/', tab: 'beranda', view: homeView },
+  { path: '/belajar', tab: 'belajar', view: catalogView },
+  { path: '/belajar/:moduleId', tab: 'belajar', view: moduleView },
+  { path: '/ibadah', tab: 'ibadah', view: placeholderView('Ibadah', 'Panduan manasik, penghitung tawaf & sa\'i, doa dan audio.', 'Fase 2') },
+  { path: '/doa', tab: 'ibadah', view: placeholderView('Doa & Zikir', 'Katalog doa dengan teks Arab, transliterasi, terjemahan dan sumber.', 'Fase 3') },
+  { path: '/jurnal', tab: 'jurnal', view: placeholderView('Jurnal', 'Muhasabah pribadi yang tersimpan hanya di perangkat ini.', 'Fase 3') },
+  { path: '/bantuan', tab: 'lainnya', view: placeholderView('Bantuan', 'Kartu hotel, kontak pembimbing dan kartu permintaan bantuan.', 'Fase 3') },
+  { path: '/lainnya', tab: 'lainnya', view: moreView },
+  { path: '/pengaturan', tab: 'lainnya', view: settingsView },
+  { path: '/sumber', tab: 'lainnya', view: sourcesView },
+  { path: '/offline', tab: 'lainnya', view: offlineView },
+  { path: '/tentang', tab: 'lainnya', view: aboutView },
+];
+
+export const notFound = { tab: null, view: notFoundView };

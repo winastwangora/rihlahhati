@@ -1,0 +1,13 @@
+/* Senior Mode (FR-10): larger targets, larger type, simplified home. */
+:root[data-senior="true"] {
+  --tap-min: 56px;
+  --tap: 64px;
+  --nav-h: 72px;
+}
+:root[data-senior="true"] body { font-size: calc(var(--fs-base) * 1.1); }
+:root[data-senior="true"] .tile { min-height: 128px; font-size: var(--fs-xl); }
+:root[data-senior="true"] .senior-grid { display: grid; grid-template-columns: 1fr; gap: var(--s-3); }
+@media (min-width: 420px) {
+  :root[data-senior="true"] .senior-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+:root[data-senior="true"] .bottom-nav a { font-size: calc(0.875rem * var(--text-scale)); }

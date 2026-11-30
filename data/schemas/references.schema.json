@@ -1,0 +1,31 @@
+{
+  "$id": "references.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["schemaVersion", "references"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "title", "publisher", "url", "edition", "locator", "license", "note", "verifiedAt", "review"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "common.schema.json#/definitions/id" },
+          "type": { "enum": ["quran", "hadith", "book", "website", "official", "other"] },
+          "title": { "$ref": "common.schema.json#/definitions/plainText" },
+          "publisher": { "type": ["string", "null"] },
+          "url": { "type": ["string", "null"], "pattern": "^https://" },
+          "edition": { "type": ["string", "null"] },
+          "locator": { "type": ["string", "null"] },
+          "license": { "type": ["string", "null"] },
+          "note": { "type": ["string", "null"] },
+          "verifiedAt": { "type": ["string", "null"], "format": "date" },
+          "review": { "$ref": "common.schema.json#/definitions/review" }
+        }
+      }
+    }
+  }
+}

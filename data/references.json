@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "references": [
+    {
+      "id": "quran-kemenag",
+      "type": "website",
+      "title": "Al-Qur'an Kemenag",
+      "publisher": "Kementerian Agama RI",
+      "url": "https://quran.kemenag.go.id/",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Sumber teks dan terjemahan Al-Qur'an. Edisi yang dipakai perlu ditetapkan.",
+      "verifiedAt": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "kemenag",
+      "type": "website",
+      "title": "Kementerian Agama RI",
+      "publisher": "Kementerian Agama RI",
+      "url": "https://kemenag.go.id/",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Rujukan tuntunan manasik resmi. Edisi yang berlaku perlu ditetapkan.",
+      "verifiedAt": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "nusuk",
+      "type": "website",
+      "title": "Nusuk",
+      "publisher": "Kerajaan Arab Saudi",
+      "url": "https://www.nusuk.sa/",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Layanan resmi perizinan dan informasi umrah. Rihlah Hati tidak berafiliasi dengan Nusuk.",
+      "verifiedAt": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "haj-gov-sa",
+      "type": "website",
+      "title": "Kementerian Haji dan Umrah Saudi",
+      "publisher": "Kerajaan Arab Saudi",
+      "url": "https://haj.gov.sa/",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Aturan perjalanan dapat berubah; periksa informasi terbaru.",
+      "verifiedAt": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "sunnah-com",
+      "type": "website",
+      "title": "Sunnah.com",
+      "publisher": null,
+      "url": "https://sunnah.com/",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Rujukan hadis. Edisi dan penomoran harus dicocokkan dengan ahli.",
+      "verifiedAt": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "quran-2-158",
+      "type": "quran",
+      "title": "QS Al-Baqarah 158",
+      "publisher": null,
+      "url": null,
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Placeholder rujukan. Teks dan terjemahan belum dimasukkan; menunggu kurasi dari sumber sah.",
+      "verifiedAt": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "lesson-m10-01",
+  "moduleId": "m10",
+  "title": "Sa'i: Ikhtiar dan Tawakal",
+  "durationMinutes": 10,
+  "version": "0.1.0",
+  "sections": [
+    {
+      "type": "praktis",
+      "text": "[DRAFT — PLACEHOLDER] Ringkasan praktis sa'i akan diisi dari sumber yang sah setelah telaah ahli.",
+      "referenceIds": []
+    },
+    {
+      "type": "refleksi",
+      "text": "Apa usaha baik yang dapat saya lakukan dengan lebih sungguh-sungguh?",
+      "referenceIds": []
+    }
+  ],
+  "referenceIds": [
+    "quran-2-158"
+  ],
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  },
+  "assets": []
+}

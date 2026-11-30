@@ -1,0 +1,29 @@
+{
+  "$id": "modules.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["schemaVersion", "modules"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "modules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "code", "order", "title", "summary", "outcome", "lessonIds", "version", "review"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "common.schema.json#/definitions/id" },
+          "code": { "type": "string", "pattern": "^M\\d{2}$" },
+          "order": { "type": "integer", "minimum": 1 },
+          "title": { "$ref": "common.schema.json#/definitions/plainText" },
+          "summary": { "$ref": "common.schema.json#/definitions/plainText" },
+          "outcome": { "$ref": "common.schema.json#/definitions/plainText" },
+          "lessonIds": { "type": "array", "items": { "$ref": "common.schema.json#/definitions/id" }, "uniqueItems": true },
+          "version": { "$ref": "common.schema.json#/definitions/semver" },
+          "review": { "$ref": "common.schema.json#/definitions/review" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "0.1.0",
+  "files": [
+    {
+      "path": "data/modules.json",
+      "schema": "modules",
+      "required": true
+    },
+    {
+      "path": "data/references.json",
+      "schema": "references",
+      "required": true
+    },
+    {
+      "path": "data/lessons/lesson-m10-01.json",
+      "schema": "lesson",
+      "required": true
+    }
+  ]
+}
