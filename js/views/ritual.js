@@ -48,6 +48,8 @@ export async function ritualHubView() {
     h('div', { class: 'grid-2 section-gap' },
       h('a', { class: 'tile', href: '#/doa' }, icon('hand-heart'), h('span', {}, 'Doa & zikir')),
       h('a', { class: 'tile', href: '#/bantuan' }, icon('life-buoy'), h('span', {}, 'Bantuan')),
+      h('a', { class: 'tile', href: '#/salat' }, icon('calendar'), h('span', {}, 'Jadwal salat')),
+      h('a', { class: 'tile', href: '#/kiblat' }, icon('compass'), h('span', {}, 'Arah kiblat')),
     ),
     done.length ? h('div', { class: 'section-gap' }, h('h2', {}, 'Riwayat sesi'), done.map((s) => sessionCard(s, false))) : null,
   );

@@ -14,6 +14,7 @@ import { safetyView, safetyCardView } from './safety.js';
 import { searchView, bookmarksView, backupView } from './tools.js';
 import { phrasesView, phraseLargeView } from './phrases.js';
 import { programView } from './program.js';
+import { prayerView, qiblaView } from './prayer.js';
 import { notFoundView } from './notfound.js';
 
 export const routes = [
@@ -45,6 +46,8 @@ export const routes = [
   { path: '/cari', tab: null, view: searchView },
   { path: '/frasa', tab: 'lainnya', view: phrasesView },
   { path: '/program', tab: 'jurnal', view: programView },
+  { path: '/salat', tab: 'ibadah', view: prayerView },
+  { path: '/kiblat', tab: 'ibadah', view: qiblaView },
   { path: '/frasa/:id', tab: 'lainnya', view: phraseLargeView },
   { path: '/tanda', tab: 'lainnya', view: bookmarksView },
   { path: '/cadangan', tab: 'lainnya', view: backupView },

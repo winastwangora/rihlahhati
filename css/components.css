@@ -269,3 +269,15 @@ body.has-audio .app-main { padding-bottom: calc(var(--nav-h) + env(safe-area-ins
 .phrase__huge { font-size: calc(var(--fs-ar) * 1.8); }
 .phrase .translit { margin-bottom: var(--s-1); }
 .program__activity { font-size: var(--fs-lg); }
+
+/* ---------- Prayer times & qibla ---------- */
+.times { width: 100%; border-collapse: collapse; font-size: var(--fs-lg); }
+.times th, .times td { padding: var(--s-2) 0; border-bottom: 1px solid var(--border); text-align: left; }
+.times td { text-align: right; font-variant-numeric: tabular-nums; font-weight: 700; }
+.times tr.is-next th, .times tr.is-next td { color: var(--primary); }
+.times .badge { margin-left: var(--s-2); }
+.qibla__deg { font-size: calc(2.5rem * var(--text-scale)); font-weight: 700; color: var(--primary); margin: 0; }
+.qibla__dial { width: min(240px, 70vw); display: block; margin: var(--s-4) auto 0; }
+.qibla__ring { fill: var(--surface-2); stroke: var(--border); stroke-width: 2; }
+.qibla__n { fill: var(--text); font-size: 18px; font-weight: 700; }
+.qibla__arrow { fill: var(--primary); }
