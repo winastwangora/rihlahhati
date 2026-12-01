@@ -71,6 +71,11 @@
       "path": "data/maps.json",
       "schema": "maps",
       "required": false
+    },
+    {
+      "path": "data/sim3d.json",
+      "schema": "sim3d",
+      "required": false
     }
   ]
 }

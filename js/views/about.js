@@ -19,7 +19,7 @@ export async function aboutView() {
       h('ul', {},
         h('li', {}, 'Tanpa akun dan tanpa analitik pihak ketiga.'),
         h('li', {}, 'Data Anda disimpan hanya di perangkat ini dan tidak dikirim ke server.'),
-        h('li', {}, 'Penyimpanan lokal belum dienkripsi. Siapa pun yang membuka perangkat Anda dapat membacanya.'),
+        h('li', {}, 'Penyimpanan lokal tidak dienkripsi, kecuali isi jurnal bila Anda mengaktifkan brankas jurnal (opsional, berbasis kata sandi).'),
         h('li', {}, 'Server hosting tetap dapat mencatat log akses teknis saat aplikasi diunduh.'),
       ),
     ),

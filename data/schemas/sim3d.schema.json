@@ -1,0 +1,55 @@
+{
+  "$id": "sim3d.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "note",
+    "hotspots",
+    "review"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "note": {
+      "$ref": "common.schema.json#/definitions/plainText"
+    },
+    "review": {
+      "$ref": "common.schema.json#/definitions/review"
+    },
+    "hotspots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "text",
+          "position"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/definitions/id"
+          },
+          "label": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "text": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "position": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+              "type": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

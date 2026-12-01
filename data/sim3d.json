@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "note": "Model skematis, tidak berskala dan bukan representasi navigasi terkini. Arah dan posisi perlu ditelaah ahli.",
+  "hotspots": [
+    {
+      "id": "kabah",
+      "label": "Ka'bah",
+      "text": "Pusat tawaf. Jemaah berjalan mengelilinginya berlawanan arah jarum jam.",
+      "position": [
+        0,
+        14,
+        0
+      ]
+    },
+    {
+      "id": "garis-awal",
+      "label": "Garis awal",
+      "text": "Tawaf dimulai dan diakhiri di garis yang sejajar dengan Hajar Aswad.",
+      "position": [
+        12,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "safa",
+      "label": "Safa",
+      "text": "Sa'i dimulai dari Safa.",
+      "position": [
+        46,
+        5,
+        33
+      ]
+    },
+    {
+      "id": "marwah",
+      "label": "Marwah",
+      "text": "Perjalanan sa'i ketujuh berakhir di Marwah.",
+      "position": [
+        46,
+        5,
+        -33
+      ]
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  }
+}

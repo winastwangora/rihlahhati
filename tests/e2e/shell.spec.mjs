@@ -66,7 +66,7 @@ test('no false "ready" when a precached file fails checksum', async ({ browser }
   await context.close();
 });
 
-for (const route of ['#/', '#/belajar', '#/belajar/m01', '#/belajar/hakikat', '#/belajar/m10/lesson-m10-01', '#/ibadah', '#/doa', '#/doa/talbiyah', '#/tasbih', '#/jurnal', '#/jurnal/baru', '#/bantuan', '#/bantuan/kartu/hotel', '#/bantuan/kartu/tolong', '#/persiapan', '#/agenda', '#/perjalanan', '#/perjalanan/baru', '#/mulai', '#/cari', '#/tanda', '#/cadangan', '#/lainnya', '#/pengaturan', '#/offline', '#/sumber', '#/tentang', '#/frasa', '#/frasa/tersesat', '#/program', '#/salat', '#/kiblat', '#/sirah', '#/sirah/kabah', '#/fikih', '#/simulasi', '#/peta', '#/peta/masjidil-haram', '#/peta/demo-denah']) {
+for (const route of ['#/', '#/belajar', '#/belajar/m01', '#/belajar/hakikat', '#/belajar/m10/lesson-m10-01', '#/ibadah', '#/doa', '#/doa/talbiyah', '#/tasbih', '#/jurnal', '#/jurnal/baru', '#/bantuan', '#/bantuan/kartu/hotel', '#/bantuan/kartu/tolong', '#/persiapan', '#/agenda', '#/perjalanan', '#/perjalanan/baru', '#/mulai', '#/cari', '#/tanda', '#/cadangan', '#/lainnya', '#/pengaturan', '#/offline', '#/sumber', '#/tentang', '#/frasa', '#/frasa/tersesat', '#/program', '#/salat', '#/kiblat', '#/sirah', '#/sirah/kabah', '#/fikih', '#/simulasi', '#/peta', '#/peta/masjidil-haram', '#/peta/demo-denah', '#/jurnal/brankas', '#/simulasi/3d']) {
   test(`320px has no horizontal scroll: ${route}`, async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 640 });
     await page.goto('./' + route);

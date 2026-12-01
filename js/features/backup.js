@@ -58,7 +58,9 @@ const RULES = {
   ritualEvents: (r) => UUID.test(r.id) && UUID.test(r.sessionId) && isStr(r.action, 40) && depthOk(r),
   checklistItems: (r) => UUID.test(r.id) && isStr(r.journeyId, 64) && isStr(r.category, 30) && isStr(r.text, 200) && typeof r.done === 'boolean',
   itinerary: (r) => UUID.test(r.id) && isStr(r.journeyId, 64) && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(r.localDateTime) && isStr(r.timeZone, 64) && isStr(r.title, 120) && depthOk(r),
-  journals: (r) => UUID.test(r.id) && isStr(r.body, 20000) && isStr(r.category, 20) && optStr(r.title, 120) && ISO.test(r.createdAt) && depthOk(r),
+  journals: (r) => UUID.test(r.id) && isStr(r.category, 20) && ISO.test(r.createdAt) && depthOk(r)
+    && ((isStr(r.body, 20000) && optStr(r.title, 120) && r.encrypted === undefined)
+      || (r.body === undefined && isObj(r.encrypted) && isStr(r.encrypted.iv, 64) && isStr(r.encrypted.ct, 60000))),
   bookmarks: (r) => Object.hasOwn(BOOKMARK_TYPES, r.type) && SAFE_ID.test(r.contentId) && isStr(r.title, 200) && isStr(r.href, 300) && /^#\/[A-Za-z0-9/_?=&%.-]*$/.test(r.href),
   commitments: (r) => UUID.test(r.id) && isStr(r.journeyId, 64) && depthOk(r),
 };
@@ -92,6 +94,26 @@ export async function readBackupFile(file) {
   return { ...validateBackup(obj), backup: obj };
 }
 
+/**
+ * Vault compatibility (P2). Returns an error message or null.
+ * - merge is only allowed when both sides use the same vault (same salt) or neither has one.
+ * - replace is always allowed (the backup's vault settings travel with its encrypted entries).
+ */
+export function vaultCompat(backup, localMeta, mode) {
+  const settings = backup.data.settings || [];
+  const theirMeta = settings.find((r) => r.key === 'vault')?.value || null;
+  const hasCipher = (backup.data.journals || []).some((j) => j.encrypted);
+  const hasPlain = (backup.data.journals || []).some((j) => !j.encrypted);
+  if (hasCipher && !theirMeta) return 'Cadangan berisi jurnal terenkripsi tanpa data brankas. Berkas tidak lengkap.';
+  if (mode === 'replace') {
+    if (hasCipher && !backup.data.settings) return 'Cadangan terenkripsi harus menyertakan pengaturan.';
+    return null;
+  }
+  if (localMeta && hasPlain) return 'Brankas jurnal aktif di perangkat ini. Gabungkan hanya cadangan dari brankas yang sama, atau pilih "Ganti".';
+  if (hasCipher && (!localMeta || localMeta.salt !== theirMeta.salt)) return 'Jurnal di cadangan dienkripsi dengan brankas lain. Pilih "Ganti" untuk memulihkannya.';
+  return null;
+}
+
 /* ------------------------------------------------------------------- apply */
 /**
  * mode 'replace': clears the stores present in the backup, then writes them.
@@ -103,6 +125,10 @@ export async function applyBackup(backup, mode) {
   if (!v.ok) throw Object.assign(new Error(v.errors.join(' ')), { code: 'invalid' });
   if (!['merge', 'replace'].includes(mode)) throw new Error('Mode impor tidak dikenal.');
   const stores = Object.keys(backup.data);
+  const db0 = await getDB();
+  const localMeta = (await withTx(db0, 'settings', 'readonly', (s) => s.settings.get('vault')))?.value || null;
+  const problem = vaultCompat(backup, localMeta, mode);
+  if (problem) throw Object.assign(new Error(problem), { code: 'vault' });
   const db = await getDB();
   return withTx(db, stores, 'readwrite', async (s) => {
     const result = {};

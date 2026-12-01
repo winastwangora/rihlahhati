@@ -2,7 +2,7 @@
 
 PWA statis, offline-first, tanpa akun dan tanpa backend. Spesifikasi: PRD v1.0.
 
-> **Status: Fase 4 selesai — P0 dan P1 tersedia dalam bentuk DRAFT.** Semua konten berstatus DRAFT dan belum ditelaah ahli. Ini bukan panduan ibadah yang disahkan.
+> **Status: P0, P1 dan P2 tersedia dalam bentuk DRAFT.** Semua konten berstatus DRAFT dan belum ditelaah ahli. Ini bukan panduan ibadah yang disahkan.
 
 ## Menjalankan
 
@@ -80,6 +80,13 @@ Service worker butuh `localhost` atau HTTPS.
 | FR-16 | `#/program` | Program sukarela 30 hari (4 minggu), selesai/lewati/sesuaikan, jeda/hentikan, kartu pengingat di Beranda. Tanpa runtunan/skor. |
 | FR-17 | `#/salat`, `#/kiblat` | Kalkulasi lokal (Umm al-Qura + aturan Ramadan, Kemenag 20°/18°, MWL), zona tetap, Asar standar/Hanafi. Diuji ±2 menit terhadap pustaka `adhan` (devDependency). Kiblat: rumus great-circle, lokasi opsional tidak disimpan, kompas opsional dengan fallback. |
 | FR-18 | `#/peta` | Penampil denah SVG (zoom/pan/keyboard, penanda, sumber & versi) dari paket opsional `peta`. Denah nyata belum ada — tampil daftar landmark. Diuji dengan denah contoh fixture. |
+
+## P2
+
+| PRD | Layar | Catatan |
+|---|---|---|
+| FR-08 (P2) | `#/jurnal/brankas` | Brankas jurnal opsional. Judul + isi catatan dan draf dienkripsi AES-GCM 256; kunci dari kata sandi via PBKDF2-SHA256 600.000 iterasi, salt acak 16 byte, IV acak per enkripsi; kunci hanya di memori, terkunci otomatis 10 menit / saat aplikasi dibuka ulang. Kategori & tanggal tidak dienkripsi. Aktifkan/ganti/nonaktifkan = tulis ulang atomik. Cadangan membawa ciphertext; gabung hanya antar-brankas yang sama. **Parameter perlu ditelaah reviewer keamanan.** |
+| FR-19 | `#/simulasi/3d` | Three.js r187 (subset, di-bundle esbuild, MIT) + model `.glb` skematis yang dibuat skrip — keduanya di paket opsional `model-3d`, dimuat malas, tidak pernah saat startup. Orbit kamera, hotspot dengan daftar alternatif teks, walkthrough (tawaf berlawanan jarum jam lalu sa'i), reduced motion, fallback 2D tanpa WebGL. Bangun ulang: `npm run vendor:3d`. |
 
 ## Struktur
 
