@@ -17,7 +17,7 @@ const leaf = (id) => ({ id, type: 'answer', answer: 'x', referenceIds: ['r1'], r
 const q = (id, ...next) => ({ id, type: 'question', question: 'q', options: next.map((n) => ({ label: n, nextId: n })), reviewStatus: 'draft' });
 
 test('valid decision tree has no errors', () => {
-  assert.deepEqual(checkDecisionTree({ rootId: 'a', nodes: [q('a', 'b', 'c'), leaf('b'), { id: 'c', type: 'referral', reviewStatus: 'draft' }] }), []);
+  assert.deepEqual(checkDecisionTree({ rootId: 'a', nodes: [q('a', 'b', 'c'), leaf('b'), { id: 'c', type: 'referral', answer: 'tanya pembimbing', reviewStatus: 'draft' }] }), []);
 });
 
 test('decision tree: cycle, orphan, unknown target, leaf without reference', () => {

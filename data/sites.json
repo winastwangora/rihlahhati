@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "sites": [
+    {
+      "id": "kabah",
+      "order": 1,
+      "name": "Ka'bah",
+      "nameAr": "الكعبة",
+      "city": "makkah",
+      "category": "manasik",
+      "visit": "Pusat pelaksanaan tawaf.",
+      "period": "[DRAFT — PLACEHOLDER] Periode sejarah menunggu telaah ahli sirah.",
+      "history": "[DRAFT — PLACEHOLDER] Ringkasan sejarah akan ditulis dari rujukan sirah yang ditelaah.",
+      "hikmah": "[DRAFT — PLACEHOLDER] Hikmah menunggu telaah ahli pendidikan spiritual.",
+      "adab": "[DRAFT — PLACEHOLDER] Adab kunjungan menunggu telaah ahli.",
+      "disputed": null,
+      "referenceIds": [],
+      "photos": [],
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "safa-marwah",
+      "order": 2,
+      "name": "Safa dan Marwah",
+      "nameAr": "الصفا والمروة",
+      "city": "makkah",
+      "category": "manasik",
+      "visit": "Tempat pelaksanaan sa'i.",
+      "period": "[DRAFT — PLACEHOLDER] Periode sejarah menunggu telaah ahli sirah.",
+      "history": "[DRAFT — PLACEHOLDER] Ringkasan sejarah akan ditulis dari rujukan sirah yang ditelaah.",
+      "hikmah": "[DRAFT — PLACEHOLDER] Hikmah menunggu telaah ahli pendidikan spiritual.",
+      "adab": "[DRAFT — PLACEHOLDER] Adab kunjungan menunggu telaah ahli.",
+      "disputed": null,
+      "referenceIds": [],
+      "photos": [],
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "maqam-ibrahim",
+      "order": 3,
+      "name": "Maqam Ibrahim",
+      "nameAr": "مقام إبراهيم",
+      "city": "makkah",
+      "category": "terkait",
+      "visit": "Amalan di sekitarnya adalah anjuran, bukan rukun umrah.",
+      "period": "[DRAFT — PLACEHOLDER] Periode sejarah menunggu telaah ahli sirah.",
+      "history": "[DRAFT — PLACEHOLDER] Ringkasan sejarah akan ditulis dari rujukan sirah yang ditelaah.",
+      "hikmah": "[DRAFT — PLACEHOLDER] Hikmah menunggu telaah ahli pendidikan spiritual.",
+      "adab": "[DRAFT — PLACEHOLDER] Adab kunjungan menunggu telaah ahli.",
+      "disputed": null,
+      "referenceIds": [],
+      "photos": [],
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "zamzam",
+      "order": 4,
+      "name": "Zamzam",
+      "nameAr": "زمزم",
+      "city": "makkah",
+      "category": "terkait",
+      "visit": "Minum air Zamzam adalah anjuran, bukan rukun umrah.",
+      "period": "[DRAFT — PLACEHOLDER] Periode sejarah menunggu telaah ahli sirah.",
+      "history": "[DRAFT — PLACEHOLDER] Ringkasan sejarah akan ditulis dari rujukan sirah yang ditelaah.",
+      "hikmah": "[DRAFT — PLACEHOLDER] Hikmah menunggu telaah ahli pendidikan spiritual.",
+      "adab": "[DRAFT — PLACEHOLDER] Adab kunjungan menunggu telaah ahli.",
+      "disputed": null,
+      "referenceIds": [],
+      "photos": [],
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "gua-hira",
+      "order": 5,
+      "name": "Gua Hira",
+      "nameAr": "غار حراء",
+      "city": "makkah",
+      "category": "ziarah",
+      "visit": "Ziarah opsional, bukan bagian manasik umrah. Pendakian berat dan curam; aplikasi tidak menyarankan pendakian. Pertimbangkan kondisi fisik dan ikuti aturan setempat.",
+      "period": "[DRAFT — PLACEHOLDER] Periode sejarah menunggu telaah ahli sirah.",
+      "history": "[DRAFT — PLACEHOLDER] Ringkasan sejarah akan ditulis dari rujukan sirah yang ditelaah.",
+      "hikmah": "[DRAFT — PLACEHOLDER] Hikmah menunggu telaah ahli pendidikan spiritual.",
+      "adab": "[DRAFT — PLACEHOLDER] Adab kunjungan menunggu telaah ahli.",
+      "disputed": null,
+      "referenceIds": [],
+      "photos": [],
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "gua-tsur",
+      "order": 6,
+      "name": "Gua Tsur",
+      "nameAr": "غار ثور",
+      "city": "makkah",
+      "category": "ziarah",
+      "visit": "Ziarah opsional, bukan bagian manasik umrah. Pendakian berat; aplikasi tidak menyarankan pendakian. Ikuti aturan setempat.",
+      "period": "[DRAFT — PLACEHOLDER] Periode sejarah menunggu telaah ahli sirah.",
+      "history": "[DRAFT — PLACEHOLDER] Ringkasan sejarah akan ditulis dari rujukan sirah yang ditelaah.",
+      "hikmah": "[DRAFT — PLACEHOLDER] Hikmah menunggu telaah ahli pendidikan spiritual.",
+      "adab": "[DRAFT — PLACEHOLDER] Adab kunjungan menunggu telaah ahli.",
+      "disputed": null,
+      "referenceIds": [],
+      "photos": [],
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "masjid-nabawi",
+      "order": 7,
+      "name": "Masjid Nabawi",
+      "nameAr": "المسجد النبوي",
+      "city": "madinah",
+      "category": "ziarah",
+      "visit": "Ziarah ke Madinah bukan bagian manasik umrah. Ikuti aturan akses dan jadwal kunjungan resmi.",
+      "period": "[DRAFT — PLACEHOLDER] Periode sejarah menunggu telaah ahli sirah.",
+      "history": "[DRAFT — PLACEHOLDER] Ringkasan sejarah akan ditulis dari rujukan sirah yang ditelaah.",
+      "hikmah": "[DRAFT — PLACEHOLDER] Hikmah menunggu telaah ahli pendidikan spiritual.",
+      "adab": "[DRAFT — PLACEHOLDER] Adab kunjungan menunggu telaah ahli.",
+      "disputed": null,
+      "referenceIds": [],
+      "photos": [],
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "masjid-quba",
+      "order": 8,
+      "name": "Masjid Quba",
+      "nameAr": "مسجد قباء",
+      "city": "madinah",
+      "category": "ziarah",
+      "visit": "Ziarah opsional, bukan bagian manasik umrah.",
+      "period": "[DRAFT — PLACEHOLDER] Periode sejarah menunggu telaah ahli sirah.",
+      "history": "[DRAFT — PLACEHOLDER] Ringkasan sejarah akan ditulis dari rujukan sirah yang ditelaah.",
+      "hikmah": "[DRAFT — PLACEHOLDER] Hikmah menunggu telaah ahli pendidikan spiritual.",
+      "adab": "[DRAFT — PLACEHOLDER] Adab kunjungan menunggu telaah ahli.",
+      "disputed": null,
+      "referenceIds": [],
+      "photos": [],
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "uhud",
+      "order": 9,
+      "name": "Uhud",
+      "nameAr": "جبل أحد",
+      "city": "madinah",
+      "category": "ziarah",
+      "visit": "Ziarah opsional, bukan bagian manasik umrah. Jangan mendaki area yang dilarang.",
+      "period": "[DRAFT — PLACEHOLDER] Periode sejarah menunggu telaah ahli sirah.",
+      "history": "[DRAFT — PLACEHOLDER] Ringkasan sejarah akan ditulis dari rujukan sirah yang ditelaah.",
+      "hikmah": "[DRAFT — PLACEHOLDER] Hikmah menunggu telaah ahli pendidikan spiritual.",
+      "adab": "[DRAFT — PLACEHOLDER] Adab kunjungan menunggu telaah ahli.",
+      "disputed": null,
+      "referenceIds": [],
+      "photos": [],
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    }
+  ]
+}

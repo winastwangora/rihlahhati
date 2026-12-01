@@ -1,0 +1,136 @@
+{
+  "$id": "sites.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "sites"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "sites": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "order",
+          "name",
+          "nameAr",
+          "city",
+          "category",
+          "visit",
+          "period",
+          "history",
+          "hikmah",
+          "adab",
+          "disputed",
+          "referenceIds",
+          "photos",
+          "audio",
+          "review"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/definitions/id"
+          },
+          "order": {
+            "type": "integer"
+          },
+          "name": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "nameAr": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "city": {
+            "enum": [
+              "makkah",
+              "madinah"
+            ]
+          },
+          "category": {
+            "enum": [
+              "manasik",
+              "terkait",
+              "ziarah"
+            ]
+          },
+          "visit": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "period": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "history": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "hikmah": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "adab": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "disputed": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "note"
+                ],
+                "properties": {
+                  "note": {
+                    "$ref": "common.schema.json#/definitions/plainText"
+                  }
+                }
+              }
+            ]
+          },
+          "referenceIds": {
+            "type": "array",
+            "items": {
+              "$ref": "common.schema.json#/definitions/id"
+            }
+          },
+          "photos": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "path",
+                "license",
+                "credit"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "license": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "credit": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "audio": {
+            "type": "null"
+          },
+          "review": {
+            "$ref": "common.schema.json#/definitions/review"
+          }
+        }
+      }
+    }
+  }
+}

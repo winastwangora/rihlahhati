@@ -101,3 +101,20 @@ export async function getPhrases() {
   const data = await fetchJSON('./data/phrases.json');
   return { note: data.note, phrases: await gate(data.phrases) };
 }
+
+export async function getSites() {
+  const data = await fetchJSON('./data/sites.json');
+  return (await gate(data.sites)).sort((a, b) => a.order - b.order);
+}
+
+/** Fiqh decision tree. In production, unapproved leaves become a neutral referral. */
+export async function getFiqhTree() {
+  const tree = await fetchJSON('./data/fiqh-tree.json');
+  if (!(await isProduction())) return tree;
+  return {
+    ...tree,
+    nodes: tree.nodes.map((n) => (n.type === 'question' || ['approved', 'published'].includes(n.reviewStatus) ? n : {
+      ...n, type: 'referral', answer: 'Jawaban untuk kasus ini belum tersedia. Tanyakan kepada pembimbing Anda.', referenceIds: [],
+    })),
+  };
+}

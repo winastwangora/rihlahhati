@@ -1,7 +1,7 @@
 // FR-20: search, bookmarks, backup & restore.
 import { h, icon, fill } from '../core/dom.js';
 import { announce, confirmDialog } from '../core/a11y.js';
-import { getModules, getModuleLessons, getDuas, getReferences, getReflectionPrompts, getPhrases, getRitualGuide, getBuildInfo } from '../core/content.js';
+import { getModules, getModuleLessons, getDuas, getReferences, getReflectionPrompts, getPhrases, getRitualGuide, getBuildInfo, getSites } from '../core/content.js';
 import { buildIndex, search, excerpt } from '../features/search.js';
 import { listBookmarks, toggleBookmark, TYPES } from '../features/bookmarks.js';
 import { exportData, backupFileName, readBackupFile, applyBackup, wipeAllUserData } from '../features/backup.js';
@@ -11,7 +11,7 @@ import { navigate } from '../router.js';
 let indexPromise = null;
 async function getIndex() {
   indexPromise ||= (async () => {
-    const [modules, duas, refs, prompts, { phrases }, guide] = await Promise.all([getModules(), getDuas(), getReferences(), getReflectionPrompts(), getPhrases(), getRitualGuide()]);
+    const [modules, duas, refs, prompts, { phrases }, guide, sites] = await Promise.all([getModules(), getDuas(), getReferences(), getReflectionPrompts(), getPhrases(), getRitualGuide(), getSites()]);
     const lessons = (await Promise.all(modules.map(getModuleLessons))).flat();
     return buildIndex([
       ...modules.map((m) => ({ type: 'Modul', id: m.id, title: `${m.code} · ${m.title}`, text: `${m.summary} ${m.outcome}`, href: `#/belajar/${m.id}` })),
@@ -20,6 +20,7 @@ async function getIndex() {
       ...refs.map((r) => ({ type: 'Sumber', id: r.id, title: r.title, text: `${r.publisher || ''} ${r.note || ''}`, href: `#/sumber?ref=${r.id}` })),
       ...prompts.map((p) => ({ type: 'Refleksi', id: p.id, title: `${p.stage}: ${p.theme}`, text: p.question, href: `#/belajar/hakikat` })),
       ...phrases.map((p) => ({ type: 'Frasa', id: p.id, title: p.indonesian, text: p.transliteration, href: `#/frasa/${p.id}` })),
+      ...sites.map((x) => ({ type: 'Sirah', id: x.id, title: x.name, text: x.visit, href: `#/sirah/${x.id}` })),
       ...guide.map((g) => ({ type: 'Panduan ibadah', id: g.id, title: g.title, text: g.during.join(' '), href: '#/ibadah' })),
     ]);
   })();

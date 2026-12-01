@@ -281,3 +281,8 @@ body.has-audio .app-main { padding-bottom: calc(var(--nav-h) + env(safe-area-ins
 .qibla__ring { fill: var(--surface-2); stroke: var(--border); stroke-width: 2; }
 .qibla__n { fill: var(--text); font-size: 18px; font-weight: 700; }
 .qibla__arrow { fill: var(--primary); }
+.btn--block { width: 100%; justify-content: flex-start; text-align: left; }
+.fiqh-q { font-weight: 700; font-size: var(--fs-lg); margin-bottom: var(--s-3); padding: 0; }
+.fiqh-trail { font-size: var(--fs-sm); color: var(--text-muted); padding-left: 1.25em; }
+.explore-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-2); margin-bottom: var(--s-4); }
+.explore-row .tile { min-height: 96px; font-size: var(--fs-base); }

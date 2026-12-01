@@ -2,30 +2,94 @@
   "$id": "fiqh-tree.schema.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "type": "object",
-  "required": ["schemaVersion", "rootId", "nodes"],
+  "required": [
+    "schemaVersion",
+    "rootId",
+    "nodes"
+  ],
   "properties": {
-    "schemaVersion": { "const": 1 },
-    "rootId": { "$ref": "common.schema.json#/definitions/id" },
+    "schemaVersion": {
+      "const": 1
+    },
+    "rootId": {
+      "$ref": "common.schema.json#/definitions/id"
+    },
     "nodes": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "type", "reviewStatus"],
+        "required": [
+          "id",
+          "type",
+          "reviewStatus"
+        ],
         "properties": {
-          "id": { "$ref": "common.schema.json#/definitions/id" },
-          "type": { "enum": ["question", "answer", "referral"] },
-          "question": { "$ref": "common.schema.json#/definitions/plainText" },
+          "id": {
+            "$ref": "common.schema.json#/definitions/id"
+          },
+          "type": {
+            "enum": [
+              "question",
+              "answer",
+              "referral"
+            ]
+          },
+          "question": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
           "options": {
             "type": "array",
             "items": {
               "type": "object",
-              "required": ["label", "nextId"],
-              "properties": { "label": { "type": "string" }, "nextId": { "$ref": "common.schema.json#/definitions/id" } }
+              "required": [
+                "label",
+                "nextId"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "nextId": {
+                  "$ref": "common.schema.json#/definitions/id"
+                }
+              }
             }
           },
-          "answer": { "$ref": "common.schema.json#/definitions/plainText" },
-          "referenceIds": { "type": "array", "items": { "$ref": "common.schema.json#/definitions/id" } },
-          "reviewStatus": { "enum": ["draft", "in_review", "revision", "approved", "published", "archived"] }
+          "answer": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "referenceIds": {
+            "type": "array",
+            "items": {
+              "$ref": "common.schema.json#/definitions/id"
+            }
+          },
+          "reviewStatus": {
+            "enum": [
+              "draft",
+              "in_review",
+              "revision",
+              "approved",
+              "published",
+              "archived"
+            ]
+          },
+          "madhhabNote": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "limits": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "link": {
+            "type": "string",
+            "pattern": "^#/[a-z0-9/-]*$"
+          }
         }
       }
     }

@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "rootId": "root",
+  "nodes": [
+    {
+      "id": "root",
+      "type": "question",
+      "question": "Apa yang ingin Anda tanyakan?",
+      "options": [
+        {
+          "label": "Ragu jumlah putaran tawaf atau sa'i",
+          "nextId": "ragu"
+        },
+        {
+          "label": "Kondisi saat ihram",
+          "nextId": "ihram"
+        },
+        {
+          "label": "Wudu batal saat tawaf",
+          "nextId": "wudu"
+        },
+        {
+          "label": "Kondisi khusus perempuan",
+          "nextId": "perempuan"
+        },
+        {
+          "label": "Sakit atau tidak kuat berjalan",
+          "nextId": "sakit"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "ragu",
+      "type": "question",
+      "question": "Ibadah mana yang sedang Anda lakukan?",
+      "options": [
+        {
+          "label": "Tawaf",
+          "nextId": "ragu-tawaf"
+        },
+        {
+          "label": "Sa'i",
+          "nextId": "ragu-sai"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "ragu-tawaf",
+      "type": "referral",
+      "answer": "[DRAFT] Jawaban terkurasi untuk kasus ini belum tersedia. Tanyakan kepada pembimbing Anda. Angka di penghitung hanya catatan pribadi; aplikasi tidak dapat memastikan jumlah putaran.",
+      "madhhabNote": null,
+      "limits": "Aplikasi tidak menerbitkan fatwa dan tidak menghitung dam.",
+      "referenceIds": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "ragu-sai",
+      "type": "referral",
+      "answer": "[DRAFT] Jawaban terkurasi untuk kasus ini belum tersedia. Tanyakan kepada pembimbing Anda. Angka di penghitung hanya catatan pribadi.",
+      "madhhabNote": null,
+      "limits": "Aplikasi tidak menerbitkan fatwa dan tidak menghitung dam.",
+      "referenceIds": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "ihram",
+      "type": "question",
+      "question": "Apa yang terjadi?",
+      "options": [
+        {
+          "label": "Saya melanggar larangan ihram tanpa sengaja",
+          "nextId": "ihram-langgar"
+        },
+        {
+          "label": "Saya ragu tentang miqat",
+          "nextId": "ihram-miqat"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "ihram-langgar",
+      "type": "referral",
+      "answer": "[DRAFT] Jawaban terkurasi untuk kasus ini belum tersedia. Tanyakan kepada pembimbing tentang ketentuan yang berlaku. Aplikasi tidak menghitung dam.",
+      "madhhabNote": null,
+      "limits": "Aplikasi tidak menerbitkan fatwa dan tidak menghitung dam.",
+      "referenceIds": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "ihram-miqat",
+      "type": "referral",
+      "answer": "[DRAFT] Jawaban terkurasi untuk kasus ini belum tersedia. Tanyakan kepada pembimbing atau petugas resmi tentang miqat Anda.",
+      "madhhabNote": null,
+      "limits": "Aplikasi tidak menerbitkan fatwa dan tidak menghitung dam.",
+      "referenceIds": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wudu",
+      "type": "referral",
+      "answer": "[DRAFT] Jawaban terkurasi untuk kasus ini belum tersedia. Tanyakan kepada pembimbing tentang ketentuan tawaf ketika wudu batal.",
+      "madhhabNote": null,
+      "limits": "Aplikasi tidak menerbitkan fatwa dan tidak menghitung dam.",
+      "referenceIds": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "perempuan",
+      "type": "referral",
+      "answer": "[DRAFT] Jawaban terkurasi untuk kasus ini belum tersedia. Ketentuan kondisi khusus perempuan perlu dijelaskan oleh pembimbing atau ustazah yang Anda percayai.",
+      "madhhabNote": null,
+      "limits": "Aplikasi tidak menerbitkan fatwa dan tidak menghitung dam.",
+      "referenceIds": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "sakit",
+      "type": "question",
+      "question": "Apakah kondisinya gawat (sesak napas, nyeri dada, pingsan)?",
+      "options": [
+        {
+          "label": "Ya, gawat",
+          "nextId": "sakit-gawat"
+        },
+        {
+          "label": "Tidak, hanya lelah atau sulit berjalan",
+          "nextId": "sakit-ringan"
+        }
+      ],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "sakit-gawat",
+      "type": "referral",
+      "answer": "Segera minta bantuan petugas atau layanan medis resmi terdekat. Urusan ibadah dapat ditanyakan setelah kondisi aman.",
+      "madhhabNote": null,
+      "limits": "Materi kesehatan bersifat edukasi.",
+      "referenceIds": [],
+      "reviewStatus": "draft",
+      "link": "#/bantuan"
+    },
+    {
+      "id": "sakit-ringan",
+      "type": "referral",
+      "answer": "[DRAFT] Jawaban terkurasi untuk kasus ini belum tersedia. Tanyakan kepada pembimbing tentang keringanan dan layanan bantuan mobilitas resmi di masjid.",
+      "madhhabNote": null,
+      "limits": "Aplikasi tidak menerbitkan fatwa dan tidak menghitung dam.",
+      "referenceIds": [],
+      "reviewStatus": "draft"
+    }
+  ]
+}

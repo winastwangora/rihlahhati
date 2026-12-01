@@ -52,6 +52,7 @@ export function checkDecisionTree(tree) {
     if (n.type !== 'question' && opts.length > 0) errors.push(`leaf ${n.id} must not have options`);
     for (const o of opts) if (!byId.has(o.nextId)) errors.push(`node ${n.id} → unknown ${o.nextId}`);
     if (n.type === 'answer' && !(n.referenceIds && n.referenceIds.length)) errors.push(`answer ${n.id} has no references`);
+    if (n.type !== 'question' && !n.answer) errors.push(`leaf ${n.id} has no answer text`);
   }
   // DFS for reachability + cycles
   const state = new Map(); // 1 = visiting, 2 = done

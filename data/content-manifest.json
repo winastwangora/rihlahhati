@@ -51,6 +51,16 @@
       "path": "data/transformation.json",
       "schema": "transformation",
       "required": true
+    },
+    {
+      "path": "data/sites.json",
+      "schema": "sites",
+      "required": false
+    },
+    {
+      "path": "data/fiqh-tree.json",
+      "schema": "fiqh-tree",
+      "required": false
     }
   ]
 }

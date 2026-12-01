@@ -13,7 +13,7 @@ export async function validateContent({ prod = false } = {}) {
   const warnings = [];
   const ajv = new Ajv({ allErrors: true, strict: false });
   ajv.addFormat('date', /^\d{4}-\d{2}-\d{2}$/);
-  for (const s of ['common', 'modules', 'lesson', 'references', 'fiqh-tree', 'rituals', 'reflections', 'checklist', 'duas', 'emergency', 'phrases', 'transformation']) {
+  for (const s of ['common', 'modules', 'lesson', 'references', 'fiqh-tree', 'rituals', 'reflections', 'checklist', 'duas', 'emergency', 'phrases', 'transformation', 'sites']) {
     ajv.addSchema(await readJSON(`data/schemas/${s}.schema.json`));
   }
 
@@ -84,6 +84,7 @@ export async function validateContent({ prod = false } = {}) {
         : d.schema === 'emergency' ? [...d.doc.contacts, { id: 'safetyTips', review: d.doc.tipsReview }]
         : d.schema === 'phrases' ? d.doc.phrases
         : d.schema === 'transformation' ? [{ id: 'transformation', review: d.doc.review }]
+        : d.schema === 'sites' ? d.doc.sites
         : d.schema === 'fiqh-tree' ? d.doc.nodes.map((n) => ({ id: n.id, review: { status: n.reviewStatus } }))
           : [d.doc];
     for (const it of items || []) if (!isPublishableStatus(it.review?.status)) unapproved.push(`${d.path}#${it.id} (${it.review?.status})`);
