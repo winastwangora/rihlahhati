@@ -12,6 +12,8 @@ import { journalListView, journalEditorView } from './journal.js';
 import { duaListView, duaDetailView, tasbihView } from './dua.js';
 import { safetyView, safetyCardView } from './safety.js';
 import { searchView, bookmarksView, backupView } from './tools.js';
+import { phrasesView, phraseLargeView } from './phrases.js';
+import { programView } from './program.js';
 import { notFoundView } from './notfound.js';
 
 export const routes = [
@@ -41,6 +43,9 @@ export const routes = [
   { path: '/perjalanan/:id', tab: 'lainnya', view: journeyFormView },
   { path: '/pengaturan', tab: 'lainnya', view: settingsView },
   { path: '/cari', tab: null, view: searchView },
+  { path: '/frasa', tab: 'lainnya', view: phrasesView },
+  { path: '/program', tab: 'jurnal', view: programView },
+  { path: '/frasa/:id', tab: 'lainnya', view: phraseLargeView },
   { path: '/tanda', tab: 'lainnya', view: bookmarksView },
   { path: '/cadangan', tab: 'lainnya', view: backupView },
   { path: '/sumber', tab: 'lainnya', view: sourcesView },

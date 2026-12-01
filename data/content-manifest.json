@@ -46,6 +46,11 @@
       "path": "data/phrases.json",
       "schema": "phrases",
       "required": true
+    },
+    {
+      "path": "data/transformation.json",
+      "schema": "transformation",
+      "required": true
     }
   ]
 }

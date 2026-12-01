@@ -19,7 +19,7 @@ async function getIndex() {
       ...duas.map((d) => ({ type: 'Doa', id: d.id, title: d.title, text: [d.translation, d.transliteration, d.sourceNote].filter(Boolean).join(' '), href: `#/doa/${d.id}` })),
       ...refs.map((r) => ({ type: 'Sumber', id: r.id, title: r.title, text: `${r.publisher || ''} ${r.note || ''}`, href: `#/sumber?ref=${r.id}` })),
       ...prompts.map((p) => ({ type: 'Refleksi', id: p.id, title: `${p.stage}: ${p.theme}`, text: p.question, href: `#/belajar/hakikat` })),
-      ...phrases.map((p) => ({ type: 'Frasa', id: p.id, title: p.indonesian, text: p.transliteration, href: '#/bantuan/kartu/tolong' })),
+      ...phrases.map((p) => ({ type: 'Frasa', id: p.id, title: p.indonesian, text: p.transliteration, href: `#/frasa/${p.id}` })),
       ...guide.map((g) => ({ type: 'Panduan ibadah', id: g.id, title: g.title, text: g.during.join(' '), href: '#/ibadah' })),
     ]);
   })();

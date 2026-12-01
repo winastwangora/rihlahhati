@@ -34,6 +34,9 @@ export async function journalListView() {
     h('h1', {}, 'Jurnal'),
     h('p', { class: 'page-intro' }, 'Muhasabah pribadi, tanpa penilaian dan tanpa kewajiban.'),
     h('a', { class: 'btn btn--lg', href: '#/jurnal/baru', id: 'journal-new' }, icon('pencil', { size: 'sm' }), 'Tulis catatan'),
+    h('a', { class: 'list-item section-gap', href: '#/program' }, icon('calendar'),
+      h('span', { class: 'list-item__body' }, h('span', { class: 'list-item__title' }, 'Program 30 hari setelah umrah'), h('span', { class: 'list-item__meta' }, 'Komitmen kecil, sukarela')),
+      icon('chevron-right', { size: 'sm' })),
     privacyNote(),
     entries.length === 0 ? h('div', { class: 'state' }, icon('notebook-pen'), h('p', {}, 'Belum ada catatan.')) : [
       h('details', { class: 'disclosure', open: true },

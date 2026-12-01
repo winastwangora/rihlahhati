@@ -1,0 +1,56 @@
+{
+  "$id": "transformation.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "note",
+    "days",
+    "review"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "note": {
+      "$ref": "common.schema.json#/definitions/plainText"
+    },
+    "review": {
+      "$ref": "common.schema.json#/definitions/review"
+    },
+    "days": {
+      "type": "array",
+      "minItems": 30,
+      "maxItems": 30,
+      "items": {
+        "type": "object",
+        "required": [
+          "day",
+          "week",
+          "theme",
+          "activity"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "day": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 30
+          },
+          "week": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "theme": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "activity": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          }
+        }
+      }
+    }
+  }
+}

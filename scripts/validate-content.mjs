@@ -13,7 +13,7 @@ export async function validateContent({ prod = false } = {}) {
   const warnings = [];
   const ajv = new Ajv({ allErrors: true, strict: false });
   ajv.addFormat('date', /^\d{4}-\d{2}-\d{2}$/);
-  for (const s of ['common', 'modules', 'lesson', 'references', 'fiqh-tree', 'rituals', 'reflections', 'checklist', 'duas', 'emergency', 'phrases']) {
+  for (const s of ['common', 'modules', 'lesson', 'references', 'fiqh-tree', 'rituals', 'reflections', 'checklist', 'duas', 'emergency', 'phrases', 'transformation']) {
     ajv.addSchema(await readJSON(`data/schemas/${s}.schema.json`));
   }
 
@@ -59,6 +59,14 @@ export async function validateContent({ prod = false } = {}) {
       if (q.options.filter((o) => o.correct).length !== 1) errors.push(`lesson ${l.id} quiz ${q.id}: exactly one correct option required`);
     }
   }
+  for (const d of byType('transformation')) {
+    const days = d.doc.days.map((x) => x.day).join();
+    if (days !== Array.from({ length: 30 }, (_, i) => i + 1).join()) errors.push(`${d.path}: days must be 1..30 in order`);
+    for (const x of d.doc.days) {
+      const expected = x.day <= 7 ? 1 : x.day <= 14 ? 2 : x.day <= 21 ? 3 : 4;
+      if (x.week !== expected) errors.push(`${d.path}: day ${x.day} must be in week ${expected}`);
+    }
+  }
   for (const t of trees) {
     for (const e of checkDecisionTree(t.doc)) errors.push(`${t.path}: ${e}`);
     for (const n of t.doc.nodes) for (const id of findMissingRefs(n.referenceIds || [], refIds)) errors.push(`${t.path} node ${n.id}: unknown reference ${id}`);
@@ -75,6 +83,7 @@ export async function validateContent({ prod = false } = {}) {
         : d.schema === 'duas' ? d.doc.duas
         : d.schema === 'emergency' ? [...d.doc.contacts, { id: 'safetyTips', review: d.doc.tipsReview }]
         : d.schema === 'phrases' ? d.doc.phrases
+        : d.schema === 'transformation' ? [{ id: 'transformation', review: d.doc.review }]
         : d.schema === 'fiqh-tree' ? d.doc.nodes.map((n) => ({ id: n.id, review: { status: n.reviewStatus } }))
           : [d.doc];
     for (const it of items || []) if (!isPublishableStatus(it.review?.status)) unapproved.push(`${d.path}#${it.id} (${it.review?.status})`);

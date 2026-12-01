@@ -66,6 +66,84 @@
         "reviewer": null,
         "reviewedAt": null
       }
+    },
+    {
+      "id": "taksi",
+      "category": "transportasi",
+      "indonesian": "Tolong antar saya ke alamat ini.",
+      "arabic": "من فضلك، خذني إلى هذا العنوان.",
+      "transliteration": "Min fadhlik, khudzni ila hadzal 'unwan.",
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "berapa-ongkos",
+      "category": "transportasi",
+      "indonesian": "Berapa ongkosnya?",
+      "arabic": "كم الأجرة؟",
+      "transliteration": "Kam al-ujrah?",
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "arah-masjid",
+      "category": "arah",
+      "indonesian": "Di mana pintu masuk masjid?",
+      "arabic": "أين مدخل المسجد؟",
+      "transliteration": "Aina madkhalul masjid?",
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "arah-toilet",
+      "category": "arah",
+      "indonesian": "Di mana toilet?",
+      "arabic": "أين دورة المياه؟",
+      "transliteration": "Aina dauratul miyah?",
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "air-minum",
+      "category": "makanan",
+      "indonesian": "Saya ingin air minum.",
+      "arabic": "أريد ماء للشرب.",
+      "transliteration": "Uridu ma'an lisy-syurb.",
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "alergi",
+      "category": "kesehatan",
+      "indonesian": "Saya punya alergi.",
+      "arabic": "عندي حساسية.",
+      "transliteration": "'Indi hassasiyyah.",
+      "audio": null,
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
     }
   ]
 }

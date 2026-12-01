@@ -8,6 +8,7 @@ import { journeyCard } from './journeys.js';
 import { announce } from '../core/a11y.js';
 import { listProgress } from '../features/learning.js';
 import { getLesson } from '../core/content.js';
+import { programHomeCard } from './program.js';
 
 function tile(href, iconName, label) {
   return h('a', { class: 'tile', href }, icon(iconName), h('span', {}, label));
@@ -39,6 +40,7 @@ export async function homeView() {
     h('p', { class: 'page-intro' }, 'Pendamping belajar dan perjalanan umrah Anda. Melengkapi, bukan menggantikan, pembimbing ibadah.'),
 
     resumable ? resumeCard(resumable) : null,
+    await programHomeCard().catch(() => null),
 
     journey
       ? journeyCard(journey, async (phase) => { await setPhase(journey.id, phase); announce('Tahap perjalanan disimpan'); })

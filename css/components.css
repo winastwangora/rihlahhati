@@ -265,3 +265,7 @@ body.has-audio .app-main { padding-bottom: calc(var(--nav-h) + env(safe-area-ins
 }
 .bookmark-row { display: flex; align-items: center; gap: var(--s-2); }
 .bookmark-row .list-item { flex: 1; margin-bottom: var(--s-2); }
+.phrase__ar { font-size: calc(var(--fs-ar) * 1.1); margin: 0 0 var(--s-1); }
+.phrase__huge { font-size: calc(var(--fs-ar) * 1.8); }
+.phrase .translit { margin-bottom: var(--s-1); }
+.program__activity { font-size: var(--fs-lg); }

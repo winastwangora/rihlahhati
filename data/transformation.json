@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "note": "Program sukarela. Hari yang terlewat bukan kegagalan.",
+  "days": [
+    {
+      "day": 1,
+      "week": 1,
+      "theme": "Hubungan dengan Allah",
+      "activity": "Luangkan lima menit untuk membaca terjemahan satu halaman Al-Qur'an."
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "theme": "Hubungan dengan Allah",
+      "activity": "Tuliskan satu niat baik yang ingin Anda jaga setelah umrah."
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "theme": "Hubungan dengan Allah",
+      "activity": "Sisihkan waktu tenang sebelum tidur untuk bermuhasabah."
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "theme": "Hubungan dengan Allah",
+      "activity": "Pilih satu zikir sederhana dan amalkan pada waktu yang Anda tentukan."
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "theme": "Hubungan dengan Allah",
+      "activity": "Tuliskan tiga nikmat yang Anda syukuri hari ini."
+    },
+    {
+      "day": 6,
+      "week": 1,
+      "theme": "Hubungan dengan Allah",
+      "activity": "Baca kembali catatan refleksi Anda selama umrah."
+    },
+    {
+      "day": 7,
+      "week": 1,
+      "theme": "Hubungan dengan Allah",
+      "activity": "Renungkan: apa yang paling berubah dalam diri saya?"
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "theme": "Perbaikan diri",
+      "activity": "Kenali satu kebiasaan kecil yang ingin Anda perbaiki."
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "theme": "Perbaikan diri",
+      "activity": "Jaga lisan: hindari satu keluhan yang tidak perlu hari ini."
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "theme": "Perbaikan diri",
+      "activity": "Rapikan waktu: tentukan satu jam yang bebas gawai."
+    },
+    {
+      "day": 11,
+      "week": 2,
+      "theme": "Perbaikan diri",
+      "activity": "Latih kesabaran saat menghadapi antrean atau keterlambatan."
+    },
+    {
+      "day": 12,
+      "week": 2,
+      "theme": "Perbaikan diri",
+      "activity": "Tuliskan satu kesalahan dan langkah kecil untuk memperbaikinya."
+    },
+    {
+      "day": 13,
+      "week": 2,
+      "theme": "Perbaikan diri",
+      "activity": "Jaga kesehatan: berjalan kaki atau istirahat yang cukup."
+    },
+    {
+      "day": 14,
+      "week": 2,
+      "theme": "Perbaikan diri",
+      "activity": "Tinjau minggu ini tanpa menghakimi diri sendiri."
+    },
+    {
+      "day": 15,
+      "week": 3,
+      "theme": "Hubungan sosial",
+      "activity": "Hubungi satu anggota keluarga yang lama tidak Anda sapa."
+    },
+    {
+      "day": 16,
+      "week": 3,
+      "theme": "Hubungan sosial",
+      "activity": "Ceritakan pengalaman umrah dengan rendah hati, tanpa membanggakan diri."
+    },
+    {
+      "day": 17,
+      "week": 3,
+      "theme": "Hubungan sosial",
+      "activity": "Bantu satu orang di sekitar Anda tanpa diminta."
+    },
+    {
+      "day": 18,
+      "week": 3,
+      "theme": "Hubungan sosial",
+      "activity": "Maafkan satu hal kecil yang masih mengganjal."
+    },
+    {
+      "day": 19,
+      "week": 3,
+      "theme": "Hubungan sosial",
+      "activity": "Ucapkan terima kasih kepada orang yang membantu perjalanan Anda."
+    },
+    {
+      "day": 20,
+      "week": 3,
+      "theme": "Hubungan sosial",
+      "activity": "Berbagi sesuatu yang bermanfaat sesuai kemampuan."
+    },
+    {
+      "day": 21,
+      "week": 3,
+      "theme": "Hubungan sosial",
+      "activity": "Dengarkan orang lain dengan sungguh-sungguh hari ini."
+    },
+    {
+      "day": 22,
+      "week": 4,
+      "theme": "Istikamah",
+      "activity": "Pilih satu kebiasaan dari minggu-minggu sebelumnya untuk dilanjutkan."
+    },
+    {
+      "day": 23,
+      "week": 4,
+      "theme": "Istikamah",
+      "activity": "Tuliskan komitmen kecil yang realistis untuk bulan depan."
+    },
+    {
+      "day": 24,
+      "week": 4,
+      "theme": "Istikamah",
+      "activity": "Tinjau komitmen Anda: mana yang terasa ringan, mana yang berat?"
+    },
+    {
+      "day": 25,
+      "week": 4,
+      "theme": "Istikamah",
+      "activity": "Sesuaikan komitmen agar tetap bisa dijalani."
+    },
+    {
+      "day": 26,
+      "week": 4,
+      "theme": "Istikamah",
+      "activity": "Bacalah kembali tujuan Anda berangkat umrah."
+    },
+    {
+      "day": 27,
+      "week": 4,
+      "theme": "Istikamah",
+      "activity": "Ajak satu orang untuk saling mengingatkan dalam kebaikan."
+    },
+    {
+      "day": 28,
+      "week": 4,
+      "theme": "Istikamah",
+      "activity": "Rayakan kemajuan kecil tanpa membandingkan dengan orang lain."
+    },
+    {
+      "day": 29,
+      "week": 4,
+      "theme": "Istikamah",
+      "activity": "Tuliskan pesan untuk diri Anda satu tahun ke depan."
+    },
+    {
+      "day": 30,
+      "week": 4,
+      "theme": "Istikamah",
+      "activity": "Tentukan langkah berikutnya setelah program ini selesai."
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  }
+}
