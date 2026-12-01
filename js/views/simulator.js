@@ -184,6 +184,8 @@ export async function simulatorView({ onLeave }) {
     h('p', { class: 'meta-row' }, h('a', { href: '#/belajar' }, 'Belajar'), '›', 'Simulasi'),
     h('h1', {}, 'Simulasi manasik'),
     h('p', { class: 'banner' }, data.note, isDraft({ review: data.diagramReview }) ? ' (DRAFT)' : ''),
+    h('a', { class: 'list-item', href: '#/simulasi/3d', id: 'open-3d' },
+      h('span', { class: 'list-item__body' }, h('span', { class: 'list-item__title' }, 'Penjelajah 3D (opsional)'), h('span', { class: 'list-item__meta' }, 'Perlu paket 3D dan WebGL'))),
     tawafSim(onLeave),
     saiSim(onLeave),
     orderSim(guide.filter((g) => g.id !== 'selesai')),

@@ -56,6 +56,7 @@ Berkas konten saat ini (lihat `data/content-manifest.json`):
 | `fiqh-tree.json` | Pohon fikih (semua daun = rujukan) | Fikih; setiap `answer` wajib punya `referenceIds` |
 | `simulations.json` | Skenario latihan + catatan diagram | Fikih (arah), pendidikan |
 | `maps.json` | Denah (belum ada) + landmark | Verifikasi sumber & lisensi denah |
+| `sim3d.json` | Hotspot penjelajah 3D | Fikih (arah), sirah |
 
 Nomor darurat hanya tampil bila `number`, `source` dan `verifiedAt` terisi (dipaksa schema dan runtime).
 
