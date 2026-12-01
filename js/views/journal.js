@@ -5,14 +5,61 @@ import { announce, confirmDialog } from '../core/a11y.js';
 import { navigate } from '../router.js';
 import { getReflectionPrompts } from '../core/content.js';
 import { listJourneys, getActiveJourneyId } from '../features/journeys.js';
-import { CATEGORIES, CATEGORY_LABEL, listEntries, getEntry, saveEntry, deleteEntry, deleteAllEntries, draftKeyFor, saveDraft, loadDraft, discardDraft, filterEntries } from '../features/journal.js';
+import { CATEGORIES, CATEGORY_LABEL, listEntries, getEntry, saveEntry, deleteEntry, deleteAllEntries, draftKeyFor, saveDraft, loadDraft, discardDraft, filterEntries, enableVault, disableVault, changeVaultKey } from '../features/journal.js';
+import { getVaultMeta, unlock, lock, isUnlocked } from '../features/vault-session.js';
+import { createVaultMeta, passphraseProblems } from '../features/vault.js';
+import { getDB, withTx } from '../core/db.js';
 import { notFoundView } from './notfound.js';
 
 const fmt = (iso) => new Intl.DateTimeFormat('id-ID', { dateStyle: 'medium', timeStyle: 'short' }).format(new Date(iso));
-const privacyNote = () => h('p', { class: 'field__hint' }, 'Jurnal hanya tersimpan di perangkat ini, tidak dikirim ke mana pun, dan belum dienkripsi. Siapa pun yang membuka perangkat Anda dapat membacanya.');
+let vaultOnCache = false;
+const privacyNote = () => h('p', { class: 'field__hint', id: 'journal-privacy' }, vaultOnCache
+  ? 'Jurnal hanya tersimpan di perangkat ini dan tidak dikirim ke mana pun. Judul dan isi catatan dienkripsi dengan kata sandi brankas Anda; kategori dan tanggal tidak dienkripsi.'
+  : 'Jurnal hanya tersimpan di perangkat ini, tidak dikirim ke mana pun, dan belum dienkripsi. Siapa pun yang membuka perangkat Anda dapat membacanya. Aktifkan brankas untuk mengenkripsi isinya.');
+
+async function refreshVaultFlag() { vaultOnCache = !!(await getVaultMeta().catch(() => null)); return vaultOnCache; }
+
+/** Unlock screen shown whenever the vault is locked. */
+function lockedView(returnTo) {
+  const err = h('p', { class: 'field__error', role: 'alert', id: 'vault-error' });
+  const input = h('input', { id: 'vault-pass', type: 'password', class: 'input', autocomplete: 'current-password' });
+  const form = h('form', {
+    id: 'vault-unlock', novalidate: true,
+    onSubmit: async (e) => {
+      e.preventDefault();
+      err.textContent = 'Memeriksa…';
+      if (await unlock(input.value)) { announce('Jurnal terbuka'); navigate(`${returnTo}${returnTo.includes('?') ? '&' : '?'}u=${Date.now()}`); } else { err.textContent = 'Kata sandi salah.'; input.select(); }
+    },
+  },
+  h('div', { class: 'field' }, h('label', { for: 'vault-pass' }, 'Kata sandi brankas'), input),
+  err,
+  h('button', { type: 'submit', class: 'btn', id: 'vault-unlock-btn' }, 'Buka jurnal'));
+  setTimeout(() => input.focus(), 0);
+  return h('section', {},
+    h('h1', {}, 'Jurnal terkunci'),
+    h('p', { class: 'page-intro' }, 'Isi jurnal dienkripsi. Masukkan kata sandi untuk membukanya.'),
+    form,
+    h('details', { class: 'disclosure' }, h('summary', {}, 'Lupa kata sandi?'),
+      h('p', {}, 'Kata sandi tidak dapat dipulihkan oleh siapa pun, termasuk aplikasi ini. Anda dapat menghapus semua catatan jurnal dan brankas untuk memulai lagi.'),
+      h('button', {
+        type: 'button', class: 'btn btn--danger', id: 'vault-reset',
+        onClick: async () => {
+          if (!(await confirmDialog({ title: 'Hapus jurnal dan brankas?', message: 'Semua catatan jurnal terenkripsi dihapus permanen. Tindakan ini tidak dapat dibatalkan.', confirmLabel: 'Hapus jurnal dan brankas', destructive: true }))) return;
+          await deleteAllEntries();
+          const db = await getDB();
+          await withTx(db, 'settings', 'readwrite', (s) => s.settings.delete('vault'));
+          lock();
+          navigate('/jurnal');
+        },
+      }, 'Hapus jurnal dan brankas')),
+  );
+}
 
 export async function journalListView() {
-  const [entries, journeys] = await Promise.all([listEntries(), listJourneys()]);
+  await refreshVaultFlag();
+  let entries;
+  try { entries = await listEntries(); } catch (e) { if (e.code === 'locked') return lockedView('/jurnal'); throw e; }
+  const journeys = await listJourneys();
   const f = { text: '', category: 'all', journeyId: 'all', from: '', to: '' };
   const list = h('ul', { class: 'list', aria: { label: 'Daftar catatan' } });
   const count = h('p', { class: 'field__hint', role: 'status' });
@@ -34,6 +81,9 @@ export async function journalListView() {
     h('h1', {}, 'Jurnal'),
     h('p', { class: 'page-intro' }, 'Muhasabah pribadi, tanpa penilaian dan tanpa kewajiban.'),
     h('a', { class: 'btn btn--lg', href: '#/jurnal/baru', id: 'journal-new' }, icon('pencil', { size: 'sm' }), 'Tulis catatan'),
+    h('div', { class: 'toolbar section-gap' },
+      h('a', { class: 'btn btn--secondary', href: '#/jurnal/brankas', id: 'vault-link' }, vaultOnCache ? 'Brankas: aktif' : 'Brankas: nonaktif'),
+      vaultOnCache && isUnlocked() ? h('button', { type: 'button', class: 'btn btn--secondary', id: 'vault-lock', onClick: () => { lock(); announce('Jurnal dikunci'); navigate(`/jurnal?l=${Date.now()}`); } }, 'Kunci sekarang') : null),
     h('a', { class: 'list-item section-gap', href: '#/program' }, icon('calendar'),
       h('span', { class: 'list-item__body' }, h('span', { class: 'list-item__title' }, 'Program 30 hari setelah umrah'), h('span', { class: 'list-item__meta' }, 'Komitmen kecil, sukarela')),
       icon('chevron-right', { size: 'sm' })),
@@ -72,10 +122,19 @@ export async function journalListView() {
 
 export async function journalEditorView({ params, query, onLeave }) {
   const isNew = params.id === undefined;
-  const entry = isNew ? null : await getEntry(params.id);
+  await refreshVaultFlag();
+  const here = isNew ? `/jurnal/baru${query.get('prompt') ? `?prompt=${encodeURIComponent(query.get('prompt'))}` : ''}` : `/jurnal/${params.id}`;
+  let entry = null;
+  let draft = null;
+  const draftKey = draftKeyFor(isNew ? null : params.id);
+  try {
+    entry = isNew ? null : await getEntry(params.id);
+    draft = await loadDraft(draftKey);
+  } catch (e) {
+    if (e.code === 'locked') return lockedView(here);
+    draft = null;
+  }
   if (!isNew && !entry) return notFoundView();
-  const draftKey = draftKeyFor(entry?.id);
-  const draft = await loadDraft(draftKey).catch(() => null);
   const prompts = await getReflectionPrompts().catch(() => []);
   const promptId = draft?.promptId ?? entry?.promptId ?? query.get('prompt');
   const prompt = prompts.find((p) => p.id === promptId);
@@ -161,5 +220,76 @@ export async function journalEditorView({ params, query, onLeave }) {
     h('h1', {}, isNew ? 'Catatan baru' : (entry.title || 'Catatan')),
     form,
     privacyNote(),
+  );
+}
+
+/* ------------------------------------------------------------------ vault */
+export async function vaultView() {
+  const meta = await getVaultMeta();
+  const status = h('p', { role: 'status', class: 'field__hint', id: 'vault-status' });
+  const pass = (id, label, ac = 'new-password') => h('div', { class: 'field' }, h('label', { for: id }, label), h('input', { id, type: 'password', class: 'input', autocomplete: ac, minlength: 8 }));
+  const val = (id) => document.getElementById(id)?.value ?? '';
+
+  if (!meta) {
+    const form = h('form', {
+      id: 'vault-enable', novalidate: true,
+      onSubmit: async (e) => {
+        e.preventDefault();
+        const errs = passphraseProblems(val('vault-new'), val('vault-confirm'));
+        if (!document.getElementById('vault-ack').checked) errs.push('Centang pernyataan risiko terlebih dahulu.');
+        if (errs.length) { status.textContent = errs.join(' '); announce(status.textContent); return; }
+        status.textContent = 'Mengenkripsi jurnal… (beberapa detik)';
+        try {
+          await enableVault(await createVaultMeta(val('vault-new')));
+          announce('Brankas aktif');
+          navigate('/jurnal/brankas?ok=1');
+        } catch (err) { status.textContent = `Gagal mengaktifkan brankas: ${err.message}. Jurnal tidak diubah.`; }
+      },
+    },
+    pass('vault-new', 'Kata sandi baru (min. 8 karakter)'),
+    pass('vault-confirm', 'Ulangi kata sandi'),
+    h('div', { class: 'switch-row' }, h('label', { for: 'vault-ack' }, 'Saya mengerti: jika kata sandi lupa, jurnal tidak dapat dipulihkan oleh siapa pun.'), h('input', { id: 'vault-ack', type: 'checkbox' })),
+    h('button', { type: 'submit', class: 'btn', id: 'vault-enable-btn' }, 'Aktifkan brankas'),
+    status);
+    return h('section', {},
+      h('p', { class: 'meta-row' }, h('a', { href: '#/jurnal' }, 'Jurnal'), '›', 'Brankas'),
+      h('h1', {}, 'Brankas jurnal'),
+      h('p', { class: 'page-intro' }, 'Opsional. Judul dan isi catatan serta draf dienkripsi di perangkat dengan kata sandi Anda (AES-GCM 256-bit, kunci diturunkan dengan PBKDF2-SHA256 600.000 iterasi). Kategori dan tanggal tetap tidak dienkripsi.'),
+      h('p', { class: 'banner' }, 'Kata sandi tidak disimpan di mana pun dan tidak dapat dipulihkan. Jurnal terkunci otomatis setelah 10 menit tidak ada aktivitas dan setiap kali aplikasi dibuka ulang.'),
+      form);
+  }
+
+  if (!isUnlocked()) return lockedView('/jurnal/brankas');
+
+  const changeForm = h('form', {
+    id: 'vault-change', novalidate: true,
+    onSubmit: async (e) => {
+      e.preventDefault();
+      const errs = passphraseProblems(val('vault-new2'), val('vault-confirm2'));
+      if (errs.length) { status.textContent = errs.join(' '); return; }
+      status.textContent = 'Mengenkripsi ulang…';
+      try { await changeVaultKey(await createVaultMeta(val('vault-new2'))); status.textContent = 'Kata sandi diganti.'; announce(status.textContent); e.target.reset(); }
+      catch (err) { status.textContent = `Gagal: ${err.message}. Kata sandi lama tetap berlaku.`; }
+    },
+  }, h('h2', {}, 'Ganti kata sandi'), pass('vault-new2', 'Kata sandi baru'), pass('vault-confirm2', 'Ulangi kata sandi baru'), h('button', { type: 'submit', class: 'btn btn--secondary', id: 'vault-change-btn' }, 'Ganti kata sandi'));
+
+  return h('section', {},
+    h('p', { class: 'meta-row' }, h('a', { href: '#/jurnal' }, 'Jurnal'), '›', 'Brankas'),
+    h('h1', {}, 'Brankas jurnal'),
+    h('p', { class: 'banner banner--info', id: 'vault-on' }, 'Brankas aktif. Judul dan isi catatan tersimpan terenkripsi.'),
+    status,
+    h('div', { class: 'form-actions' },
+      h('button', { type: 'button', class: 'btn', id: 'vault-lock-now', onClick: () => { lock(); announce('Jurnal dikunci'); navigate('/jurnal'); } }, 'Kunci sekarang')),
+    h('div', { class: 'card section-gap' }, changeForm),
+    h('div', { class: 'card' },
+      h('h2', {}, 'Nonaktifkan brankas'),
+      h('p', {}, 'Semua catatan didekripsi kembali dan disimpan tanpa enkripsi di perangkat ini.'),
+      h('button', {
+        type: 'button', class: 'btn btn--danger', id: 'vault-disable',
+        onClick: async () => {
+          if (!(await confirmDialog({ title: 'Nonaktifkan brankas?', message: 'Isi jurnal akan disimpan tanpa enkripsi.', confirmLabel: 'Nonaktifkan', destructive: true }))) return;
+          try { await disableVault(); lock(); announce('Brankas dinonaktifkan'); navigate('/jurnal'); } catch (err) { status.textContent = `Gagal: ${err.message}. Brankas tetap aktif.`; }
+        },
+      }, 'Nonaktifkan brankas')),
   );
 }

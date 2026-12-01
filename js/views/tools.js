@@ -6,6 +6,7 @@ import { buildIndex, search, excerpt } from '../features/search.js';
 import { listBookmarks, toggleBookmark, TYPES } from '../features/bookmarks.js';
 import { exportData, backupFileName, readBackupFile, applyBackup, wipeAllUserData } from '../features/backup.js';
 import { navigate } from '../router.js';
+import { lock as lockVault, getVaultMeta } from '../features/vault-session.js';
 
 /* ------------------------------------------------------------------ search */
 let indexPromise = null;
@@ -100,9 +101,12 @@ export async function backupView() {
 
   const doExport = async () => {
     if (includeJournal.checked) {
+      const vaultOn = !!(await getVaultMeta());
       const ok = await confirmDialog({
         title: 'Sertakan jurnal?',
-        message: 'Berkas cadangan akan berisi catatan jurnal pribadi tanpa enkripsi. Siapa pun yang memegang berkas dapat membacanya. Simpan di tempat aman dan jangan bagikan.',
+        message: vaultOn
+          ? 'Isi jurnal ikut dalam cadangan dalam bentuk terenkripsi. Untuk memulihkannya Anda tetap memerlukan kata sandi brankas. Kategori dan tanggal catatan tidak dienkripsi.'
+          : 'Berkas cadangan akan berisi catatan jurnal pribadi tanpa enkripsi. Siapa pun yang memegang berkas dapat membacanya. Simpan di tempat aman dan jangan bagikan.',
         confirmLabel: 'Ya, sertakan jurnal',
       });
       if (!ok) return;
@@ -147,6 +151,7 @@ export async function backupView() {
             }
             try {
               const written = await applyBackup(res.backup, mode.value);
+              lockVault(); // vault settings may have changed; require the passphrase again
               const total = Object.values(written).reduce((a, b) => a + b, 0);
               fill(importOut, h('p', { class: 'banner banner--info', role: 'status' }, `Pemulihan selesai: ${total} data ditulis (${mode.value === 'merge' ? 'digabung' : 'diganti'}).`));
               try { localStorage.removeItem('rh.prefs'); } catch { /* ignore */ }
