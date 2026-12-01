@@ -6,6 +6,8 @@ const items = [
   ['#/agenda', 'calendar', 'Agenda', 'Jadwal perjalanan dengan zona waktu'],
   ['#/bantuan', 'life-buoy', 'Bantuan & keselamatan', 'Kartu hotel, kontak, permintaan bantuan'],
   ['#/offline', 'download', 'Kesiapan offline', 'Status paket dan tes mode pesawat'],
+  ['#/peta', 'map-pin', 'Peta & denah', 'Denah offline dan daftar landmark'],
+  ['#/salat', 'calendar', 'Jadwal salat & kiblat', 'Hasil kalkulasi, bukan jadwal resmi'],
   ['#/frasa', 'languages', 'Bahasa Arab praktis', 'Frasa untuk hotel, arah, kesehatan'],
   ['#/tanda', 'bookmark', 'Tanda', 'Pelajaran dan doa yang Anda tandai'],
   ['#/pengaturan', 'settings', 'Pengaturan', 'Ukuran teks, kontras, Mode Lansia'],

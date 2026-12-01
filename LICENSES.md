@@ -18,6 +18,6 @@ Setiap aset yang didistribusikan bersama aplikasi wajib tercatat di sini sebelum
 
 ## Dependensi pengembangan (tidak didistribusikan)
 
-ajv (MIT), fake-indexeddb (Apache-2.0), @playwright/test (Apache-2.0). Lihat `package-lock.json`.
+ajv (MIT), fake-indexeddb (Apache-2.0), @playwright/test (Apache-2.0), adhan (MIT; hanya rujukan uji jadwal salat). Lihat `package-lock.json`.
 
 `tests/fixtures/package-demo/` (termasuk `demo-tone.wav`, nada sinus yang dibuat skrip) hanya untuk pengujian dan tidak pernah masuk build produksi.

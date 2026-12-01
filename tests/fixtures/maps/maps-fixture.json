@@ -1,0 +1,34 @@
+{
+  "id": "demo-denah",
+  "title": "Denah contoh (pengujian)",
+  "city": "makkah",
+  "svg": {
+    "path": "assets/maps/demo-denah.svg",
+    "width": 400,
+    "height": 300
+  },
+  "source": "Dibuat untuk pengujian",
+  "license": "Milik proyek",
+  "versionDate": "2026-12-01",
+  "landmarks": [
+    {
+      "id": "titik-a",
+      "name": "Titik A",
+      "description": "Penanda uji kiri atas.",
+      "x": 15,
+      "y": 20
+    },
+    {
+      "id": "titik-b",
+      "name": "Titik B",
+      "description": "Penanda uji kanan bawah.",
+      "x": 85,
+      "y": 80
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  }
+}

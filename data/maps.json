@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "note": "Denah bukan navigasi real-time. Akses pintu dan arus jemaah mengikuti arahan petugas.",
+  "maps": [
+    {
+      "id": "masjidil-haram",
+      "title": "Masjidil Haram",
+      "city": "makkah",
+      "svg": null,
+      "source": null,
+      "license": null,
+      "versionDate": null,
+      "landmarks": [
+        {
+          "id": "kabah",
+          "name": "Ka'bah",
+          "description": "Pusat area tawaf (mataf)."
+        },
+        {
+          "id": "maqam-ibrahim",
+          "name": "Maqam Ibrahim",
+          "description": "Di area mataf, dekat Ka'bah."
+        },
+        {
+          "id": "masa",
+          "name": "Mas'a",
+          "description": "Lintasan sa'i antara Safa dan Marwah."
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "masjid-nabawi",
+      "title": "Masjid Nabawi",
+      "city": "madinah",
+      "svg": null,
+      "source": null,
+      "license": null,
+      "versionDate": null,
+      "landmarks": [
+        {
+          "id": "raudhah",
+          "name": "Raudhah",
+          "description": "Akses mengikuti aturan dan jadwal resmi."
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    }
+  ]
+}

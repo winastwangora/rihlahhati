@@ -66,6 +66,11 @@
       "path": "data/simulations.json",
       "schema": "simulations",
       "required": false
+    },
+    {
+      "path": "data/maps.json",
+      "schema": "maps",
+      "required": false
     }
   ]
 }

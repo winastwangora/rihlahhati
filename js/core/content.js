@@ -118,3 +118,8 @@ export async function getFiqhTree() {
     })),
   };
 }
+
+export async function getMaps() {
+  const data = await fetchJSON('./data/maps.json');
+  return { note: data.note, maps: await gate(data.maps) };
+}

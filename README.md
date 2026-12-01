@@ -2,7 +2,7 @@
 
 PWA statis, offline-first, tanpa akun dan tanpa backend. Spesifikasi: PRD v1.0.
 
-> **Status: Fase 3 selesai — seluruh modul P0 tersedia dalam bentuk DRAFT.** Semua konten berstatus DRAFT dan belum ditelaah ahli. Ini bukan panduan ibadah yang disahkan.
+> **Status: Fase 4 selesai — P0 dan P1 tersedia dalam bentuk DRAFT.** Semua konten berstatus DRAFT dan belum ditelaah ahli. Ini bukan panduan ibadah yang disahkan.
 
 ## Menjalankan
 
@@ -68,6 +68,18 @@ Service worker butuh `localhost` atau HTTPS.
 | FR-08 | `#/jurnal` | CRUD, draf autosave (dipulihkan setelah reload), cari & saring, hapus semua dengan konfirmasi. Tidak dienkripsi — dinyatakan di UI. |
 | FR-11 | `#/bantuan` | Kartu hotel & kartu minta bantuan (layar penuh, cetak), pilih data yang tampil, tombol `tel:`. Nomor darurat tidak ditampilkan sebelum ada sumber + tanggal validasi. |
 | FR-20 | `#/cari`, `#/tanda`, `#/cadangan` | Pencarian lokal, daftar tanda, ekspor JSON (jurnal opt-in), impor dengan pratinjau + validasi ketat + gabung/ganti (cadangan otomatis sebelum ganti), hapus semua data. |
+
+## Fase 4: modul P1
+
+| PRD | Layar | Catatan |
+|---|---|---|
+| FR-12 | `#/simulasi` | Diagram SVG skematis tawaf (berlawanan jarum jam, Ka'bah di kiri) dan sa'i (7 perjalanan, akhir di Marwah), urutan manasik, latihan skenario tanpa skor. Alternatif teks, keyboard, reduced motion. |
+| FR-13 | `#/fikih` | Pohon keputusan lokal dari `data/fiqh-tree.json`. Tanpa input bebas. Saat ini semua daun = rujukan ke pembimbing (DRAFT). Pilihan tidak disimpan. Validator menolak node yatim/siklus. |
+| FR-14 | `#/sirah` | 9 lokasi, label "bagian manasik / anjuran / ziarah opsional", peringatan pendakian. Isi sejarah masih placeholder. |
+| FR-15 | `#/frasa` | Frasa Arab per kategori, pencarian, tampilan besar. **Frasa ditulis tim, wajib dicek penutur Arab.** |
+| FR-16 | `#/program` | Program sukarela 30 hari (4 minggu), selesai/lewati/sesuaikan, jeda/hentikan, kartu pengingat di Beranda. Tanpa runtunan/skor. |
+| FR-17 | `#/salat`, `#/kiblat` | Kalkulasi lokal (Umm al-Qura + aturan Ramadan, Kemenag 20°/18°, MWL), zona tetap, Asar standar/Hanafi. Diuji ±2 menit terhadap pustaka `adhan` (devDependency). Kiblat: rumus great-circle, lokasi opsional tidak disimpan, kompas opsional dengan fallback. |
+| FR-18 | `#/peta` | Penampil denah SVG (zoom/pan/keyboard, penanda, sumber & versi) dari paket opsional `peta`. Denah nyata belum ada — tampil daftar landmark. Diuji dengan denah contoh fixture. |
 
 ## Struktur
 

@@ -1,0 +1,156 @@
+{
+  "$id": "maps.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "note",
+    "maps"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "note": {
+      "$ref": "common.schema.json#/definitions/plainText"
+    },
+    "maps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "city",
+          "svg",
+          "source",
+          "license",
+          "versionDate",
+          "landmarks",
+          "review"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/definitions/id"
+          },
+          "title": {
+            "$ref": "common.schema.json#/definitions/plainText"
+          },
+          "city": {
+            "enum": [
+              "makkah",
+              "madinah"
+            ]
+          },
+          "svg": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "path",
+                  "width",
+                  "height"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "path": {
+                    "type": "string",
+                    "pattern": "^assets/maps/[a-z0-9-]+\\.svg$"
+                  },
+                  "width": {
+                    "type": "number"
+                  },
+                  "height": {
+                    "type": "number"
+                  }
+                }
+              }
+            ]
+          },
+          "source": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "license": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "versionDate": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "landmarks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "name",
+                "description"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "$ref": "common.schema.json#/definitions/id"
+                },
+                "name": {
+                  "$ref": "common.schema.json#/definitions/plainText"
+                },
+                "description": {
+                  "$ref": "common.schema.json#/definitions/plainText"
+                },
+                "x": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "y": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              }
+            }
+          },
+          "review": {
+            "$ref": "common.schema.json#/definitions/review"
+          }
+        },
+        "if": {
+          "properties": {
+            "svg": {
+              "type": "object"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "license": {
+              "type": "string",
+              "minLength": 1
+            },
+            "versionDate": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -60,6 +60,13 @@ export async function build({ prod = false } = {}) {
   if (process.env.BUILD_FIXTURES === '1') {
     if (prod) throw new Error('BUILD_FIXTURES is not allowed in production builds');
     await cp(join(root, 'tests/fixtures/package-demo'), join(dist, 'assets/demo'), { recursive: true });
+    // fixture floor plan → optional 'peta' package + an entry in data/maps.json
+    await mkdir(join(dist, 'assets/maps'), { recursive: true });
+    await cp(join(root, 'tests/fixtures/maps/demo-denah.svg'), join(dist, 'assets/maps/demo-denah.svg'));
+    const mapsPath = join(dist, 'data/maps.json');
+    const maps = JSON.parse(await readFile(mapsPath, 'utf8'));
+    maps.maps.push(JSON.parse(await readFile(join(root, 'tests/fixtures/maps/maps-fixture.json'), 'utf8')));
+    await writeFile(mapsPath, JSON.stringify(maps, null, 2) + '\n');
   }
 
   const pkg = JSON.parse(await readFile(join(root, 'package.json'), 'utf8'));

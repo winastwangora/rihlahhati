@@ -50,7 +50,12 @@ Berkas konten saat ini (lihat `data/content-manifest.json`):
 | `references.json` | Sumber | Semua |
 | `checklist.json` | Contoh checklist (tidak wajib approved) | Kesehatan, praktis |
 | `emergency.json` | Kontak darurat (nomor kosong) + tips keselamatan | Kesehatan, verifikasi kontak resmi |
-| `phrases.json` | Frasa Arab kartu bantuan | Penutur bahasa Arab kompeten |
+| `phrases.json` | Frasa Arab (kartu bantuan, halaman frasa) | Penutur bahasa Arab kompeten |
+| `transformation.json` | Program 30 hari | Pendidikan spiritual |
+| `sites.json` | Sirah & lokasi (isi placeholder) | Sirah |
+| `fiqh-tree.json` | Pohon fikih (semua daun = rujukan) | Fikih; setiap `answer` wajib punya `referenceIds` |
+| `simulations.json` | Skenario latihan + catatan diagram | Fikih (arah), pendidikan |
+| `maps.json` | Denah (belum ada) + landmark | Verifikasi sumber & lisensi denah |
 
 Nomor darurat hanya tampil bila `number`, `source` dan `verifiedAt` terisi (dipaksa schema dan runtime).
 
