@@ -286,3 +286,17 @@ body.has-audio .app-main { padding-bottom: calc(var(--nav-h) + env(safe-area-ins
 .fiqh-trail { font-size: var(--fs-sm); color: var(--text-muted); padding-left: 1.25em; }
 .explore-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-2); margin-bottom: var(--s-4); }
 .explore-row .tile { min-height: 96px; font-size: var(--fs-base); }
+
+/* ---------- Simulator (FR-12) ---------- */
+.sim__svg { width: 100%; max-width: 340px; display: block; margin: 0 auto var(--s-3); }
+.sim__track { fill: none; stroke: var(--border); stroke-width: 14; }
+.sim__track--line { stroke-linecap: round; }
+.sim__kabah { fill: var(--text); }
+.sim__start { stroke: var(--accent); stroke-width: 4; stroke-dasharray: 6 4; }
+.sim__arrow { fill: var(--primary); }
+.sim__dot { fill: var(--accent); stroke: var(--primary-strong); stroke-width: 3; }
+.sim__hill { fill: var(--surface-2); stroke: var(--primary); stroke-width: 3; }
+.sim__label { fill: var(--text); font-size: 13px; font-weight: 700; font-family: var(--font-ui); }
+.sim__status { font-weight: 600; text-align: center; min-height: 3em; }
+.sim__feedback { font-weight: 600; margin-top: var(--s-3); }
+.sim__feedback[data-best="true"] { color: var(--ok); }

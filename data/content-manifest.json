@@ -61,6 +61,11 @@
       "path": "data/fiqh-tree.json",
       "schema": "fiqh-tree",
       "required": false
+    },
+    {
+      "path": "data/simulations.json",
+      "schema": "simulations",
+      "required": false
     }
   ]
 }

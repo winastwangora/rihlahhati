@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "note": "Diagram skematis, bukan skala dan bukan peta. Arah perlu ditelaah ahli.",
+  "scenarios": [
+    {
+      "id": "lupa-hitungan",
+      "title": "Lupa hitungan",
+      "situation": "Saat tawaf, Anda lupa sudah menyelesaikan berapa putaran.",
+      "options": [
+        {
+          "text": "Menebak angka yang paling mungkin, lalu terus berjalan.",
+          "best": false,
+          "feedback": "Menebak bisa menambah keraguan. Aplikasi juga tidak dapat menebak untuk Anda."
+        },
+        {
+          "text": "Menepi ke tempat aman, lalu bertanya kepada pembimbing.",
+          "best": true,
+          "feedback": "Langkah ini aman dan membuka jalan untuk mendapat penjelasan yang tepat dari pembimbing."
+        },
+        {
+          "text": "Mengandalkan aplikasi untuk menghitung otomatis.",
+          "best": false,
+          "feedback": "Penghitung hanya bertambah ketika Anda menekan tombol. Aplikasi tidak melacak langkah Anda."
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "terpisah-rombongan",
+      "title": "Terpisah dari rombongan",
+      "situation": "Setelah sa'i, Anda tidak melihat rombongan di sekitar Anda.",
+      "options": [
+        {
+          "text": "Berjalan mencari rombongan ke berbagai arah.",
+          "best": false,
+          "feedback": "Berpindah-pindah tempat dapat membuat Anda semakin sulit ditemukan."
+        },
+        {
+          "text": "Menuju titik temu yang disepakati atau menunjukkan kartu bantuan kepada petugas.",
+          "best": true,
+          "feedback": "Titik temu dan kartu bantuan (menu Bantuan) memudahkan petugas dan pembimbing menemukan Anda."
+        },
+        {
+          "text": "Menunggu tanpa memberi tahu siapa pun.",
+          "best": false,
+          "feedback": "Lebih baik memberi tahu petugas atau menghubungi pembimbing bila memungkinkan."
+        }
+      ],
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    }
+  ],
+  "diagramReview": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  }
+}

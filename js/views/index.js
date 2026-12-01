@@ -16,6 +16,7 @@ import { phrasesView, phraseLargeView } from './phrases.js';
 import { programView } from './program.js';
 import { prayerView, qiblaView } from './prayer.js';
 import { sitesView, siteDetailView, fiqhView } from './explore.js';
+import { simulatorView } from './simulator.js';
 import { notFoundView } from './notfound.js';
 
 export const routes = [
@@ -51,6 +52,7 @@ export const routes = [
   { path: '/sirah', tab: 'belajar', view: sitesView },
   { path: '/sirah/:id', tab: 'belajar', view: siteDetailView },
   { path: '/fikih', tab: 'belajar', view: fiqhView },
+  { path: '/simulasi', tab: 'belajar', view: simulatorView },
   { path: '/kiblat', tab: 'ibadah', view: qiblaView },
   { path: '/frasa/:id', tab: 'lainnya', view: phraseLargeView },
   { path: '/tanda', tab: 'lainnya', view: bookmarksView },
