@@ -111,3 +111,5 @@ Unggah isi `dist/` ke hosting statis HTTPS (Cloudflare Pages, GitHub Pages, Verc
 
 - `CONTENT-REVIEW.md`: alur telaah dan gerbang build
 - `LICENSES.md`: register lisensi aset
+- `docs/TEST-REPORT.md`: laporan hasil tes
+- `docs/RELEASE-CHECKLIST.md`: checklist rilis

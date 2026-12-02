@@ -50,7 +50,7 @@
 .save-status { min-height: 1.5em; font-size: var(--fs-sm); color: var(--text-muted); margin: 0 0 var(--s-3); }
 .save-status[data-kind="ok"] { color: var(--ok); }
 .save-status[data-kind="warn"] { color: var(--warn-text); background: var(--warn-bg); padding: var(--s-2) var(--s-3); border-radius: var(--radius-sm); }
-.save-status[data-kind="error"] { color: #fff; background: var(--danger); padding: var(--s-2) var(--s-3); border-radius: var(--radius-sm); font-weight: 600; }
+.save-status[data-kind="error"] { color: var(--on-danger); background: var(--danger); padding: var(--s-2) var(--s-3); border-radius: var(--radius-sm); font-weight: 600; }
 
 .step-nav { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-2); margin-bottom: var(--s-4); }
 .tools { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-bottom: var(--s-4); }
