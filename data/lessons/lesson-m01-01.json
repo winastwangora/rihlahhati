@@ -1,0 +1,167 @@
+{
+  "id": "lesson-m01-01",
+  "moduleId": "m01",
+  "order": 1,
+  "title": "Memahami Umrah",
+  "durationMinutes": 10,
+  "version": "1.0.0",
+  "sections": [
+    {
+      "type": "tujuan",
+      "text": "Setelah pelajaran ini, Anda dapat menjelaskan arti umrah, mengetahui perbedaan pendapat ulama tentang hukumnya, menyebut keutamaannya berdasarkan hadis sahih, dan membedakan umrah dari haji.",
+      "referenceIds": []
+    },
+    {
+      "type": "ringkasan",
+      "text": "Umrah adalah ibadah mengunjungi Ka'bah dengan amalan tertentu: ihram, tawaf, sa'i, lalu mencukur atau memotong rambut. Umrah dapat dikerjakan sepanjang tahun. Ulama berbeda pendapat tentang hukumnya: sebagian menyebutnya wajib sekali seumur hidup, sebagian lain sunah muakkadah. Umrah tidak menggantikan kewajiban haji, sebab haji memiliki rukun khusus, yaitu wukuf di Arafah, dan waktu yang tertentu.",
+      "referenceIds": [
+        "a-nuonline-hukum-umrah-empat-mazhab",
+        "a-nuonline-perbedaan-haji-umrah"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Pengertian. Secara bahasa, kata umrah berarti berziarah atau berkunjung ke tempat yang ramai. Secara istilah, umrah adalah menyengaja datang ke Ka'bah untuk melaksanakan ibadah tertentu, yaitu tawaf, sa'i, dan bercukur, yang semuanya dimulai dengan niat ihram. Umrah tidak terikat musim tertentu.",
+      "referenceIds": [
+        "a-nuonline-hukum-umrah-empat-mazhab"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Hukum umrah. Para ulama berbeda pendapat. 1) Menurut pendapat yang lebih kuat (al-azhar) dalam mazhab Syafi'i, yang banyak diikuti di Indonesia, serta mazhab Hanbali, umrah wajib dikerjakan sekali seumur hidup bagi yang mampu. Salah satu dalilnya adalah QS Al-Baqarah ayat 196. 2) Menurut mazhab Maliki dan mayoritas ulama Hanafi, umrah hukumnya sunah muakkadah, yaitu sunah yang sangat dianjurkan, sekali seumur hidup. Perbedaan ini adalah ikhtilaf yang wajar di antara para ulama. Yang disepakati: umrah adalah ibadah yang mulia dan sangat dianjurkan. Umrah yang dikerjakan lebih dari sekali bernilai sunah.",
+      "referenceIds": [
+        "a-nuonline-hukum-umrah-empat-mazhab",
+        "quran-2-196"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Rukun umrah. Menurut mazhab Syafi'i, rukun umrah ada lima: 1) ihram, yaitu niat memulai umrah; 2) tawaf tujuh putaran mengelilingi Ka'bah; 3) sa'i tujuh kali antara Safa dan Marwah; 4) mencukur atau memotong sebagian rambut (tahallul); 5) tertib, yaitu mengerjakan semuanya sesuai urutan. Selain rukun, ada wajib umrah, seperti berihram dari miqat dan menjauhi larangan ihram. Rukun yang ditinggalkan membuat umrah tidak sah, sedangkan wajib yang ditinggalkan diganti dengan dam (denda). Sebagian mazhab lain menggolongkan amalan ini sedikit berbeda, misalnya ada yang memandang bercukur sebagai wajib, bukan rukun. Rincian tata caranya dibahas pada modul manasik.",
+      "referenceIds": [
+        "a-nuonline-rukun-umrah"
+      ]
+    },
+    {
+      "type": "dalil",
+      "text": "Allah berfirman dalam QS Al-Baqarah ayat 196, yang awalnya diterjemahkan: Dan sempurnakanlah ibadah haji dan umrah karena Allah. Ayat ini memerintahkan agar haji dan umrah dikerjakan lengkap dengan syarat, rukun, dan wajibnya, dengan niat ikhlas mencari rida Allah. Ulama yang mewajibkan umrah berdalil dengan ayat ini, sedangkan ulama yang menyunahkannya memahami ayat ini sebagai perintah menyempurnakan umrah yang sudah dimulai.",
+      "referenceIds": [
+        "quran-2-196",
+        "a-nuonline-hukum-umrah-empat-mazhab"
+      ]
+    },
+    {
+      "type": "dalil",
+      "text": "Tentang keutamaan umrah, Rasulullah bersabda dalam hadis riwayat al-Bukhari (no. 1773) dan Muslim (no. 1349), yang maknanya: umrah ke umrah berikutnya adalah penghapus dosa di antara keduanya, dan haji mabrur tidak ada balasan baginya selain surga. Dalam hadis riwayat al-Bukhari (no. 1782), Nabi juga menyampaikan kepada seorang perempuan Ansar yang tidak bisa ikut berhaji bahwa umrah di bulan Ramadan setara dengan haji. Para ulama menjelaskan bahwa kesetaraan ini dalam hal pahala, bukan menggugurkan kewajiban haji.",
+      "referenceIds": [
+        "a-bukhari-1773",
+        "a-bukhari-1782"
+      ]
+    },
+    {
+      "type": "fikih",
+      "text": "Perbedaan haji dan umrah. 1) Hukum: haji wajib bagi yang mampu tanpa perbedaan pendapat, sedangkan hukum umrah diperselisihkan. 2) Rukun: rukun haji mencakup wukuf di Arafah, sedangkan umrah tidak memiliki wukuf. Rukun lainnya (ihram, tawaf, sa'i, bercukur, tertib) ada pada keduanya. 3) Waktu: haji hanya sah pada waktunya, dengan puncak wukuf pada 9 Zulhijah, sedangkan umrah dapat dikerjakan kapan saja sepanjang tahun. 4) Konsekuensi: umrah, walaupun pahalanya besar, tidak menggugurkan kewajiban haji bagi orang yang sudah mampu berhaji.",
+      "referenceIds": [
+        "a-nuonline-perbedaan-haji-umrah",
+        "a-bukhari-1782"
+      ]
+    },
+    {
+      "type": "hikmah",
+      "text": "Umrah mengajarkan bahwa pintu untuk mendekat kepada Allah terbuka sepanjang tahun. Tawaf mengingatkan bahwa hidup berputar dengan Allah sebagai pusat, sedangkan sa'i mengingatkan pada usaha Hajar yang tidak berputus asa. Janji penghapusan dosa dalam hadis menjadi dorongan untuk memperbaiki diri, bukan alasan untuk meremehkan dosa.",
+      "referenceIds": [
+        "a-bukhari-1773"
+      ]
+    },
+    {
+      "type": "contoh",
+      "text": "Bu Aminah sudah mendaftar haji dan masih menunggu antrean bertahun-tahun. Sambil menunggu, ia berangkat umrah. Ia memahami bahwa umrahnya tidak menggantikan kewajiban haji, sehingga ia tetap menjaga pendaftaran hajinya. Ia memakai kesempatan umrah untuk belajar manasik dengan sungguh-sungguh, bertaubat, dan memperbaiki salatnya.",
+      "referenceIds": [
+        "a-nuonline-perbedaan-haji-umrah"
+      ]
+    },
+    {
+      "type": "refleksi",
+      "text": "Jika umrah adalah undangan untuk datang ke rumah Allah, apa yang paling ingin saya perbaiki dalam diri sebelum memenuhi undangan itu?",
+      "referenceIds": []
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Amalan apa yang menjadi rukun haji tetapi tidak ada dalam umrah?",
+      "options": [
+        {
+          "text": "Tawaf",
+          "correct": false,
+          "explanation": "Tawaf adalah rukun pada haji maupun umrah."
+        },
+        {
+          "text": "Wukuf di Arafah",
+          "correct": true,
+          "explanation": "Benar. Wukuf di Arafah hanya ada pada haji dan menjadi pembeda utama antara haji dan umrah."
+        },
+        {
+          "text": "Sa'i antara Safa dan Marwah",
+          "correct": false,
+          "explanation": "Sa'i adalah rukun pada haji maupun umrah."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Bagaimana pandangan ulama tentang hukum umrah?",
+      "options": [
+        {
+          "text": "Semua ulama sepakat umrah wajib setiap tahun",
+          "correct": false,
+          "explanation": "Tidak ada pendapat yang mewajibkan umrah setiap tahun."
+        },
+        {
+          "text": "Diperselisihkan: wajib sekali seumur hidup menurut Syafi'i dan Hanbali, sunah muakkadah menurut Maliki dan mayoritas Hanafi",
+          "correct": true,
+          "explanation": "Benar. Ini adalah ikhtilaf yang dikenal di antara empat mazhab."
+        },
+        {
+          "text": "Umrah hanya boleh dikerjakan setelah berhaji",
+          "correct": false,
+          "explanation": "Umrah boleh dikerjakan sebelum maupun sesudah haji."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "Apa makna hadis bahwa umrah di bulan Ramadan setara dengan haji?",
+      "options": [
+        {
+          "text": "Umrah Ramadan menggugurkan kewajiban haji",
+          "correct": false,
+          "explanation": "Para ulama menegaskan umrah tidak menggugurkan kewajiban haji bagi yang mampu."
+        },
+        {
+          "text": "Kesetaraannya dalam hal pahala, sedangkan kewajiban haji tetap ada",
+          "correct": true,
+          "explanation": "Benar. Hadis ini berbicara tentang keutamaan pahala, bukan pengganti haji wajib."
+        },
+        {
+          "text": "Umrah Ramadan wajib bagi setiap muslim",
+          "correct": false,
+          "explanation": "Hadis ini menyebut keutamaan, bukan kewajiban."
+        }
+      ]
+    }
+  ],
+  "referenceIds": [
+    "quran-2-196",
+    "a-bukhari-1773",
+    "a-bukhari-1782",
+    "a-nuonline-hukum-umrah-empat-mazhab",
+    "a-nuonline-perbedaan-haji-umrah",
+    "a-nuonline-rukun-umrah"
+  ],
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  },
+  "assets": []
+}
