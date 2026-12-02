@@ -53,6 +53,7 @@ async function render() {
   fill(main, view);
   const title = main.querySelector('h1')?.textContent;
   document.title = title ? `${title} · Rihlah Hati` : 'Rihlah Hati';
+  if (firstRender) hidePreloader();
   if (!firstRender) {
     window.scrollTo(0, 0);
     focusHeading(main);
@@ -61,6 +62,15 @@ async function render() {
   firstRender = false;
 }
 
+
+function hidePreloader() {
+  const el = document.getElementById('preloader');
+  if (!el) return;
+  el.setAttribute('aria-hidden', 'true');
+  el.classList.add('is-done');
+  const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  setTimeout(() => el.remove(), reduce ? 0 : 360);
+}
 
 function updateNetStatus() {
   const el = document.getElementById('net-status');

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" font-family="Plus Jakarta Sans, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="track" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0EAFF"/><stop offset="1" stop-color="#E6F0FF"/></linearGradient>
+    <marker id="h" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker>
+    <marker id="hp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#5530C2"/></marker>
+    <marker id="hl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#8B5CF6"/></marker>
+    <marker id="hr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#C2283F"/></marker>
+  </defs>
+  <rect width="600" height="600" rx="24" fill="#FFFAF1"/>
+  <text x="300" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#1B2A26">Lintasan sa'i: 7 perjalanan</text>
+  <g transform="translate(548 76)"><circle r="18" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="2"/><path d="M0 -12 L5 3 L0 0 L-5 3z" fill="#C2283F"/><text y="-22" text-anchor="middle" font-size="12" font-weight="700" fill="#1B2A26">U</text></g>
+  <rect x="200" y="110" width="200" height="390" rx="18" fill="url(#track)" stroke="#CDBFA6" stroke-width="2"/>
+  <rect x="200" y="270" width="200" height="70" fill="#12A67F" opacity="0.16"/>
+  <line x1="200" y1="270" x2="400" y2="270" stroke="#12A67F" stroke-width="3"/><line x1="200" y1="340" x2="400" y2="340" stroke="#12A67F" stroke-width="3"/>
+  <path d="M200 114 q100 -62 200 0z" fill="#C9B48E"/><text x="300" y="80" text-anchor="middle" font-size="16" font-weight="700" fill="#1B2A26">MARWAH</text>
+  <path d="M200 496 q100 62 200 0z" fill="#C9B48E"/><text x="300" y="582" text-anchor="middle" font-size="16" font-weight="700" fill="#1B2A26">SAFA</text>
+  <g stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M222 478 V 140" stroke="#5530C2" marker-end="url(#hp)"/>
+    <path d="M248 140 V 478" stroke="#8B5CF6" marker-end="url(#hl)"/>
+    <path d="M274 478 V 140" stroke="#5530C2" marker-end="url(#hp)"/>
+    <path d="M300 140 V 478" stroke="#8B5CF6" marker-end="url(#hl)"/>
+    <path d="M326 478 V 140" stroke="#5530C2" marker-end="url(#hp)"/>
+    <path d="M352 140 V 478" stroke="#8B5CF6" marker-end="url(#hl)"/>
+    <path d="M378 478 V 140" stroke="#C2283F" stroke-width="4" marker-end="url(#hr)"/>
+  </g>
+  <g font-size="12" font-weight="700" text-anchor="middle">
+    <g fill="#FFFFFF"><circle cx="222" cy="226" r="10" fill="#5530C2"/><circle cx="248" cy="392" r="10" fill="#8B5CF6"/><circle cx="274" cy="226" r="10" fill="#5530C2"/><circle cx="300" cy="392" r="10" fill="#8B5CF6"/><circle cx="326" cy="226" r="10" fill="#5530C2"/><circle cx="352" cy="392" r="10" fill="#8B5CF6"/><circle cx="378" cy="226" r="10" fill="#C2283F"/></g>
+    <g fill="#FFFFFF"><text x="222" y="230">1</text><text x="248" y="396">2</text><text x="274" y="230">3</text><text x="300" y="396">4</text><text x="326" y="230">5</text><text x="352" y="396">6</text><text x="378" y="230">7</text></g>
+  </g>
+  <g font-size="13" fill="#1B2A26">
+    <text x="24" y="190" font-weight="700">Ganjil (1, 3, 5, 7)</text><text x="24" y="208" fill="#51605B">Safa → Marwah</text>
+    <text x="24" y="420" font-weight="700">Genap (2, 4, 6)</text><text x="24" y="438" fill="#51605B">Marwah → Safa</text>
+    <text x="412" y="150" font-weight="700" fill="#A11D37">Perjalanan ke-7</text><text x="412" y="168" fill="#A11D37">berakhir di Marwah</text>
+    <text x="412" y="298" font-weight="700" fill="#0A6E55">Lampu hijau</text><text x="412" y="316" font-size="12" fill="#51605B">sunah berlari kecil</text><text x="412" y="332" font-size="12" fill="#51605B">bagi laki-laki</text>
+  </g>
+  <text x="300" y="60" text-anchor="middle" font-size="11" fill="#51605B">Skematis, tidak berskala. Ikuti tanda dan arahan petugas di Mas'a.</text>
+</svg>

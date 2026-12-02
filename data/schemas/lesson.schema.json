@@ -74,6 +74,27 @@
             "items": {
               "$ref": "common.schema.json#/definitions/id"
             }
+          },
+          "figure": {
+            "type": "object",
+            "required": [
+              "src",
+              "alt",
+              "caption"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "src": {
+                "type": "string",
+                "pattern": "^assets/illustrations/lessons/[a-z0-9-]+\\.svg$"
+              },
+              "alt": {
+                "$ref": "common.schema.json#/definitions/plainText"
+              },
+              "caption": {
+                "$ref": "common.schema.json#/definitions/plainText"
+              }
+            }
           }
         }
       }

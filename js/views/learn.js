@@ -133,6 +133,9 @@ export async function lessonView({ params, onLeave }) {
     s.arabic ? h('p', { lang: 'ar', dir: 'rtl' }, s.arabic) : null,
     s.transliteration ? h('p', { class: 'translit' }, s.transliteration) : null,
     h('p', {}, s.text),
+    s.figure ? h('figure', { class: 'lesson-figure' },
+      h('img', { src: `./${s.figure.src}`, alt: s.figure.alt, loading: 'lazy', decoding: 'async' }),
+      h('figcaption', {}, s.figure.caption)) : null,
     refLinks(s.referenceIds),
   ));
 
