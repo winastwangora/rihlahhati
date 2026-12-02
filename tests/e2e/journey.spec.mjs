@@ -36,6 +36,15 @@ test('create, validate, edit phase, persist and delete a journey', async ({ page
   await page.locator('#journey-save').click();
 
   await expect(page.getByRole('heading', { level: 2, name: 'Umrah Keluarga' })).toBeVisible();
+  // countdown digits stay on one line (regression: "39" wrapped into "3 / 9")
+  await page.setViewportSize({ width: 320, height: 700 });
+  const num = page.locator('.countdown__num');
+  if (await num.count()) {
+    const box = await num.boundingBox();
+    const lh = await num.evaluate((el) => parseFloat(getComputedStyle(el).fontSize));
+    expect(box.height).toBeLessThan(lh * 1.6);
+  }
+  await page.setViewportSize({ width: 1280, height: 720 });
   await page.getByLabel('Tahap perjalanan').selectOption('makkah');
   await expect(page.locator('#home-phase-status')).toHaveText('Tersimpan.');
   await page.reload();
