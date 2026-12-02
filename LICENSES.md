@@ -5,10 +5,12 @@ Setiap aset yang didistribusikan bersama aplikasi wajib tercatat di sini sebelum
 | Aset | Lokasi | Sumber | Versi | Lisensi | Catatan |
 |---|---|---|---|---|---|
 | Plus Jakarta Sans (400/600/700, latin) | `assets/fonts/plus-jakarta-sans-*.woff2` | @fontsource/plus-jakarta-sans | 5.x | SIL OFL 1.1 | Self-hosted |
+| Fraunces (600/700, latin) | `assets/fonts/fraunces-*.woff2` | @fontsource/fraunces | 5.3.0 | SIL OFL 1.1 | Self-hosted, judul |
 | Noto Naskh Arabic (400/700, arabic) | `assets/fonts/noto-naskh-arabic-*.woff2` | @fontsource/noto-naskh-arabic | 5.3.0 | SIL OFL 1.1 | Self-hosted |
-| Lucide icons (39 ikon) | `assets/icons/sprite.svg` | lucide-static | 1.84.0 | ISC | Dibangun oleh `npm run vendor` |
+| Lucide icons (51 ikon) | `assets/icons/sprite.svg` | lucide-static | 1.84.0 | ISC | Dibangun oleh `npm run vendor` |
 | Three.js r187 (subset) | `assets/models/three-bundle.min.js` | three (npm), di-bundle esbuild | 0.187.0 | MIT | Paket opsional `model-3d` |
 | Model skematis manasik | `assets/models/manasik-skema.glb` | Dibuat `scripts/vendor-three.mjs` | — | Milik proyek | Bukan representasi akurat |
+| Ilustrasi SVG (hero, pola) | `assets/illustrations/` | Dibuat untuk proyek ini | — | Milik proyek | |
 | Ikon aplikasi | `assets/icons/icon*.svg/png` | Dibuat untuk proyek ini | — | Milik proyek | PNG dibuat oleh `scripts/gen-icons.mjs` |
 
 ## Belum ada (wajib sebelum rilis publik)

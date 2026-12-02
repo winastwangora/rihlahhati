@@ -3,14 +3,14 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
   margin: 0;
   min-height: 100dvh;
-  background: var(--bg);
+  background: var(--bg) url('../assets/illustrations/pattern-warm.svg') repeat fixed;
   color: var(--text);
   font-family: var(--font-ui);
   font-size: var(--fs-base);
   line-height: var(--lh);
   overflow-wrap: anywhere;
 }
-h1, h2, h3 { line-height: 1.25; margin: 0 0 var(--s-3); color: var(--text); }
+h1, h2, h3 { line-height: 1.2; margin: 0 0 var(--s-3); color: var(--text); text-wrap: balance; overflow-wrap: break-word; hyphens: manual; }
 h1 { font-size: var(--fs-2xl); }
 h2 { font-size: var(--fs-xl); }
 h3 { font-size: var(--fs-lg); }
@@ -38,8 +38,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 [lang="ar"] {
   font-family: var(--font-ar);
   font-size: var(--fs-ar);
-  line-height: 2;
+  line-height: var(--lh-ar);
   direction: rtl;
+  font-feature-settings: 'kern' 1, 'liga' 1;
   unicode-bidi: isolate;
 }
 

@@ -3,7 +3,7 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import Ajv from 'ajv';
-import { findDuplicateIds, findMissingRefs, findMarkup, isPublishableStatus, checkDecisionTree } from './lib/content-checks.mjs';
+import { findDuplicateIds, findMissingRefs, findMarkup, isPublishableStatus, checkDecisionTree, unvocalizedWords } from './lib/content-checks.mjs';
 
 const root = new URL('..', import.meta.url).pathname;
 const readJSON = async (p) => JSON.parse(await readFile(join(root, p), 'utf8'));
@@ -67,6 +67,17 @@ export async function validateContent({ prod = false } = {}) {
       if (x.week !== expected) errors.push(`${d.path}: day ${x.day} must be in week ${expected}`);
     }
   }
+  // Arabic for lay readers must carry full harakat.
+  const arabicFields = [
+    ...byType('phrases').flatMap((d) => d.doc.phrases.map((p) => [`${d.path}#${p.id}`, p.arabic])),
+    ...byType('sites').flatMap((d) => d.doc.sites.map((x) => [`${d.path}#${x.id}`, x.nameAr])),
+    ...byType('duas').flatMap((d) => d.doc.duas.filter((x) => x.arabic).map((x) => [`${d.path}#${x.id}`, x.arabic])),
+    ...lessons.flatMap((l) => l.sections.filter((x) => x.arabic).map((x, i) => [`lesson ${l.id} section ${i}`, x.arabic])),
+  ];
+  for (const [where, text] of arabicFields) {
+    const bare = unvocalizedWords(text);
+    if (bare.length) errors.push(`${where}: Arabic without harakat: ${bare.join(' ')}`);
+  }
   for (const t of trees) {
     for (const e of checkDecisionTree(t.doc)) errors.push(`${t.path}: ${e}`);
     for (const n of t.doc.nodes) for (const id of findMissingRefs(n.referenceIds || [], refIds)) errors.push(`${t.path} node ${n.id}: unknown reference ${id}`);
@@ -92,7 +103,7 @@ export async function validateContent({ prod = false } = {}) {
   if (unapproved.length) {
     const msg = `${unapproved.length} required item(s) not approved`;
     if (prod) errors.push(`PRODUCTION GATE: ${msg}:\n    ${unapproved.join('\n    ')}`);
-    else warnings.push(`${msg} — shown with DRAFT label in development builds only`);
+    else warnings.push(`${msg} — not reviewed yet (review labels are hidden in the UI)`);
   }
 
   return { errors, warnings, files: docs.size };

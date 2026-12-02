@@ -68,3 +68,16 @@ export function checkDecisionTree(tree) {
   for (const id of byId.keys()) if (!state.has(id)) errors.push(`orphan node ${id}`);
   return errors;
 }
+
+/**
+ * Arabic shown to lay readers must be fully vocalized: every Arabic word needs at
+ * least one harakat mark (fatha, damma, kasra, sukun, shadda, tanwin, dagger alif).
+ * Returns the words that have none. Pure.
+ */
+export function unvocalizedWords(text) {
+  const HARAKAT = /[ً-ْٰ]/;
+  return String(text ?? '')
+    .split(/[\s،؟.!,:;]+/)
+    .filter((w) => /[ء-ي]/.test(w))
+    .filter((w) => !HARAKAT.test(w) && w.replace(/[^ء-ي]/g, '').length > 1);
+}

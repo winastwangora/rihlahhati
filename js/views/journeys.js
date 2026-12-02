@@ -1,5 +1,5 @@
 // FR-01: onboarding, journey list and form.
-import { h, icon } from '../core/dom.js';
+import { h, icon, iconChip } from '../core/dom.js';
 import { textField, selectField, readForm } from '../core/forms.js';
 import { announce, confirmDialog } from '../core/a11y.js';
 import { setSetting, savePrefs, readMirror } from '../core/storage.js';
@@ -21,15 +21,19 @@ export async function onboardingView() {
       h('span', { class: 'label-tag' }, 'SELAMAT DATANG'),
       h('button', { type: 'button', id: 'onboarding-skip', class: 'btn btn--secondary', onClick: () => finish('/') }, 'Lewati'),
     ),
-    h('h1', {}, 'Rihlah Hati'),
-    h('p', { class: 'page-intro' }, 'Memahami · Menghayati · Menjalani'),
+    h('header', { class: 'hero' },
+      h('div', { class: 'hero__body' },
+        h('p', { class: 'hero__ar', lang: 'ar', dir: 'rtl' }, 'رِحْلَةُ الْقَلْبِ'),
+        h('h1', {}, 'Rihlah Hati'),
+        h('p', {}, 'Memahami · Menghayati · Menjalani')),
+      h('img', { class: 'hero__art', src: './assets/illustrations/hero.svg', alt: '', width: 360, height: 220 })),
     h('div', { class: 'card' },
       h('h2', {}, 'Yang bisa Anda lakukan'),
-      h('ul', {},
-        h('li', {}, 'Belajar manasik, sejarah dan hikmah umrah secara bertahap.'),
-        h('li', {}, 'Menyiapkan perjalanan: checklist dan agenda.'),
-        h('li', {}, 'Mengikuti panduan ringkas dan penghitung tawaf/sa\'i tanpa internet.'),
-        h('li', {}, 'Menulis muhasabah pribadi.'),
+      h('ul', { class: 'feature-list' },
+        h('li', {}, iconChip('graduation-cap', 'teal'), h('span', {}, 'Belajar manasik, sejarah dan hikmah umrah secara bertahap.')),
+        h('li', {}, iconChip('list-checks', 'saffron'), h('span', {}, 'Menyiapkan perjalanan: checklist dan agenda.')),
+        h('li', {}, iconChip('compass', 'sky'), h('span', {}, 'Mengikuti panduan ringkas dan penghitung tawaf/sa\'i tanpa internet.')),
+        h('li', {}, iconChip('notebook-pen', 'rose'), h('span', {}, 'Menulis muhasabah pribadi.')),
       ),
     ),
     h('div', { class: 'card card--accent' },
@@ -161,7 +165,9 @@ export function journeyCard(j, onPhase) {
   return h('div', { class: 'card card--accent' },
     h('p', { class: 'card__eyebrow' }, 'Perjalanan aktif'),
     h('h2', {}, j.nickname || 'Perjalanan saya'),
-    d !== null && d > 0 ? h('p', {}, `${d} hari lagi menuju keberangkatan (${j.dates.depart}).`) : null,
+    d !== null && d > 0 ? h('p', { class: 'countdown' },
+      h('span', { class: 'countdown__num' }, String(d)),
+      h('span', {}, `hari lagi menuju keberangkatan (${j.dates.depart})`)) : null,
     h('div', { class: 'field' },
       h('label', { for: id }, 'Tahap perjalanan'),
       h('select', {

@@ -1,6 +1,6 @@
 // FR-18: offline floor plans (only verified, licensed SVGs) + text landmark list.
 import { h, icon, fill } from '../core/dom.js';
-import { getMaps, isDraft } from '../core/content.js';
+import { getMaps } from '../core/content.js';
 import { bindPanZoom } from '../features/panzoom.js';
 import { notFoundView } from './notfound.js';
 
@@ -59,7 +59,7 @@ export async function mapDetailView({ params }) {
   }
 
   return h('section', {},
-    h('p', { class: 'meta-row' }, h('a', { href: '#/peta' }, 'Peta'), '›', m.title, isDraft(m) ? h('span', { class: 'badge badge--draft' }, 'DRAFT') : null),
+    h('p', { class: 'meta-row' }, h('a', { href: '#/peta' }, 'Peta'), '›', m.title),
     h('h1', {}, m.title),
     h('p', { class: 'field__hint' }, note),
     plan,

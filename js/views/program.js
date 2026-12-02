@@ -1,7 +1,6 @@
 // FR-16: Post-Umrah Transformation (30 days).
 import { h, icon, fill } from '../core/dom.js';
 import { announce, confirmDialog, promptDialog } from '../core/a11y.js';
-import { isDraft } from '../core/content.js';
 import { getProgram, startProgram, setProgramStatus, listDays, setDayStatus, setDayActivity, dayNumber, summarize } from '../features/program.js';
 
 async function loadContent() {
@@ -51,7 +50,6 @@ export async function programView() {
       fill(root,
         h('h1', {}, 'Program 30 hari'),
         h('p', { class: 'page-intro' }, 'Program sukarela setelah umrah: aktivitas kecil setiap hari dalam empat tema. Tanpa skor, tanpa peringkat, tanpa runtunan yang menghukum.'),
-        isDraft(content) ? h('p', { class: 'banner' }, 'DRAFT · materi program belum ditelaah ahli.') : null,
         h('ol', {}, [...new Map(content.days.map((d) => [d.week, d.theme])).entries()].map(([w, t]) => h('li', {}, `Minggu ${w}: ${t}`))),
         program?.status === 'stopped' ? h('p', { class: 'field__hint' }, 'Program sebelumnya telah dihentikan.') : null,
         h('button', {
@@ -68,7 +66,6 @@ export async function programView() {
       const todayDay = content.days[today - 1];
       fill(root,
         h('h1', {}, 'Program 30 hari'),
-        isDraft(content) ? h('p', { class: 'banner' }, 'DRAFT · materi program belum ditelaah ahli.') : null,
         h('p', { class: 'meta-row', id: 'program-summary' }, `${sum.done} selesai · ${sum.skipped} dilewati · ${sum.open} belum ditandai`),
         h('p', { class: 'field__hint' }, content.note),
         program.status === 'paused'

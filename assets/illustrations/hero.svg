@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD98A"/>
+      <stop offset="0.55" stop-color="#FFEFC9"/>
+      <stop offset="1" stop-color="#FFF8EC"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.45" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#FFE59A"/>
+      <stop offset="1" stop-color="#F5A524"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFC95C" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFC95C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mosque" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17B98D"/>
+      <stop offset="1" stop-color="#0A6E55"/>
+    </linearGradient>
+    <linearGradient id="dome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2CCB9E"/>
+      <stop offset="1" stop-color="#0B8566"/>
+    </linearGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B8566"/>
+      <stop offset="1" stop-color="#075442"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5A524" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#E88B12"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="360" height="220" fill="url(#sky)"/>
+  <circle cx="262" cy="92" r="92" fill="url(#glow)"/>
+  <circle cx="262" cy="92" r="46" fill="url(#sun)"/>
+
+  <!-- sparkles -->
+  <g fill="#FFFFFF">
+    <path d="M58 34 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" opacity="0.9"/>
+    <path d="M318 30 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" opacity="0.85"/>
+    <path d="M196 22 l1.6 4 4 1.6 -4 1.6 -1.6 4 -1.6 -4 -4 -1.6 4 -1.6z" opacity="0.8"/>
+  </g>
+
+  <!-- hanging lanterns -->
+  <g stroke="#7A4A00" stroke-width="1.2" stroke-linecap="round">
+    <line x1="22" y1="0" x2="22" y2="38"/>
+    <line x1="44" y1="0" x2="44" y2="24"/>
+  </g>
+  <g>
+    <path d="M15 38 h14 l3 6 -3 16 h-14 l-3 -16z" fill="#F5A524"/>
+    <path d="M18 44 h8 l1 4 -1 9 h-8 l-1 -9z" fill="#FFF3D9"/>
+    <path d="M38 24 h12 l2.5 5 -2.5 13 h-12 l-2.5 -13z" fill="#EC4C67"/>
+    <path d="M41 29 h6 l1 3 -1 8 h-6 l-1 -8z" fill="#FFE8EC"/>
+  </g>
+
+  <!-- mosque silhouette (generic) -->
+  <g transform="translate(52 48)">
+    <rect x="18" y="26" width="13" height="116" rx="3" fill="url(#mosque)"/>
+    <rect x="15" y="62" width="19" height="6" rx="2" fill="#0A6E55"/>
+    <path d="M18 27 L24.5 2 L31 27 Z" fill="#0B8566"/>
+    <circle cx="24.5" cy="2" r="2.4" fill="#F5A524"/>
+
+    <rect x="227" y="26" width="13" height="116" rx="3" fill="url(#mosque)"/>
+    <rect x="224" y="62" width="19" height="6" rx="2" fill="#0A6E55"/>
+    <path d="M227 27 L233.5 2 L240 27 Z" fill="#0B8566"/>
+    <circle cx="233.5" cy="2" r="2.4" fill="#F5A524"/>
+
+    <rect x="44" y="92" width="170" height="58" rx="6" fill="url(#mosque)"/>
+    <path d="M80 93 C80 36 178 36 178 93 Z" fill="url(#dome)"/>
+    <line x1="129" y1="38" x2="129" y2="24" stroke="#0A6E55" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="129" cy="21" r="3.2" fill="#F5A524"/>
+    <path d="M48 93 C48 70 78 70 78 93 Z" fill="url(#dome)"/>
+    <path d="M180 93 C180 70 210 70 210 93 Z" fill="url(#dome)"/>
+
+    <g fill="#FFF3D9">
+      <path d="M60 150 v-26 q0 -15 11 -21 q11 6 11 21 v26 z"/>
+      <path d="M117 150 v-34 q0 -18 12 -25 q12 7 12 25 v34 z"/>
+      <path d="M176 150 v-26 q0 -15 11 -21 q11 6 11 21 v26 z"/>
+    </g>
+    <g fill="#FFD98A" opacity="0.75">
+      <path d="M95 118 v-8 q0 -6 4 -8 q4 2 4 8 v8 z"/>
+      <path d="M155 118 v-8 q0 -6 4 -8 q4 2 4 8 v8 z"/>
+    </g>
+  </g>
+
+  <!-- ground -->
+  <path d="M0 186 C70 172 150 196 230 182 C290 172 330 178 360 172 V220 H0 Z" fill="url(#hill2)"/>
+  <path d="M0 198 C80 186 170 210 260 196 C310 188 340 194 360 190 V220 H0 Z" fill="url(#hill1)"/>
+</svg>

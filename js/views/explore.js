@@ -1,7 +1,7 @@
 // FR-14 Sirah Explorer and FR-13 Smart Fiqh Assistant.
 import { h, icon, fill } from '../core/dom.js';
 import { announce } from '../core/a11y.js';
-import { getSites, getFiqhTree, getReferences, isDraft } from '../core/content.js';
+import { getSites, getFiqhTree, getReferences } from '../core/content.js';
 import { getActiveJourney } from '../features/journeys.js';
 import { createNavigator } from '../features/fiqh.js';
 import { notFoundView } from './notfound.js';
@@ -19,7 +19,6 @@ export async function sitesView() {
       h('span', { class: 'list-item__body' },
         h('span', { class: 'list-item__title' }, s.name),
         h('span', { class: 'list-item__meta' }, `${CITY_LABEL[s.city]} · ${CAT_LABEL[s.category]}`)),
-      isDraft(s) ? h('span', { class: 'badge badge--draft' }, 'DRAFT') : null,
       icon('chevron-right', { size: 'sm' })))));
   const chips = h('div', { class: 'chip-row', role: 'group', aria: { label: 'Kota' } }, [['all', 'Semua'], ['makkah', 'Makkah'], ['madinah', 'Madinah']].map(([k, t]) => h('button', {
     type: 'button', class: 'chip', aria: { pressed: String(k === city) },
@@ -41,7 +40,7 @@ export async function siteDetailView({ params }) {
   const refById = new Map(refs.map((r) => [r.id, r]));
   const sec = (label, text) => h('div', { class: 'lesson-section' }, h('span', { class: 'label-tag' }, label), h('p', {}, text));
   return h('section', {},
-    h('p', { class: 'meta-row' }, h('a', { href: '#/sirah' }, 'Sirah'), '›', CITY_LABEL[s.city], isDraft(s) ? h('span', { class: 'badge badge--draft' }, 'DRAFT') : null),
+    h('p', { class: 'meta-row' }, h('a', { href: '#/sirah' }, 'Sirah'), '›', CITY_LABEL[s.city]),
     h('h1', {}, s.name),
     h('p', { lang: 'ar', dir: 'rtl' }, s.nameAr),
     h('div', { class: ['card', s.category === 'ziarah' ? 'card--accent' : null], id: 'site-visit' },
@@ -78,7 +77,7 @@ export async function fiqhView() {
             onClick: () => { nav.choose(i); render(); },
           }, o.label))))
         : h('div', { class: 'card card--accent' },
-          h('p', { class: 'card__eyebrow', tabindex: '-1', id: 'fiqh-focus' }, n.type === 'answer' ? 'Jawaban terkurasi' : 'Rujukan pembimbing', isDraft({ review: { status: n.reviewStatus } }) ? h('span', { class: 'badge badge--draft' }, 'DRAFT') : null),
+          h('p', { class: 'card__eyebrow', tabindex: '-1', id: 'fiqh-focus' }, n.type === 'answer' ? 'Jawaban terkurasi' : 'Rujukan pembimbing'),
           h('p', { id: 'fiqh-answer' }, n.answer),
           n.madhhabNote ? h('p', {}, h('strong', {}, 'Konteks mazhab: '), n.madhhabNote) : null,
           n.limits ? h('p', { class: 'field__hint' }, n.limits) : null,
