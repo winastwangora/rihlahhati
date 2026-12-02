@@ -39,9 +39,17 @@
     },
     {
       "type": "dalil",
-      "text": "QS Al-Fath ayat 27 menyebut janji Allah bahwa kaum mukmin akan memasuki Masjidil Haram dengan aman, sebagian mencukur rambut kepala dan sebagian memendekkannya; ayat ini menunjukkan bahwa kedua cara itu dikenal dalam ibadah di Tanah Suci. Dalam hadis riwayat Bukhari (no. 1727) dan Muslim dari Ibnu Umar, Rasulullah berdoa: Ya Allah, rahmatilah orang-orang yang mencukur. Para sahabat bertanya, dan orang-orang yang memendekkan? Beliau mengulang doa untuk yang mencukur, lalu pada kali berikutnya menyertakan yang memendekkan. Hadis ini menjadi dasar bahwa bagi laki-laki mencukur lebih utama. Adapun bagi perempuan, Ibnu Abbas meriwayatkan sabda Nabi bahwa perempuan tidak dikenai cukur, yang ada bagi mereka hanyalah memendekkan (HR Abu Dawud no. 1984). Teks Arab tidak dicantumkan karena belum dapat disalin langsung dari sumber resmi yang bervokal.",
+      "text": "Terjemahan Kemenag: QS Al-Fath [48]: 27 — \"Sungguh, Allah akan membuktikan kepada Rasul-Nya tentang kebenaran mimpinya bahwa kamu pasti akan memasuki Masjidilharam, jika Allah menghendaki dalam keadaan aman, dengan menggundul rambut kepala dan memendekkannya, sedang kamu tidak merasa takut. Maka Allah mengetahui apa yang tidak kamu ketahui, dan selain itu Dia telah memberikan kemenangan yang dekat\"",
+      "arabic": "لَّقَدۡ صَدَقَ ٱللَّهُ رَسُولَهُ ٱلرُّءۡيَا بِٱلۡحَقِّۖ لَتَدۡخُلُنَّ ٱلۡمَسۡجِدَ ٱلۡحَرَامَ إِن شَآءَ ٱللَّهُ ءَامِنِينَ مُحَلِّقِينَ رُءُوسَكُمۡ وَمُقَصِّرِينَ لَا تَخَافُونَۖ فَعَلِمَ مَا لَمۡ تَعۡلَمُواْ فَجَعَلَ مِن دُونِ ذَٰلِكَ فَتۡحٗا قَرِيبًا ﴿٢٧﴾",
       "referenceIds": [
         "quran-48-27",
+        "quranenc-kemenag"
+      ]
+    },
+    {
+      "type": "penjelasan",
+      "text": "QS Al-Fath ayat 27 menyebut janji Allah bahwa kaum mukmin akan memasuki Masjidil Haram dengan aman, sebagian mencukur rambut kepala dan sebagian memendekkannya; ayat ini menunjukkan bahwa kedua cara itu dikenal dalam ibadah di Tanah Suci. Dalam hadis riwayat Bukhari (no. 1727) dan Muslim dari Ibnu Umar, Rasulullah berdoa: Ya Allah, rahmatilah orang-orang yang mencukur. Para sahabat bertanya, dan orang-orang yang memendekkan? Beliau mengulang doa untuk yang mencukur, lalu pada kali berikutnya menyertakan yang memendekkan. Hadis ini menjadi dasar bahwa bagi laki-laki mencukur lebih utama. Adapun bagi perempuan, Ibnu Abbas meriwayatkan sabda Nabi bahwa perempuan tidak dikenai cukur, yang ada bagi mereka hanyalah memendekkan (HR Abu Dawud no. 1984). Teks Arab tidak dicantumkan karena belum dapat disalin langsung dari sumber resmi yang bervokal.",
+      "referenceIds": [
         "c-hadis-bukhari-1727",
         "c-hadis-abudawud-1984"
       ]

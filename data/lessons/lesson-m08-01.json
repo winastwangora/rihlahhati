@@ -18,7 +18,12 @@
         "b-nu-syarat-tawaf",
         "b-nu-tata-cara-tawaf",
         "b-nu-rukun-umrah"
-      ]
+      ],
+      "figure": {
+        "src": "assets/illustrations/lessons/tawaf-denah.svg",
+        "alt": "Denah skematis area tawaf dari atas, utara di atas. Ka'bah di tengah dengan Hajar Aswad di sudut timur, pintu di sisi timur laut, Maqam Ibrahim di depan sisi timur laut, Hijr Ismail di sisi barat laut, Rukun Yamani di sudut selatan. Garis awal ditarik dari Hajar Aswad. Panah menunjukkan arah tawaf berlawanan jarum jam.",
+        "caption": "Denah skematis tawaf: mulai dari garis Hajar Aswad, berlawanan arah jarum jam."
+      }
     },
     {
       "type": "materi",
@@ -46,10 +51,18 @@
     },
     {
       "type": "dalil",
-      "text": "Perintah bertawaf disebutkan dalam QS Al-Hajj ayat 29, yang maknanya: hendaklah mereka bertawaf di sekeliling rumah tua, yaitu Baitullah. Adapun anjuran salat di Maqam Ibrahim bersumber dari QS Al-Baqarah ayat 125, yang maknanya: jadikanlah sebagian Maqam Ibrahim sebagai tempat salat. Teks Arab dan terjemahan resmi dapat dibaca pada Al-Qur'an Kemenag.",
+      "text": "Terjemahan Kemenag: QS Al-Hajj [22]: 29 — \"(Kemudian, hendaklah mereka menghilangkan kotoran (yang ada di badan) mereka, menyempurnakan nazar-nazar mereka dan melakukan tawaf sekeliling rumah tua (Baitullah)\" QS Al-Baqarah [2]: 125 — \"Dan (ingatlah), ketika Kami menjadikan rumah (Ka'bah) tempat berkumpul dan tempat yang aman bagi manusia. Dan jadikanlah maqam Ibrahim itu tempat salat. Dan telah Kami perintahkan kepada Ibrahim dan Ismail, \"Bersihkanlah rumah-Ku untuk orang-orang yang tawaf, orang yang itikaf, orang yang rukuk dan orang yang sujud\"",
+      "arabic": "ثُمَّ لۡيَقۡضُواْ تَفَثَهُمۡ وَلۡيُوفُواْ نُذُورَهُمۡ وَلۡيَطَّوَّفُواْ بِٱلۡبَيۡتِ ٱلۡعَتِيقِ ﴿٢٩﴾ وَإِذۡ جَعَلۡنَا ٱلۡبَيۡتَ مَثَابَةٗ لِّلنَّاسِ وَأَمۡنٗا وَٱتَّخِذُواْ مِن مَّقَامِ إِبۡرَٰهِـۧمَ مُصَلّٗىۖ وَعَهِدۡنَآ إِلَىٰٓ إِبۡرَٰهِـۧمَ وَإِسۡمَٰعِيلَ أَن طَهِّرَا بَيۡتِيَ لِلطَّآئِفِينَ وَٱلۡعَٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ ﴿١٢٥﴾",
       "referenceIds": [
         "quran-22-29",
         "quran-2-125",
+        "quranenc-kemenag"
+      ]
+    },
+    {
+      "type": "penjelasan",
+      "text": "Perintah bertawaf disebutkan dalam QS Al-Hajj ayat 29, yang maknanya: hendaklah mereka bertawaf di sekeliling rumah tua, yaitu Baitullah. Adapun anjuran salat di Maqam Ibrahim bersumber dari QS Al-Baqarah ayat 125, yang maknanya: jadikanlah sebagian Maqam Ibrahim sebagai tempat salat. Teks Arab dan terjemahan resmi dapat dibaca pada Al-Qur'an Kemenag.",
+      "referenceIds": [
         "quran-kemenag"
       ]
     },

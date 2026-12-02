@@ -8,7 +8,9 @@
       "title": "Memahami umrah",
       "summary": "Pengertian, hukum, keutamaan, perbedaan dengan haji",
       "outcome": "Menjelaskan tujuan dan lingkup umrah",
-      "lessonIds": [],
+      "lessonIds": [
+        "lesson-m01-01"
+      ],
       "version": "0.1.0",
       "review": {
         "status": "draft",
@@ -23,7 +25,9 @@
       "title": "Perjalanan menuju Allah",
       "summary": "Tauhid, niat, ikhlas, taubat",
       "outcome": "Merenungkan tujuan perjalanan",
-      "lessonIds": [],
+      "lessonIds": [
+        "lesson-m02-01"
+      ],
       "version": "0.1.0",
       "review": {
         "status": "draft",
@@ -38,7 +42,9 @@
       "title": "Sejarah Baitullah",
       "summary": "Ibrahim, Ismail, Hajar, Ka'bah",
       "outcome": "Memahami konteks sejarah",
-      "lessonIds": [],
+      "lessonIds": [
+        "lesson-m03-01"
+      ],
       "version": "0.1.0",
       "review": {
         "status": "draft",
@@ -53,7 +59,9 @@
       "title": "Persiapan",
       "summary": "Kesehatan, dokumen, keluarga, spiritual",
       "outcome": "Menyusun persiapan pribadi",
-      "lessonIds": [],
+      "lessonIds": [
+        "lesson-m04-01"
+      ],
       "version": "0.1.0",
       "review": {
         "status": "draft",
@@ -68,7 +76,9 @@
       "title": "Fikih",
       "summary": "Syarat, rukun, wajib, sunah, larangan, dam",
       "outcome": "Membedakan ketentuan ibadah",
-      "lessonIds": [],
+      "lessonIds": [
+        "lesson-m05-01"
+      ],
       "version": "0.1.0",
       "review": {
         "status": "draft",
@@ -83,7 +93,9 @@
       "title": "Miqat dan ihram",
       "summary": "Batas miqat, niat, pakaian, larangan",
       "outcome": "Mengenali persiapan ihram",
-      "lessonIds": [],
+      "lessonIds": [
+        "lesson-m06-01"
+      ],
       "version": "0.1.0",
       "review": {
         "status": "draft",
@@ -98,7 +110,9 @@
       "title": "Talbiyah",
       "summary": "Lafal, arti, tauhid",
       "outcome": "Memahami bacaan dan makna",
-      "lessonIds": [],
+      "lessonIds": [
+        "lesson-m07-01"
+      ],
       "version": "0.1.0",
       "review": {
         "status": "draft",
@@ -113,7 +127,9 @@
       "title": "Tawaf",
       "summary": "Awal, arah, tujuh putaran, kondisi khusus",
       "outcome": "Memahami urutan dan ketentuan",
-      "lessonIds": [],
+      "lessonIds": [
+        "lesson-m08-01"
+      ],
       "version": "0.1.0",
       "review": {
         "status": "draft",
@@ -128,7 +144,9 @@
       "title": "Maqam Ibrahim dan Zamzam",
       "summary": "Sejarah, amalan, adab",
       "outcome": "Membedakan anjuran dan rukun",
-      "lessonIds": [],
+      "lessonIds": [
+        "lesson-m09-01"
+      ],
       "version": "0.1.0",
       "review": {
         "status": "draft",
@@ -160,7 +178,9 @@
       "title": "Tahallul",
       "summary": "Mencukur/memotong rambut, ketentuan",
       "outcome": "Memahami penutup rangkaian",
-      "lessonIds": [],
+      "lessonIds": [
+        "lesson-m11-01"
+      ],
       "version": "0.1.0",
       "review": {
         "status": "draft",
@@ -175,7 +195,9 @@
       "title": "Makkah",
       "summary": "Tanah haram, sejarah, adab",
       "outcome": "Mengenali konteks kota suci",
-      "lessonIds": [],
+      "lessonIds": [
+        "lesson-m12-01"
+      ],
       "version": "0.1.0",
       "review": {
         "status": "draft",
@@ -190,7 +212,9 @@
       "title": "Madinah",
       "summary": "Hijrah, Masjid Nabawi, adab ziarah",
       "outcome": "Memahami sirah dan adab",
-      "lessonIds": [],
+      "lessonIds": [
+        "lesson-m13-01"
+      ],
       "version": "0.1.0",
       "review": {
         "status": "draft",
@@ -205,7 +229,9 @@
       "title": "Adab",
       "summary": "Sabar, lisan, antre, kepedulian",
       "outcome": "Menerapkan adab sosial",
-      "lessonIds": [],
+      "lessonIds": [
+        "lesson-m14-01"
+      ],
       "version": "0.1.0",
       "review": {
         "status": "draft",
@@ -220,7 +246,9 @@
       "title": "Kondisi khusus",
       "summary": "Lansia, perempuan, disabilitas, sakit",
       "outcome": "Mengenali kapan harus meminta bantuan",
-      "lessonIds": [],
+      "lessonIds": [
+        "lesson-m15-01"
+      ],
       "version": "0.1.0",
       "review": {
         "status": "draft",
@@ -235,7 +263,9 @@
       "title": "Setelah umrah",
       "summary": "Istikamah, akhlak, komitmen",
       "outcome": "Menyusun rencana perubahan",
-      "lessonIds": [],
+      "lessonIds": [
+        "lesson-m16-01"
+      ],
       "version": "0.1.0",
       "review": {
         "status": "draft",

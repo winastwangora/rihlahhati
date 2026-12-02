@@ -40,9 +40,17 @@
     },
     {
       "type": "dalil",
-      "text": "QS Al-Baqarah ayat 125 (terjemahan Kemenag, bagian awal): Dan (ingatlah), ketika Kami menjadikan rumah (Ka'bah) tempat berkumpul dan tempat yang aman bagi manusia. Dan jadikanlah maqam Ibrahim itu tempat salat. NU Online menjelaskan bahwa ayat ini turun setelah Umar bin Khattab berkata kepada Rasulullah bahwa alangkah baiknya bila maqam Ibrahim dijadikan tempat salat. Dalam riwayat Jabir (antara lain Jami' at-Tirmidzi no. 856 dan hadis panjang Jabir dalam Sahih Muslim), setelah tawaf Nabi membaca ayat ini lalu salat dua rakaat dengan Maqam Ibrahim berada di antara beliau dan Ka'bah. Teks Arab ayat tidak dicantumkan di sini karena belum dapat disalin langsung dari mushaf digital resmi; silakan membacanya pada mushaf Anda.",
+      "text": "Terjemahan Kemenag: QS Al-Baqarah [2]: 125 — \"Dan (ingatlah), ketika Kami menjadikan rumah (Ka'bah) tempat berkumpul dan tempat yang aman bagi manusia. Dan jadikanlah maqam Ibrahim itu tempat salat. Dan telah Kami perintahkan kepada Ibrahim dan Ismail, \"Bersihkanlah rumah-Ku untuk orang-orang yang tawaf, orang yang itikaf, orang yang rukuk dan orang yang sujud\"",
+      "arabic": "وَإِذۡ جَعَلۡنَا ٱلۡبَيۡتَ مَثَابَةٗ لِّلنَّاسِ وَأَمۡنٗا وَٱتَّخِذُواْ مِن مَّقَامِ إِبۡرَٰهِـۧمَ مُصَلّٗىۖ وَعَهِدۡنَآ إِلَىٰٓ إِبۡرَٰهِـۧمَ وَإِسۡمَٰعِيلَ أَن طَهِّرَا بَيۡتِيَ لِلطَّآئِفِينَ وَٱلۡعَٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ ﴿١٢٥﴾",
       "referenceIds": [
         "quran-2-125",
+        "quranenc-kemenag"
+      ]
+    },
+    {
+      "type": "penjelasan",
+      "text": "QS Al-Baqarah ayat 125 (terjemahan Kemenag, bagian awal): Dan (ingatlah), ketika Kami menjadikan rumah (Ka'bah) tempat berkumpul dan tempat yang aman bagi manusia. Dan jadikanlah maqam Ibrahim itu tempat salat. NU Online menjelaskan bahwa ayat ini turun setelah Umar bin Khattab berkata kepada Rasulullah bahwa alangkah baiknya bila maqam Ibrahim dijadikan tempat salat. Dalam riwayat Jabir (antara lain Jami' at-Tirmidzi no. 856 dan hadis panjang Jabir dalam Sahih Muslim), setelah tawaf Nabi membaca ayat ini lalu salat dua rakaat dengan Maqam Ibrahim berada di antara beliau dan Ka'bah. Teks Arab ayat tidak dicantumkan di sini karena belum dapat disalin langsung dari mushaf digital resmi; silakan membacanya pada mushaf Anda.",
+      "referenceIds": [
         "c-nu-tafsir-2-125",
         "c-hadis-jabir-maqam"
       ]

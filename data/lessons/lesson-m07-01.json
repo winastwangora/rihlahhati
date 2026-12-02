@@ -49,9 +49,17 @@
     },
     {
       "type": "dalil",
-      "text": "Talbiyah adalah jawaban atas seruan haji. Dalam QS Al-Hajj ayat 27, Allah memerintahkan Nabi Ibrahim untuk menyeru manusia agar mengerjakan haji, dan mereka akan datang dari segenap penjuru. Lafal talbiyah sendiri bersumber dari hadis Ibnu Umar dalam Sahih al-Bukhari nomor 1549, sedangkan riwayat tentang talbiyah kaum musyrik terdapat dalam Sahih Muslim nomor 1185. Teks Arab dan terjemahan resmi ayat dapat dibaca pada Al-Qur'an Kemenag.",
+      "text": "Terjemahan Kemenag: QS Al-Hajj [22]: 27 — \"Dan serulah manusia untuk mengerjakan haji, niscaya mereka akan datang kepadamu dengan berjalan kaki, atau mengendarai setiap unta yang kurus, mereka datang dari segenap penjuru yang jauh\"",
+      "arabic": "وَأَذِّن فِي ٱلنَّاسِ بِٱلۡحَجِّ يَأۡتُوكَ رِجَالٗا وَعَلَىٰ كُلِّ ضَامِرٖ يَأۡتِينَ مِن كُلِّ فَجٍّ عَمِيقٖ ﴿٢٧﴾",
       "referenceIds": [
         "quran-22-27",
+        "quranenc-kemenag"
+      ]
+    },
+    {
+      "type": "penjelasan",
+      "text": "Talbiyah adalah jawaban atas seruan haji. Dalam QS Al-Hajj ayat 27, Allah memerintahkan Nabi Ibrahim untuk menyeru manusia agar mengerjakan haji, dan mereka akan datang dari segenap penjuru. Lafal talbiyah sendiri bersumber dari hadis Ibnu Umar dalam Sahih al-Bukhari nomor 1549, sedangkan riwayat tentang talbiyah kaum musyrik terdapat dalam Sahih Muslim nomor 1185. Teks Arab dan terjemahan resmi ayat dapat dibaca pada Al-Qur'an Kemenag.",
+      "referenceIds": [
         "b-bukhari-1549-talbiyah",
         "b-muslim-1185-talbiyah-musyrik",
         "quran-kemenag"

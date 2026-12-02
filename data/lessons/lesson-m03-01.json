@@ -55,11 +55,19 @@
     },
     {
       "type": "dalil",
-      "text": "Rujukan utama pelajaran ini: QS Ali Imran ayat 96 sampai 97 (Baitullah sebagai rumah ibadah pertama dan kewajiban haji), QS Ibrahim ayat 37 (doa Ibrahim untuk keluarganya), QS Al-Baqarah ayat 127 (pembangunan fondasi Ka'bah), QS Al-Hajj ayat 27 (seruan haji), serta hadis Shahih al-Bukhari nomor 3364 dan 1583. Terjemahan ayat dalam pelajaran ini disajikan secara maknawi; untuk redaksi resmi, rujuk Al-Qur'an dan Terjemahannya dari Kementerian Agama.",
+      "text": "Terjemahan Kemenag: QS Ali 'Imran [3]: 96 — \"Sesungguhnya rumah (ibadah) pertama yang dibangun untuk manusia, ialah (Baitullah) yang di Bakkah (Mekah) yang diberkahi dan menjadi petunjuk bagi seluruh alam\" QS Ali 'Imran [3]: 97 — \"Di sana terdapat tanda-tanda yang jelas, (di antaranya) maqam Ibrahim. Barang siapa memasukinya (Baitullah) amanlah dia. Dan (di antara) kewajiban manusia terhadap Allah adalah melaksanakan ibadah haji ke Baitullah, yaitu bagi orang-orang yang mampu mengadakan perjalanan ke sana. Barang siapa mengingkari (kewajiban) haji, maka ketahuilah bahwa Allah Mahakaya (tidak memerlukan sesuatu) dari seluruh alam\" QS Ibrahim [14]: 37 — \"Ya Tuhan, sesungguhnya aku telah menempatkan sebagian keturunanku di lembah yang tidak mempunyai tanam-tanaman di dekat rumah Engkau (Baitullah) yang dihormati, ya Tuhan (yang demikian itu) agar mereka melaksanakan salat, maka jadikanlah hati sebagian manusia cenderung kepada mereka dan berilah mereka rezeki dari buah-buahan, mudah-mudahan mereka bersyukur\"",
+      "arabic": "إِنَّ أَوَّلَ بَيۡتٖ وُضِعَ لِلنَّاسِ لَلَّذِي بِبَكَّةَ مُبَارَكٗا وَهُدٗى لِّلۡعَٰلَمِينَ ﴿٩٦﴾ فِيهِ ءَايَٰتُۢ بَيِّنَٰتٞ مَّقَامُ إِبۡرَٰهِيمَۖ وَمَن دَخَلَهُۥ كَانَ ءَامِنٗاۗ وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلۡبَيۡتِ مَنِ ٱسۡتَطَاعَ إِلَيۡهِ سَبِيلٗاۚ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِيٌّ عَنِ ٱلۡعَٰلَمِينَ ﴿٩٧﴾ رَّبَّنَآ إِنِّيٓ أَسۡكَنتُ مِن ذُرِّيَّتِي بِوَادٍ غَيۡرِ ذِي زَرۡعٍ عِندَ بَيۡتِكَ ٱلۡمُحَرَّمِ رَبَّنَا لِيُقِيمُواْ ٱلصَّلَوٰةَ فَٱجۡعَلۡ أَفۡـِٔدَةٗ مِّنَ ٱلنَّاسِ تَهۡوِيٓ إِلَيۡهِمۡ وَٱرۡزُقۡهُم مِّنَ ٱلثَّمَرَٰتِ لَعَلَّهُمۡ يَشۡكُرُونَ ﴿٣٧﴾",
       "referenceIds": [
         "quran-3-96",
         "quran-3-97",
         "quran-14-37",
+        "quranenc-kemenag"
+      ]
+    },
+    {
+      "type": "penjelasan",
+      "text": "Rujukan utama pelajaran ini: QS Ali Imran ayat 96 sampai 97 (Baitullah sebagai rumah ibadah pertama dan kewajiban haji), QS Ibrahim ayat 37 (doa Ibrahim untuk keluarganya), QS Al-Baqarah ayat 127 (pembangunan fondasi Ka'bah), QS Al-Hajj ayat 27 (seruan haji), serta hadis Shahih al-Bukhari nomor 3364 dan 1583. Terjemahan ayat dalam pelajaran ini disajikan secara maknawi; untuk redaksi resmi, rujuk Al-Qur'an dan Terjemahannya dari Kementerian Agama.",
+      "referenceIds": [
         "quran-2-127",
         "quran-22-27",
         "a-bukhari-3364",
