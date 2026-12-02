@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "0.1.0",
+  "contentVersion": "0.2.0",
   "files": [
     {
       "path": "data/modules.json",
@@ -76,6 +76,81 @@
       "path": "data/sim3d.json",
       "schema": "sim3d",
       "required": false
+    },
+    {
+      "path": "data/lessons/lesson-m01-01.json",
+      "schema": "lesson",
+      "required": true
+    },
+    {
+      "path": "data/lessons/lesson-m02-01.json",
+      "schema": "lesson",
+      "required": true
+    },
+    {
+      "path": "data/lessons/lesson-m03-01.json",
+      "schema": "lesson",
+      "required": true
+    },
+    {
+      "path": "data/lessons/lesson-m04-01.json",
+      "schema": "lesson",
+      "required": true
+    },
+    {
+      "path": "data/lessons/lesson-m05-01.json",
+      "schema": "lesson",
+      "required": true
+    },
+    {
+      "path": "data/lessons/lesson-m06-01.json",
+      "schema": "lesson",
+      "required": true
+    },
+    {
+      "path": "data/lessons/lesson-m07-01.json",
+      "schema": "lesson",
+      "required": true
+    },
+    {
+      "path": "data/lessons/lesson-m08-01.json",
+      "schema": "lesson",
+      "required": true
+    },
+    {
+      "path": "data/lessons/lesson-m09-01.json",
+      "schema": "lesson",
+      "required": true
+    },
+    {
+      "path": "data/lessons/lesson-m11-01.json",
+      "schema": "lesson",
+      "required": true
+    },
+    {
+      "path": "data/lessons/lesson-m12-01.json",
+      "schema": "lesson",
+      "required": true
+    },
+    {
+      "path": "data/lessons/lesson-m13-01.json",
+      "schema": "lesson",
+      "required": true
+    },
+    {
+      "path": "data/lessons/lesson-m14-01.json",
+      "schema": "lesson",
+      "required": true
+    },
+    {
+      "path": "data/lessons/lesson-m15-01.json",
+      "schema": "lesson",
+      "required": true
+    },
+    {
+      "path": "data/lessons/lesson-m16-01.json",
+      "schema": "lesson",
+      "required": true
     }
   ]
 }

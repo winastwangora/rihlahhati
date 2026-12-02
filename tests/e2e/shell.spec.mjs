@@ -25,6 +25,15 @@ test('app shell renders with navigation and no console errors', async ({ page })
   expect(errors).toEqual([]);
 });
 
+test('pre-loader shows on first paint and is removed after the first view renders', async ({ page }) => {
+  await page.route('**/js/app.js', async (route) => { await new Promise((r) => setTimeout(r, 400)); await route.continue(); });
+  await page.goto('./');
+  await expect(page.locator('#preloader')).toBeVisible();
+  await expect(page.locator('#preloader')).toContainText('Rihlah Hati');
+  await expect(page.locator('main h1')).toBeVisible();
+  await expect(page.locator('#preloader')).toHaveCount(0);
+});
+
 test('personal-learning build shows no review/DRAFT labels', async ({ page }) => {
   for (const r of ['#/', '#/belajar', '#/belajar/m10/lesson-m10-01', '#/doa/talbiyah', '#/frasa', '#/sirah/kabah', '#/program', '#/simulasi']) {
     await page.goto('./' + r);

@@ -1,0 +1,193 @@
+{
+  "id": "lesson-m06-01",
+  "moduleId": "m06",
+  "order": 1,
+  "title": "Miqat dan Ihram: Batas, Niat, Pakaian, dan Larangan",
+  "durationMinutes": 12,
+  "version": "1.0.0",
+  "sections": [
+    {
+      "type": "tujuan",
+      "text": "Setelah pelajaran ini, Anda dapat menyebutkan lima miqat makani, mengetahui miqat yang lazim dipakai jemaah umrah Indonesia, memahami cara berniat ihram, mengenakan pakaian ihram dengan benar, dan menghindari larangan-larangannya.",
+      "referenceIds": []
+    },
+    {
+      "type": "ringkasan",
+      "text": "Miqat adalah batas tempat (miqat makani) di mana orang yang hendak berumrah wajib memulai ihram. Ihram adalah niat memasuki ibadah umrah, disertai pakaian khusus dan sejumlah larangan. Jemaah Indonesia biasanya berihram di Bir Ali (Dzulhulaifah) bila ke Madinah dahulu, atau sejak di pesawat saat melintasi miqat, atau di Bandara King Abdulaziz Jeddah berdasarkan fatwa MUI.",
+      "referenceIds": [
+        "b-detik-miqat-indonesia",
+        "b-mui-miqat-jeddah"
+      ],
+      "figure": {
+        "src": "assets/illustrations/lessons/miqat-peta.svg",
+        "alt": "Peta skematis lima miqat di sekitar Makkah: Dzul Hulaifah (Bir Ali) di utara arah Madinah, Al-Juhfah dekat Rabigh di barat laut, Dzatu Irq di timur laut, Qarnul Manazil di timur, Yalamlam di selatan. Jeddah ditandai sebagai bandara, bukan salah satu dari lima miqat.",
+        "caption": "Lima miqat makani (skematis, jarak tidak berskala)."
+      }
+    },
+    {
+      "type": "materi",
+      "text": "Lima miqat makani. Dalam hadis riwayat Bukhari dari Ibnu Abbas, Rasulullah menetapkan empat miqat: Dzulhulaifah bagi penduduk Madinah, Al-Juhfah bagi penduduk Syam, Qarnul Manazil bagi penduduk Najd, dan Yalamlam bagi penduduk Yaman. Miqat-miqat itu berlaku pula bagi siapa saja yang melewatinya dalam perjalanan menuju haji atau umrah. Miqat kelima, Dzatu Irqin, berlaku bagi penduduk Irak dan sekitarnya dan disebutkan dalam riwayat lain. Kini Dzulhulaifah dikenal sebagai Bir Ali, Qarnul Manazil sebagai As-Sail, dan Dzatu Irqin sebagai Adh-Dharibah. Adapun orang yang tinggal di dalam batas miqat berihram dari tempat tinggalnya, dan penduduk Makkah yang hendak umrah keluar dulu ke tanah halal terdekat, misalnya Tan'im.",
+      "referenceIds": [
+        "b-bukhari-1524-miqat",
+        "b-detik-5-miqat"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Miqat bagi jemaah Indonesia. Pertama, jika rombongan mendarat di Madinah lebih dulu, miqatnya adalah Bir Ali saat berangkat ke Makkah. Kedua, jika terbang langsung ke Jeddah, pesawat melintasi wilayah sejajar miqat (seperti Yalamlam) sebelum mendarat. Karena itu banyak pembimbing menganjurkan memakai kain ihram sejak di tanah air atau sebelum naik pesawat, lalu berniat ketika diumumkan bahwa pesawat sejajar miqat. Ketiga, Majelis Ulama Indonesia melalui fatwa tahun 1980, yang dikukuhkan kembali pada 1981, menyatakan Bandara King Abdulaziz Jeddah sah dijadikan miqat bagi jemaah Indonesia, dan pendapat ini dikuatkan oleh Kementerian Agama. Perlu diketahui, sebagian ulama, termasuk kecenderungan otoritas di Arab Saudi, tidak menjadikan Jeddah sebagai miqat. Ikuti arahan pembimbing rombongan Anda dan pastikan niat tidak terlewat.",
+      "referenceIds": [
+        "b-detik-miqat-indonesia",
+        "b-mui-miqat-jeddah",
+        "b-nu-mui-miqat-jeddah"
+      ],
+      "figure": {
+        "src": "assets/illustrations/lessons/pakaian-ihram.svg",
+        "alt": "Ilustrasi pakaian ihram. Laki-laki: dua helai kain tidak berjahit, rida' sebagai kain atas dan izar sebagai kain bawah, kepala tidak ditutup, alas kaki tidak menutup mata kaki. Perempuan: pakaian biasa yang menutup aurat dengan wajah dan telapak tangan terbuka.",
+        "caption": "Pakaian ihram laki-laki dan perempuan."
+      }
+    },
+    {
+      "type": "materi",
+      "text": "Niat dan pakaian ihram. Sebelum berniat disunahkan mandi, membersihkan diri, memakai wewangian di badan (bukan di kain ihram), dan salat sunah. Laki-laki mengenakan dua helai kain yang tidak berjahit: satu sebagai sarung dan satu diselendangkan, dengan alas kaki yang tidak menutup mata kaki. Perempuan mengenakan pakaian biasa yang menutup aurat, tanpa menutup wajah dan telapak tangan. Inti ihram adalah niat dalam hati untuk memulai umrah, yang lazim diucapkan dengan lafal Labbaika 'umratan atau Nawaitul 'umrata wa ahramtu biha lillahi ta'ala, yang artinya aku berniat umrah dan berihram dengannya karena Allah Ta'ala. Setelah niat, perbanyak talbiyah.",
+      "referenceIds": [
+        "b-nu-14-larangan-ihram",
+        "b-nu-wajib-umrah"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Larangan ihram. Bagi laki-laki: memakai pakaian berjahit yang membentuk tubuh (seperti baju, celana, celana dalam) dan menutup kepala dengan penutup yang biasa dipakai seperti peci, topi, atau sorban. Bagi perempuan: menutup wajah dan memakai sarung tangan. Bagi keduanya: memakai wewangian, mencukur atau mencabut rambut, memotong kuku, berburu binatang darat, melangsungkan akad nikah, bercumbu, dan berhubungan suami istri. Sebagian besar pelanggaran dikenai fidyah atau dam. Akad nikah saat ihram berbeda hukumnya: nikahnya tidak sah. Berhubungan suami istri sebelum tahallul merupakan pelanggaran paling berat dan dapat merusak umrah. Ada keringanan tertentu, misalnya kuku yang pecah dan mengganggu boleh dipotong.",
+      "referenceIds": [
+        "b-nu-14-larangan-ihram",
+        "b-nu-kafarat-fidyah-dam"
+      ]
+    },
+    {
+      "type": "dalil",
+      "text": "Terjemahan Kemenag: QS Al-Ma'idah [5]: 95 — \"(Wahai orang-orang yang beriman! Janganlah kamu membunuh hewan buruan, ketika kamu sedang ihram (haji atau umrah). Barang siapa di antara kamu membunuhnya dengan sengaja, maka dendanya ialah mengganti dengan hewan ternak yang sepadan dengan buruan yang dibunuhnya, menurut putusan dua orang yang adil di antara kamu sebagai hadyu yang dibawa ke Ka'bah, atau kafarat (membayar tebusan dengan) memberi makan kepada orang-orang miskin, atau berpuasa, seimbang dengan makanan yang dikeluarkan itu, agar dia merasakan akibat buruk dari perbuatannya. Allah telah memaafkan apa yang telah lalu. Dan barang siapa kembali mengerjakannya, niscaya Allah akan menyiksanya. Dan Allah Mahaperkasa, memiliki (kekuasaan untuk) menyiksa\" QS Al-Baqarah [2]: 196 — \"Dan sempurnakanlah ibadah haji dan umrah karena Allah. Tetapi jika kamu terkepung (oleh musuh), maka (sembelihlah) hadyu yang mudah didapat, dan jangan kamu mencukur kepalamu, sebelum hadyu sampai di tempat penyembelihannya. Jika ada di antara kamu yang sakit atau ada gangguan di kepalanya (lalu dia bercukur), maka dia wajib berfidyah, yaitu berpuasa, bersedekah atau berkurban. Apabila kamu dalam keadaan aman, maka barang siapa mengerjakan umrah sebelum haji, dia (wajib menyembelih) hadyu yang mudah didapat. Tetapi jika dia tidak mendapatkannya, maka dia (wajib) berpuasa tiga hari dalam (musim) haji dan tujuh (hari) setelah kamu kembali. Itulah sepuluh (hari) yang lengkap. Demikian itu, bagi orang yang keluarganya tidak ada (tinggal) disekitar Masjidilharam. Bertakwalah kepada Allah dan ketahuilah bahwa Allah sangat keras hukuman-Nya\"",
+      "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا تَقۡتُلُواْ ٱلصَّيۡدَ وَأَنتُمۡ حُرُمٞۚ وَمَن قَتَلَهُۥ مِنكُم مُّتَعَمِّدٗا فَجَزَآءٞ مِّثۡلُ مَا قَتَلَ مِنَ ٱلنَّعَمِ يَحۡكُمُ بِهِۦ ذَوَا عَدۡلٖ مِّنكُمۡ هَدۡيَۢا بَٰلِغَ ٱلۡكَعۡبَةِ أَوۡ كَفَّـٰرَةٞ طَعَامُ مَسَٰكِينَ أَوۡ عَدۡلُ ذَٰلِكَ صِيَامٗا لِّيَذُوقَ وَبَالَ أَمۡرِهِۦۗ عَفَا ٱللَّهُ عَمَّا سَلَفَۚ وَمَنۡ عَادَ فَيَنتَقِمُ ٱللَّهُ مِنۡهُۚ وَٱللَّهُ عَزِيزٞ ذُو ٱنتِقَامٍ ﴿٩٥﴾ وَأَتِمُّواْ ٱلۡحَجَّ وَٱلۡعُمۡرَةَ لِلَّهِۚ فَإِنۡ أُحۡصِرۡتُمۡ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِۖ وَلَا تَحۡلِقُواْ رُءُوسَكُمۡ حَتَّىٰ يَبۡلُغَ ٱلۡهَدۡيُ مَحِلَّهُۥۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوۡ بِهِۦٓ أَذٗى مِّن رَّأۡسِهِۦ فَفِدۡيَةٞ مِّن صِيَامٍ أَوۡ صَدَقَةٍ أَوۡ نُسُكٖۚ فَإِذَآ أَمِنتُمۡ فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِۚ فَمَن لَّمۡ يَجِدۡ فَصِيَامُ ثَلَٰثَةِ أَيَّامٖ فِي ٱلۡحَجِّ وَسَبۡعَةٍ إِذَا رَجَعۡتُمۡۗ تِلۡكَ عَشَرَةٞ كَامِلَةٞۗ ذَٰلِكَ لِمَن لَّمۡ يَكُنۡ أَهۡلُهُۥ حَاضِرِي ٱلۡمَسۡجِدِ ٱلۡحَرَامِۚ وَٱتَّقُواْ ٱللَّهَ وَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ شَدِيدُ ٱلۡعِقَابِ ﴿١٩٦﴾",
+      "referenceIds": [
+        "quran-5-95",
+        "quran-2-196",
+        "quranenc-kemenag"
+      ]
+    },
+    {
+      "type": "penjelasan",
+      "text": "Dasar penetapan miqat adalah hadis Ibnu Abbas dalam Sahih al-Bukhari nomor 1524 tentang empat miqat yang ditetapkan Rasulullah. Larangan berburu saat ihram disebutkan dalam QS Al-Ma'idah ayat 95, yang maknanya melarang orang beriman membunuh binatang buruan ketika sedang berihram. Adapun keringanan bercukur karena sakit dengan membayar fidyah disebutkan dalam QS Al-Baqarah ayat 196. Teks Arab dan terjemahan resmi dapat dibaca pada Al-Qur'an Kemenag dan Sunnah.com.",
+      "referenceIds": [
+        "b-bukhari-1524-miqat",
+        "quran-kemenag"
+      ]
+    },
+    {
+      "type": "praktis",
+      "text": "Langkah ihram untuk penerbangan langsung ke Jeddah: 1) Di rumah atau bandara keberangkatan, potong kuku, rapikan rambut, mandi, dan pakai wewangian di badan. 2) Laki-laki memakai kain ihram; perempuan memakai pakaian ihramnya. 3) Salat sunah bila memungkinkan sebelum berangkat. 4) Di pesawat, dengarkan pengumuman awak kabin atau pembimbing saat mendekati miqat. 5) Berniat umrah dan mulai membaca talbiyah. 6) Sejak saat itu, jaga semua larangan ihram sampai tahallul. Jika rombongan memakai Bandara Jeddah sebagai miqat sesuai fatwa MUI, niat dilakukan setibanya di bandara. Untuk perjalanan lewat Madinah, lakukan langkah serupa di Bir Ali.",
+      "referenceIds": [
+        "b-detik-miqat-indonesia",
+        "b-mui-miqat-jeddah"
+      ]
+    },
+    {
+      "type": "hikmah",
+      "text": "Kain ihram yang sederhana menyamakan semua jemaah: tidak tampak lagi pangkat, kekayaan, atau asal daerah. Larangan-larangan ihram melatih pengendalian diri, dari hal kecil seperti tidak memotong kuku hingga menahan amarah dan syahwat. Miqat mengajarkan bahwa ada batas yang harus dihormati; seorang tamu Allah memasuki tanah suci dengan niat yang jelas dan hati yang siap.",
+      "referenceIds": []
+    },
+    {
+      "type": "contoh",
+      "text": "Pak Hasan berangkat dengan penerbangan langsung ke Jeddah. Ia sudah memakai kain ihram sejak bandara Soekarno-Hatta, tetapi baru berniat ketika awak kabin mengumumkan pesawat akan melintasi miqat. Di tengah perjalanan ia hampir mengusapkan parfum ke lehernya karena kebiasaan, lalu teringat bahwa sejak niat itu wewangian sudah terlarang. Istrinya memakai gamis dan kerudung biasa tanpa cadar dan tanpa sarung tangan.",
+      "referenceIds": [
+        "b-nu-14-larangan-ihram"
+      ]
+    },
+    {
+      "type": "refleksi",
+      "text": "Kebiasaan apa dalam diri saya yang paling sulit ditahan, dan bagaimana masa ihram bisa menjadi latihan untuk mengendalikannya?",
+      "referenceIds": []
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Miqat apa yang biasa dipakai jemaah Indonesia yang ke Madinah terlebih dahulu sebelum umrah?",
+      "options": [
+        {
+          "text": "Bir Ali (Dzulhulaifah)",
+          "correct": true,
+          "explanation": "Benar. Dzulhulaifah, yang kini dikenal sebagai Bir Ali, adalah miqat bagi penduduk Madinah dan siapa pun yang berangkat dari sana."
+        },
+        {
+          "text": "Yalamlam",
+          "correct": false,
+          "explanation": "Yalamlam adalah miqat bagi yang datang dari arah Yaman, bukan bagi yang berangkat dari Madinah."
+        },
+        {
+          "text": "Tan'im",
+          "correct": false,
+          "explanation": "Tan'im dipakai oleh orang yang sudah berada di Makkah dan hendak berumrah, bukan oleh yang datang dari Madinah."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Manakah yang dilarang bagi perempuan saat ihram?",
+      "options": [
+        {
+          "text": "Memakai pakaian berjahit",
+          "correct": false,
+          "explanation": "Perempuan tetap memakai pakaian biasa yang menutup aurat; larangan pakaian berjahit berlaku bagi laki-laki."
+        },
+        {
+          "text": "Menutup wajah dan memakai sarung tangan",
+          "correct": true,
+          "explanation": "Benar. Perempuan yang berihram tidak menutup wajah dan telapak tangan."
+        },
+        {
+          "text": "Menutup kepala dengan kerudung",
+          "correct": false,
+          "explanation": "Perempuan tetap wajib menutup aurat, termasuk kepala. Larangan menutup kepala berlaku bagi laki-laki."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "Bagaimana fatwa MUI tentang Bandara King Abdulaziz Jeddah?",
+      "options": [
+        {
+          "text": "Sah dijadikan miqat bagi jemaah Indonesia",
+          "correct": true,
+          "explanation": "Benar. Fatwa MUI 1980, yang dikukuhkan pada 1981, membolehkan Jeddah sebagai miqat; sebagian ulama lain berpendapat berbeda."
+        },
+        {
+          "text": "Terlarang secara mutlak menurut semua ulama",
+          "correct": false,
+          "explanation": "MUI justru membolehkannya. Memang ada ulama yang berpendapat lain, tetapi tidak benar bahwa semua ulama melarang."
+        },
+        {
+          "text": "Hanya untuk jemaah haji, tidak untuk umrah",
+          "correct": false,
+          "explanation": "Fatwa tersebut membahas miqat haji dan umrah."
+        }
+      ]
+    }
+  ],
+  "referenceIds": [
+    "b-bukhari-1524-miqat",
+    "b-detik-5-miqat",
+    "b-detik-miqat-indonesia",
+    "b-mui-miqat-jeddah",
+    "b-nu-14-larangan-ihram",
+    "b-nu-kafarat-fidyah-dam",
+    "b-nu-mui-miqat-jeddah",
+    "b-nu-wajib-umrah",
+    "quran-2-196",
+    "quran-5-95",
+    "quran-kemenag"
+  ],
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  },
+  "assets": []
+}

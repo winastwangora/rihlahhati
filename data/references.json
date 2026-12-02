@@ -89,14 +89,1867 @@
     {
       "id": "quran-2-158",
       "type": "quran",
-      "title": "QS Al-Baqarah 158",
-      "publisher": null,
-      "url": null,
+      "title": "QS Al-Baqarah: 158",
+      "publisher": "Kementerian Agama RI (terjemahan)",
+      "url": "https://quran.com/2/158",
+      "edition": "Teks Utsmani (QuranEnc) · Terjemahan Kemenag",
+      "locator": "QS 2:158",
+      "license": "CC-BY-4.0 (dataset quran-json)",
+      "note": "Teks Arab dan terjemahan Kemenag disalin dari dataset quran-json (sumber QuranEnc), bukan diketik ulang.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "quran-2-196",
+      "type": "quran",
+      "title": "QS Al-Baqarah: 196",
+      "publisher": "Kementerian Agama RI (terjemahan)",
+      "url": "https://quran.com/2/196",
+      "edition": "Teks Utsmani (QuranEnc) · Terjemahan Kemenag",
+      "locator": "QS 2:196",
+      "license": "CC-BY-4.0 (dataset quran-json)",
+      "note": "Teks Arab dan terjemahan Kemenag disalin dari dataset quran-json (sumber QuranEnc), bukan diketik ulang.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "quran-2-197",
+      "type": "quran",
+      "title": "QS Al-Baqarah: 197",
+      "publisher": "Kementerian Agama RI (terjemahan)",
+      "url": "https://quran.com/2/197",
+      "edition": "Teks Utsmani (QuranEnc) · Terjemahan Kemenag",
+      "locator": "QS 2:197",
+      "license": "CC-BY-4.0 (dataset quran-json)",
+      "note": "Teks Arab dan terjemahan Kemenag disalin dari dataset quran-json (sumber QuranEnc), bukan diketik ulang.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "quran-2-127",
+      "type": "quran",
+      "title": "QS Al-Baqarah: 127",
+      "publisher": "Kementerian Agama RI (terjemahan)",
+      "url": "https://quran.com/2/127",
+      "edition": "Teks Utsmani (QuranEnc) · Terjemahan Kemenag",
+      "locator": "QS 2:127",
+      "license": "CC-BY-4.0 (dataset quran-json)",
+      "note": "Teks Arab dan terjemahan Kemenag disalin dari dataset quran-json (sumber QuranEnc), bukan diketik ulang.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "quran-3-96",
+      "type": "quran",
+      "title": "QS Ali 'Imran: 96",
+      "publisher": "Kementerian Agama RI (terjemahan)",
+      "url": "https://quran.com/3/96",
+      "edition": "Teks Utsmani (QuranEnc) · Terjemahan Kemenag",
+      "locator": "QS 3:96",
+      "license": "CC-BY-4.0 (dataset quran-json)",
+      "note": "Teks Arab dan terjemahan Kemenag disalin dari dataset quran-json (sumber QuranEnc), bukan diketik ulang.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "quran-3-97",
+      "type": "quran",
+      "title": "QS Ali 'Imran: 97",
+      "publisher": "Kementerian Agama RI (terjemahan)",
+      "url": "https://quran.com/3/97",
+      "edition": "Teks Utsmani (QuranEnc) · Terjemahan Kemenag",
+      "locator": "QS 3:97",
+      "license": "CC-BY-4.0 (dataset quran-json)",
+      "note": "Teks Arab dan terjemahan Kemenag disalin dari dataset quran-json (sumber QuranEnc), bukan diketik ulang.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "quran-14-37",
+      "type": "quran",
+      "title": "QS Ibrahim: 37",
+      "publisher": "Kementerian Agama RI (terjemahan)",
+      "url": "https://quran.com/14/37",
+      "edition": "Teks Utsmani (QuranEnc) · Terjemahan Kemenag",
+      "locator": "QS 14:37",
+      "license": "CC-BY-4.0 (dataset quran-json)",
+      "note": "Teks Arab dan terjemahan Kemenag disalin dari dataset quran-json (sumber QuranEnc), bukan diketik ulang.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "quran-22-27",
+      "type": "quran",
+      "title": "QS Al-Hajj: 27",
+      "publisher": "Kementerian Agama RI (terjemahan)",
+      "url": "https://quran.com/22/27",
+      "edition": "Teks Utsmani (QuranEnc) · Terjemahan Kemenag",
+      "locator": "QS 22:27",
+      "license": "CC-BY-4.0 (dataset quran-json)",
+      "note": "Teks Arab dan terjemahan Kemenag disalin dari dataset quran-json (sumber QuranEnc), bukan diketik ulang.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "quran-98-5",
+      "type": "quran",
+      "title": "QS Al-Bayyinah: 5",
+      "publisher": "Kementerian Agama RI (terjemahan)",
+      "url": "https://quran.com/98/5",
+      "edition": "Teks Utsmani (QuranEnc) · Terjemahan Kemenag",
+      "locator": "QS 98:5",
+      "license": "CC-BY-4.0 (dataset quran-json)",
+      "note": "Teks Arab dan terjemahan Kemenag disalin dari dataset quran-json (sumber QuranEnc), bukan diketik ulang.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "a-bukhari-1773",
+      "type": "hadith",
+      "title": "Shahih al-Bukhari 1773: Umrah ke umrah berikutnya sebagai penghapus dosa",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1773",
+      "edition": null,
+      "locator": "Shahih al-Bukhari, Kitab al-Umrah, no. 1773 (juga Muslim 1349)",
+      "license": null,
+      "note": "Umrah ke umrah berikutnya menghapus dosa di antara keduanya; haji mabrur balasannya surga. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "a-bukhari-1782",
+      "type": "hadith",
+      "title": "Shahih al-Bukhari 1782: Umrah di bulan Ramadan",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1782",
+      "edition": null,
+      "locator": "Shahih al-Bukhari, Kitab al-Umrah, no. 1782",
+      "license": null,
+      "note": "Umrah di bulan Ramadan setara dengan haji (dalam pahala); para ulama menegaskan tidak menggugurkan kewajiban haji. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "a-bukhari-1",
+      "type": "hadith",
+      "title": "Shahih al-Bukhari 1: Amal tergantung niat",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1",
+      "edition": null,
+      "locator": "Shahih al-Bukhari, Kitab Bad' al-Wahy, no. 1",
+      "license": null,
+      "note": "Hadis Umar bin Khattab: amal tergantung niat, dengan contoh hijrah. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "a-bukhari-3364",
+      "type": "hadith",
+      "title": "Shahih al-Bukhari 3364: Kisah Hajar, Ismail, dan Zamzam",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:3364",
+      "edition": null,
+      "locator": "Shahih al-Bukhari, Kitab Ahadits al-Anbiya, no. 3364 (penomoran dapat berbeda antarsitus)",
+      "license": null,
+      "note": "Riwayat Ibnu Abbas: Ibrahim meninggalkan Hajar dan Ismail di dekat Baitullah, Hajar berlari tujuh kali antara Safa dan Marwah, munculnya Zamzam, asal-usul sa'i. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "a-bukhari-1583",
+      "type": "hadith",
+      "title": "Shahih al-Bukhari 1583: Quraisy membangun ulang Ka'bah",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1583",
+      "edition": null,
+      "locator": "Shahih al-Bukhari, Kitab al-Hajj, no. 1583",
+      "license": null,
+      "note": "Percakapan Nabi dan Aisyah: bangunan Quraisy tidak sepenuhnya di atas fondasi Ibrahim (bagian Hijr). Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "a-nuonline-hukum-umrah-empat-mazhab",
+      "type": "website",
+      "title": "Hukum Umrah dalam Empat Mazhab",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/hukum-umrah-dalam-empat-mazhab-HpLqA",
       "edition": null,
       "locator": null,
       "license": null,
-      "note": "Placeholder rujukan. Teks dan terjemahan belum dimasukkan; menunggu kurasi dari sumber sah.",
-      "verifiedAt": null,
+      "note": "Pengertian umrah; Syafi'i (pendapat azhar) dan Hanbali: wajib sekali seumur hidup; Maliki dan mayoritas Hanafi: sunah muakkadah. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "a-nuonline-perbedaan-haji-umrah",
+      "type": "website",
+      "title": "4 Perbedaan Haji dan Umrah",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/4-perbedaan-haji-dan-umrah-sSZcD",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Perbedaan hukum, rukun (wukuf hanya pada haji), dan waktu pelaksanaan haji dan umrah. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "a-nuonline-rukun-umrah",
+      "type": "website",
+      "title": "5 Rukun Umrah yang Tidak Boleh Ditinggalkan",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/5-rukun-umrah-yang-tidak-boleh-ditinggalkan-1KXoV",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Rukun umrah menurut mazhab Syafi'i: ihram, tawaf, sa'i, mencukur/memotong rambut, tertib. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "a-nuonline-tafsir-2-127",
+      "type": "website",
+      "title": "Tafsir Surat Al-Baqarah Ayat 127: Pembangunan Fondasi Ka'bah",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/tafsir/tafsir-surat-al-baqarah-ayat-127-pembangunan-fondasi-kabah-pR7BV",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Ibrahim dan Ismail diperintah meninggikan fondasi Ka'bah lalu berdoa agar amal diterima. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "a-nuonline-tafsir-2-197",
+      "type": "website",
+      "title": "Tafsir Surat Al-Baqarah Ayat 197: Takwa sebagai Bekal Terbaik dalam Haji",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/tafsir/tafsir-surat-al-baqarah-ayat-197-takwa-sebagai-bekal-terbaik-dalam-haji-FjUda",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Bekal mencakup kebutuhan fisik dan bekal takwa; riwayat orang yang berangkat tanpa bekal sehingga menyusahkan orang lain. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "a-nuonline-5-pasti-umrah",
+      "type": "website",
+      "title": "Utamakan 5 Pasti Umrah Agar Tak Alami Penipuan",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/nasional/utamakan-5-pasti-umrah-agar-tak-alami-penipuan-hlwyS",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Lima Pasti Umrah dari Kemenag: travel berizin, jadwal, tiket penerbangan, hotel, dan visa. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "a-riyadussalihin-bab-taubat",
+      "type": "book",
+      "title": "Riyadhus Shalihin, Bab Taubat (pengantar Imam an-Nawawi)",
+      "publisher": "Imam an-Nawawi",
+      "url": "https://ar.wikisource.org/wiki/%D8%B1%D9%8A%D8%A7%D8%B6_%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D8%AD%D9%8A%D9%86/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9_%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9",
+      "edition": null,
+      "locator": "Bab at-Taubah, paragraf pembuka",
+      "license": null,
+      "note": "Syarat taubat: berhenti, menyesal, bertekad tidak mengulangi; ditambah menyelesaikan hak orang lain bila dosa menyangkut sesama. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "a-islamqa-syarat-taubat",
+      "type": "website",
+      "title": "Syarat-syarat Taubat (IslamQA, bahasa Indonesia)",
+      "publisher": "IslamQA",
+      "url": "https://islamqa.info/id/answers/289765",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Penguat syarat taubat: menyesal, meninggalkan, bertekad, dan mengembalikan hak orang lain. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "a-kemenkes-vaksin-meningitis-umrah",
+      "type": "official",
+      "title": "Jemaah Umrah Kini Wajib Vaksinasi Meningitis",
+      "publisher": "Kementerian Kesehatan RI",
+      "url": "https://kemkes.go.id/id/jemaah-umrah-kini-wajib-vaksinasi-meningitis",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Vaksin meningitis wajib bagi jemaah umrah (SE Kemenkes Juli 2024); ICV sebagai bukti vaksinasi. Sejak 2025 juga diatur imunisasi polio bagi jemaah umrah (SE HK.02.02/A/1206/2025). Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "a-moh-sa-umrah-health-regulations",
+      "type": "official",
+      "title": "Health Regulations for Umrah",
+      "publisher": "Kementerian Kesehatan Arab Saudi",
+      "url": "https://www.moh.gov.sa/en/HealthAwareness/Pilgrims_Health/Documents/Health-Regulations-Umrah-EN.pdf",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Persyaratan kesehatan umrah, termasuk vaksin meningokokus; jenis vaksin dan masa berlaku diperbarui tiap musim. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "a-bpk-uu-14-2025",
+      "type": "official",
+      "title": "UU Nomor 14 Tahun 2025 tentang Perubahan Ketiga atas UU Nomor 8 Tahun 2019",
+      "publisher": "Badan Pemeriksa Keuangan RI (JDIH)",
+      "url": "https://peraturan.bpk.go.id/Details/331538",
+      "edition": null,
+      "locator": "Pasal 86 dan Pasal 87A",
+      "license": null,
+      "note": "Umrah dapat melalui PPIU, secara mandiri, atau melalui Menteri; syarat antara lain paspor berlaku minimal 6 bulan dari tanggal keberangkatan. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "quran-5-95",
+      "type": "quran",
+      "title": "QS Al-Ma'idah: 95",
+      "publisher": "Kementerian Agama RI (terjemahan)",
+      "url": "https://quran.com/5/95",
+      "edition": "Teks Utsmani (QuranEnc) · Terjemahan Kemenag",
+      "locator": "QS 5:95",
+      "license": "CC-BY-4.0 (dataset quran-json)",
+      "note": "Teks Arab dan terjemahan Kemenag disalin dari dataset quran-json (sumber QuranEnc), bukan diketik ulang.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "quran-22-29",
+      "type": "quran",
+      "title": "QS Al-Hajj: 29",
+      "publisher": "Kementerian Agama RI (terjemahan)",
+      "url": "https://quran.com/22/29",
+      "edition": "Teks Utsmani (QuranEnc) · Terjemahan Kemenag",
+      "locator": "QS 22:29",
+      "license": "CC-BY-4.0 (dataset quran-json)",
+      "note": "Teks Arab dan terjemahan Kemenag disalin dari dataset quran-json (sumber QuranEnc), bukan diketik ulang.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "quran-2-125",
+      "type": "quran",
+      "title": "QS Al-Baqarah: 125",
+      "publisher": "Kementerian Agama RI (terjemahan)",
+      "url": "https://quran.com/2/125",
+      "edition": "Teks Utsmani (QuranEnc) · Terjemahan Kemenag",
+      "locator": "QS 2:125",
+      "license": "CC-BY-4.0 (dataset quran-json)",
+      "note": "Teks Arab dan terjemahan Kemenag disalin dari dataset quran-json (sumber QuranEnc), bukan diketik ulang.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-nu-rukun-umrah",
+      "type": "website",
+      "title": "Lima Rukun Ibadah Umrah",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/lima-rukun-ibadah-umrah-pVRwb",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Rukun umrah (ihram, tawaf, sa'i, cukur, tertib); perbedaan jumlah rukun menurut ulama; rukun tidak dapat diganti dam. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-nu-wajib-umrah",
+      "type": "website",
+      "title": "Wajib Umrah, Mulai Ihram dari Miqat sampai Menjauhkan Larangan",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/wajib-umrah-mulai-ihram-dari-miqat-sampai-menjauhkan-larangan-A6931",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Wajib umrah menurut ulama Syafi'iyah: ihram dari miqat dan menjauhi larangan ihram. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-nu-rukun-wajib-syafii",
+      "type": "website",
+      "title": "Perbedaan Rukun Haji dan Wajib Haji dalam Mazhab Syafi'i",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/perbedaan-rukun-haji-dan-wajib-haji-dalam-mazhab-syafii-obSd9",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Rukun tidak dapat diganti dam; wajib yang ditinggalkan dapat diganti dam dan ibadah tetap sah. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-nu-hukum-umrah-4-mazhab",
+      "type": "website",
+      "title": "Hukum Umrah dalam Empat Mazhab",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/hukum-umrah-dalam-empat-mazhab-HpLqA",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Perbedaan pendapat mazhab tentang hukum umrah; pendapat azhar Syafi'i: wajib sekali seumur hidup bagi yang mampu. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-detik-syarat-haji-umrah",
+      "type": "website",
+      "title": "5 Syarat Wajib Haji dan Umrah, Bagaimana Bila Tidak Dikerjakan?",
+      "publisher": "detikEdu",
+      "url": "https://www.detik.com/edu/detikpedia/d-6110552/5-syarat-wajib-haji-dan-umrah-bagaimana-bila-tidak-dikerjakan",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Syarat wajib haji dan umrah: Islam, balig, berakal, merdeka, mampu. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-detik-umrah",
+      "type": "website",
+      "title": "Umrah: Pengertian, Rukun, Wajib, dan Tahallul",
+      "publisher": "detikHikmah",
+      "url": "https://www.detik.com/hikmah/panduan-haji-dan-umrah/d-6781766/umrah",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Rukun umrah, wajib umrah (ihram dari miqat), tahallul, dan hukum umrah. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-nu-14-larangan-ihram",
+      "type": "website",
+      "title": "14 Larangan Haji dan Sanksinya yang Harus Diperhatikan ketika Ihram",
+      "publisher": "NU Online",
+      "url": "https://www.nu.or.id/syariah/14-larangan-haji-dan-sanksinya-yang-harus-diperhatikan-ketika-ihram-MisRQ",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Daftar larangan ihram bagi laki-laki dan perempuan beserta sanksinya; akad nikah saat ihram tidak sah; hukum pelanggaran karena lupa atau tidak tahu. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-nu-kafarat-fidyah-dam",
+      "type": "website",
+      "title": "Penjelasan Umum tentang Kafarat, Fidyah, dan Dam (1)",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/penjelasan-umum-tentang-kafarat-fidyah-dan-dam-1-vkQJp",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Pengertian dan pembedaan kafarat, fidyah, dan dam. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-bukhari-1524-miqat",
+      "type": "hadith",
+      "title": "Sahih al-Bukhari 1524 (Miqat)",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1524",
+      "edition": null,
+      "locator": "Sahih al-Bukhari 1524",
+      "license": null,
+      "note": "Hadis Ibnu Abbas tentang penetapan miqat Dzulhulaifah, Juhfah, Qarnul Manazil, dan Yalamlam; teks Arab tidak dimuat karena halaman tidak dapat dibuka pada sesi penulisan. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-detik-5-miqat",
+      "type": "website",
+      "title": "5 Batas Wilayah Miqat Haji, Jadi Tempat Jemaah Memulai Ihram",
+      "publisher": "detikHikmah",
+      "url": "https://www.detik.com/hikmah/haji-dan-umrah/d-6754650/5-batas-wilayah-miqat-haji-jadi-tempat-jemaah-memulai-ihram",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Lima miqat makani dan nama modernnya (antara lain As-Sail untuk Qarnul Manazil, Adh-Dharibah untuk Dzatu Irqin). Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-detik-miqat-indonesia",
+      "type": "website",
+      "title": "Tempat Miqat dalam Pelaksanaan Haji Jemaah Indonesia, Ada di Mana Saja?",
+      "publisher": "detikHikmah",
+      "url": "https://www.detik.com/hikmah/haji-dan-umrah/d-6740675/tempat-miqat-dalam-pelaksanaan-haji-jemaah-indonesia-ada-di-mana-saja",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Miqat yang biasa dipakai jemaah Indonesia: Bir Ali (Dzulhulaifah) bila ke Madinah dahulu, Yalamlam di udara, atau Bandara Jeddah. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-mui-miqat-jeddah",
+      "type": "official",
+      "title": "Fatwa MUI tentang Miqat Haji dan Umrah",
+      "publisher": "Majelis Ulama Indonesia",
+      "url": "https://fatwamui.com/storage/235/09.-Miqat-Haji-Dan-Umroh-II.pdf",
+      "edition": null,
+      "locator": "Fatwa 29 Maret 1980 dan peninjauan 1981",
+      "license": null,
+      "note": "Fatwa MUI yang membolehkan Bandara King Abdulaziz Jeddah sebagai miqat bagi jemaah Indonesia; peninjauan 1981 tidak mengubahnya. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-nu-mui-miqat-jeddah",
+      "type": "website",
+      "title": "MUI: Miqat di Jeddah Sah",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/warta/mui-miqat-di-jeddah-sah-yQ6yi",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Pemberitaan tentang sahnya miqat di Jeddah menurut MUI. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-bukhari-1549-talbiyah",
+      "type": "hadith",
+      "title": "Sahih al-Bukhari 1549 (Talbiyah)",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1549",
+      "edition": null,
+      "locator": "Sahih al-Bukhari 1549",
+      "license": null,
+      "note": "Hadis Ibnu Umar tentang lafal talbiyah Rasulullah; teks Arab tidak dimuat karena halaman tidak dapat dibuka pada sesi penulisan. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-muslim-1185-talbiyah-musyrik",
+      "type": "hadith",
+      "title": "Sahih Muslim 1185 (Talbiyah kaum musyrik)",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/muslim:1185",
+      "edition": null,
+      "locator": "Sahih Muslim 1185",
+      "license": null,
+      "note": "Riwayat Ibnu Abbas bahwa kaum musyrik menambahkan pengecualian sekutu dalam talbiyah mereka. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-tirmidzi-919-henti-talbiyah",
+      "type": "hadith",
+      "title": "Jami' at-Tirmidzi 919 (Kapan talbiyah umrah dihentikan)",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/tirmidhi:919",
+      "edition": null,
+      "locator": "Jami' at-Tirmidzi, Kitab al-Hajj, no. 919",
+      "license": null,
+      "note": "Riwayat Ibnu Abbas bahwa talbiyah dalam umrah dihentikan ketika menyentuh Hajar Aswad (memulai tawaf). Nomor hadis perlu dicocokkan oleh penelaah. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-nu-talbiyah",
+      "type": "website",
+      "title": "Kalimat Talbiyah dan Terjemahannya",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/kalimat-talbiyah-dan-terjemahannya-X3Fij",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Lafal dan terjemahan talbiyah; hukumnya sunah muakkad bagi yang berihram; diikuti selawat dan doa. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-nu-quran-lafal-talbiyah",
+      "type": "website",
+      "title": "Lafal Talbiyah",
+      "publisher": "NU Online (Quran NU)",
+      "url": "https://quran.nu.or.id/doa/doa-haji-umrah/lafal-talbiyah",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Lafal talbiyah dalam teks Arab, Latin, dan terjemahan Indonesia. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-detik-talbiyah",
+      "type": "website",
+      "title": "Talbiyah",
+      "publisher": "detikHikmah",
+      "url": "https://www.detik.com/hikmah/panduan-haji-dan-umrah/d-6781203/talbiyah",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Perbedaan mazhab tentang hukum talbiyah dan waktu berhentinya pada umrah dan haji. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-nu-syarat-tawaf",
+      "type": "website",
+      "title": "Sembilan Syarat Tawaf yang Harus Dipenuhi",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/sembilan-syarat-tawaf-yang-harus-dipenuhi-59Gg3",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Syarat tawaf: suci, menutup aurat, mulai dari Hajar Aswad, Ka'bah di sebelah kiri, tujuh putaran yakin, di dalam Masjidil Haram, dan lainnya. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-nu-tata-cara-tawaf",
+      "type": "website",
+      "title": "Perhatikan Tata Cara Tawaf yang Dianggap Sah, Mulai Syarat hingga Pelaksanaan",
+      "publisher": "NU Online",
+      "url": "https://www.nu.or.id/nasional/perhatikan-tata-cara-tawaf-yang-dianggap-sah-mulai-syarat-hingga-pelaksanaan-XAtMN",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Putaran dihitung mulai garis Hajar Aswad; tata cara tawaf. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-nu-suci-tawaf-ikhtilaf",
+      "type": "website",
+      "title": "Syarat Suci saat Tawaf dalam Ragam Pandangan Ulama",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/syarat-suci-saat-tawaf-dalam-ragam-pandangan-ulama-ebEWr",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Suci dari hadas sebagai syarat tawaf menurut jumhur; pandangan Hanafi yang berbeda. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-nu-hadas-saat-tawaf",
+      "type": "website",
+      "title": "Saat Berhadats di Pertengahan Tawaf",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/saat-berhadats-di-pertengahan-tawaf-Q9UJ4",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Bila berhadas di tengah tawaf: bersuci lalu melanjutkan; lebih utama mengulang dari awal. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-detik-tawaf",
+      "type": "website",
+      "title": "Tawaf",
+      "publisher": "detikHikmah",
+      "url": "https://www.detik.com/hikmah/panduan-haji-dan-umrah/d-6781395/tawaf",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Tata cara tawaf, termasuk raml bagi laki-laki pada putaran pertama sampai ketiga. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-nu-shalat-tawaf-padat",
+      "type": "website",
+      "title": "Bagaimana Shalat Tawaf Ketika Masjidil Haram Penuh Sesak Jamaah Haji dan Umrah?",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/bahtsul-masail/bagaimana-shalat-tawaf-ketika-masjidil-haram-penuh-sesak-jamaah-haji-dan-umrah-jLZ2E",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Salat dua rakaat tawaf di belakang Maqam Ibrahim; bila padat boleh di tempat lain di masjid atau Tanah Haram; bukan rukun atau syarat tawaf. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "b-islamqa-shalat-tawaf",
+      "type": "website",
+      "title": "Hukum Shalat Dua Rakaat Thawaf di Luar Area Thawaf",
+      "publisher": "IslamQA",
+      "url": "https://islamqa.info/id/answers/457850",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Salat dua rakaat tawaf boleh di mana saja di masjid; tidak berdesakan dengan orang yang bertawaf. Dirujuk melalui hasil penelusuran web; halaman tidak dapat dibuka langsung pada sesi penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "quran-48-27",
+      "type": "quran",
+      "title": "QS Al-Fath: 27",
+      "publisher": "Kementerian Agama RI (terjemahan)",
+      "url": "https://quran.com/48/27",
+      "edition": "Teks Utsmani (QuranEnc) · Terjemahan Kemenag",
+      "locator": "QS 48:27",
+      "license": "CC-BY-4.0 (dataset quran-json)",
+      "note": "Teks Arab dan terjemahan Kemenag disalin dari dataset quran-json (sumber QuranEnc), bukan diketik ulang.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-hadis-bukhari-3364",
+      "type": "hadith",
+      "title": "Sahih al-Bukhari 3364: kisah Hajar, Ismail, dan Zamzam",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:3364",
+      "edition": null,
+      "locator": "Sahih al-Bukhari, Kitab Ahadits al-Anbiya, no. 3364",
+      "license": null,
+      "note": "Riwayat Ibnu Abbas tentang Hajar dan Ismail di Makkah, Hajar bolak-balik antara Safa dan Marwah tujuh kali, dan munculnya air Zamzam. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-hadis-bukhari-1643",
+      "type": "hadith",
+      "title": "Sahih al-Bukhari 1643: penjelasan Aisyah tentang QS Al-Baqarah 158",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1643",
+      "edition": null,
+      "locator": "Sahih al-Bukhari, Kitab al-Hajj, no. 1643",
+      "license": null,
+      "note": "Aisyah menjelaskan latar turunnya ayat Safa dan Marwah dan bahwa Rasulullah menetapkan sa'i di antara keduanya. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-hadis-muslim-1277",
+      "type": "hadith",
+      "title": "Sahih Muslim 1277: sa'i antara Safa dan Marwah",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/muslim:1277c",
+      "edition": null,
+      "locator": "Sahih Muslim, Kitab al-Hajj, no. 1277",
+      "license": null,
+      "note": "Rasulullah dan kaum muslimin mengerjakan sa'i; dicantumkan pada bab sa'i sebagai rukun haji. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-hadis-jabir-maqam",
+      "type": "hadith",
+      "title": "Jami' at-Tirmidzi 856: Nabi salat dua rakaat di belakang Maqam Ibrahim",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/tirmidhi:856",
+      "edition": null,
+      "locator": "Jami' at-Tirmidzi no. 856; bandingkan Sunan an-Nasa'i no. 2939 dan hadis panjang Jabir dalam Sahih Muslim",
+      "license": null,
+      "note": "Riwayat Jabir: Nabi membaca QS Al-Baqarah 125, salat dua rakaat dengan Maqam Ibrahim di antara beliau dan Ka'bah, lalu menuju Safa dan bersabda memulai dari apa yang Allah mulai. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-hadis-muslim-2473",
+      "type": "hadith",
+      "title": "Sahih Muslim 2473: keberkahan air Zamzam",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/muslim:2473",
+      "edition": null,
+      "locator": "Sahih Muslim, Kitab Fadhail ash-Shahabah, no. 2473 (kisah Abu Dzar)",
+      "license": null,
+      "note": "Nabi menyebut Zamzam air yang diberkahi dan makanan yang mengenyangkan. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-hadis-ibnmajah-3062",
+      "type": "hadith",
+      "title": "Sunan Ibnu Majah 3062: air Zamzam sesuai niat peminumnya",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/ibnmajah:3062",
+      "edition": null,
+      "locator": "Sunan Ibnu Majah, Kitab al-Manasik, no. 3062",
+      "license": null,
+      "note": "Hadis Jabir: air Zamzam sesuai dengan niat orang yang meminumnya. Status sanadnya diperselisihkan; sebagian menilai hasan atau sahih, sebagian melemahkan. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-hadis-bukhari-1727",
+      "type": "hadith",
+      "title": "Sahih al-Bukhari 1727: doa untuk yang mencukur dan memendekkan rambut",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1727",
+      "edition": null,
+      "locator": "Sahih al-Bukhari, Kitab al-Hajj, no. 1727 (juga diriwayatkan Muslim)",
+      "license": null,
+      "note": "Riwayat Ibnu Umar: Nabi mendoakan rahmat bagi yang mencukur rambut, dan pada kali berikutnya juga bagi yang memendekkan. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-hadis-abudawud-1984",
+      "type": "hadith",
+      "title": "Sunan Abi Dawud 1984: perempuan memendekkan, bukan mencukur",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/abudawud:1984",
+      "edition": null,
+      "locator": "Sunan Abi Dawud, Kitab al-Manasik, no. 1984",
+      "license": null,
+      "note": "Riwayat Ibnu Abbas: tidak ada kewajiban mencukur bagi perempuan, yang ada hanyalah memendekkan. Dinilai sahih li ghairih oleh al-Albani. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-hadis-bukhari-1834",
+      "type": "hadith",
+      "title": "Sahih al-Bukhari 1834: keharaman Makkah",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/bukhari:1834",
+      "edition": null,
+      "locator": "Sahih al-Bukhari, Kitab Jaza' ash-Shaid, no. 1834; bandingkan Sahih Muslim no. 1353",
+      "license": null,
+      "note": "Khutbah Nabi pada hari Fathu Makkah: Makkah diharamkan Allah, pohonnya tidak boleh ditebang, buruannya tidak boleh diusir, barang temuannya tidak boleh dipungut kecuali untuk diumumkan, rumputnya tidak boleh dicabut, kecuali idzkhir. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-hadis-ibnmajah-1406",
+      "type": "hadith",
+      "title": "Sunan Ibnu Majah 1406: keutamaan salat di Masjidil Haram",
+      "publisher": "Sunnah.com",
+      "url": "https://sunnah.com/ibnmajah:1406",
+      "edition": null,
+      "locator": "Sunan Ibnu Majah, Kitab Iqamat ash-Shalah, no. 1406; bandingkan Sahih al-Bukhari no. 1190",
+      "license": null,
+      "note": "Hadis Jabir: salat di Masjidil Haram lebih utama daripada seratus ribu salat di masjid lain. Dinilai sahih oleh Darussalam. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-nu-shalat-tawaf-penuh",
+      "type": "website",
+      "title": "Bagaimana Shalat Tawaf Ketika Masjidil Haram Penuh Sesak Jamaah Haji dan Umrah?",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/bahtsul-masail/bagaimana-shalat-tawaf-ketika-masjidil-haram-penuh-sesak-jamaah-haji-dan-umrah-jLZ2E",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Mayoritas ulama Syafi'iyah menilai salat tawaf sunah; utamanya di belakang Maqam Ibrahim, jika penuh boleh di Hijir Ismail, di bagian mana saja Masjidil Haram, bahkan di luarnya (mengutip An-Nawawi). Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-nu-tafsir-2-125",
+      "type": "website",
+      "title": "Tafsir Surat Al-Baqarah Ayat 125: Perintah Maqam Ibrahim Menjadi Tempat Shalat",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/tafsir/tafsir-surat-al-baqarah-ayat-125-perintah-maqam-ibrahim-menjadi-tempat-shalat-qWtg2",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Latar turunnya ayat setelah usulan Umar bin Khattab dan pembahasan ulama tentang makna maqam. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-detik-maqam-umar",
+      "type": "website",
+      "title": "2 Pendapat soal Letak Maqam Ibrahim, Pernah Dipindah Era Khalifah Umar",
+      "publisher": "detikHikmah",
+      "url": "https://www.detik.com/hikmah/khazanah/d-6790466/2-pendapat-soal-letak-maqam-ibrahim-pernah-dipindah-era-khalifah-umar/amp",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Perbedaan riwayat tentang posisi Maqam Ibrahim: digeser Umar dari dinding Ka'bah (Ibnu Katsir, Ibnu Hajar) atau dikembalikan ke tempat semula setelah banjir. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-nu-zamzam",
+      "type": "website",
+      "title": "Khasiat Air Zamzam menurut Hadits Nabi Muhammad",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/sirah-nabawiyah/khasiat-air-zamzam-menurut-hadits-nabi-muhammad-26PZM",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Hadis riwayat Muslim tentang Zamzam yang diberkahi dan mengenyangkan, kisah Abu Dzar. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-detik-adab-zamzam",
+      "type": "website",
+      "title": "Doa Minum Air Zamzam dan Adabnya Sesuai Sunnah Rasulullah SAW",
+      "publisher": "detikHikmah",
+      "url": "https://www.detik.com/hikmah/khazanah/d-7230081/doa-minum-air-zamzam-dan-adabnya-sesuai-sunnah-rasulullah-saw",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Adab minum Zamzam: menghadap kiblat, membaca basmalah, minum dalam tiga tegukan, dan berdoa. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-detik-sai",
+      "type": "website",
+      "title": "Sa'i: pengertian, hukum, syarat, dan tata cara",
+      "publisher": "detikHikmah",
+      "url": "https://www.detik.com/hikmah/panduan-haji-dan-umrah/d-6781738/sai",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Sa'i rukun menurut Syafi'i, Maliki, Hanbali dan wajib menurut Hanafi; syarat: didahului tawaf, mulai di Safa dan berakhir di Marwah, tujuh perjalanan. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-cnn-tata-cara-sai",
+      "type": "website",
+      "title": "Tata Cara dan Doa ketika Sa'i saat Ibadah Umroh",
+      "publisher": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/edukasi/20241126142414-561-1170796/tata-cara-dan-doa-ketika-sai-saat-ibadah-umroh",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Merujuk panduan Kemenag: berlari kecil bagi laki-laki di antara lampu hijau, perempuan berjalan biasa; jemaah sakit atau lansia boleh memakai kursi roda atau skuter. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-islamqa-mulai-marwah",
+      "type": "website",
+      "title": "Hukumnya Mereka yang Memulai Sa'i dari Bukit Marwah Sebelum Shafa",
+      "publisher": "IslamQA",
+      "url": "https://islamqa.info/id/answers/209165",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Jumhur ulama, termasuk mazhab Syafi'i, mensyaratkan urutan; putaran yang dimulai dari Marwah tidak terhitung, berbeda dengan Abu Hanifah. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-nu-istirahat-sai",
+      "type": "website",
+      "title": "Istirahat di Sela Tawaf dan Sa'i Boleh, Tak Perlu Mulai dari Awal Lagi",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/internasional/istirahat-di-sela-tawaf-dan-sa-i-boleh-tak-perlu-mulai-dari-awal-lagi-B2Ruw",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Jemaah boleh beristirahat di sela sa'i dan melanjutkan hitungan tanpa mengulang dari awal. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-nu-rukun-umrah",
+      "type": "website",
+      "title": "5 Rukun Umrah yang Tidak Boleh Ditinggalkan",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/5-rukun-umrah-yang-tidak-boleh-ditinggalkan-1KXoV",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Rukun umrah menurut mazhab Syafi'i: ihram, tawaf, sa'i, mencukur atau memotong rambut, dan tertib. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-nu-tahallul-botak",
+      "type": "website",
+      "title": "Ini Cara Cukur Tahallul bagi Jamaah Haji dengan Kepala Botak",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/ini-cara-cukur-tahallul-bagi-jamaah-haji-dengan-kepala-botak-1ivqp",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Bercukur termasuk rukun yang tidak bisa diganti fidyah menurut pendapat kuat mazhab Syafi'i (tiga mazhab lain: wajib); yang berkepala botak disunahkan menjalankan alat cukur secara simbolis. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-islamqa-ukuran-cukur",
+      "type": "website",
+      "title": "Ukuran yang Dianggap Sah dalam Mencukur dan Memendekkan Rambut dalam Manasik Haji",
+      "publisher": "IslamQA",
+      "url": "https://islamqa.info/id/answers/82077",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Perbedaan mazhab: Syafi'i minimal tiga helai, Hanafi seperempat kepala, Maliki dan Hanbali meliputi seluruh kepala; bagi perempuan dianjurkan memotong kira-kira seruas jari. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-nu-keutamaan-shalat-makkah",
+      "type": "website",
+      "title": "Keutamaan Shalat di Hotel Sekitar Masjidil Haram dan Kota Makkah",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/keutamaan-shalat-di-hotel-sekitar-masjidil-haram-dan-kota-makkah-tSB0Z",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Pembahasan cakupan Masjidil Haram dalam hadis pelipatgandaan pahala salat: masjid saja atau seluruh tanah haram. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-nu-tanah-haram-tanah",
+      "type": "website",
+      "title": "Hukum Membawa Pulang Tanah Haram ke Indonesia",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/hukum-membawa-pulang-tanah-haram-ke-indonesia-VJHUK",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Larangan berburu dan menebang pohon di tanah haram; mazhab Syafi'i mengharamkan membawa tanah atau batu tanah haram keluar, Abu Hanifah tidak mempermasalahkannya. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-islamqa-batas-haram",
+      "type": "website",
+      "title": "Mana Batas Tanah Haram Mekah?",
+      "publisher": "IslamQA",
+      "url": "https://islamqa.info/id/answers/177189",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Batas tanah haram Makkah, antara lain arah Tan'im, Hudaibiyah, dan Ji'ranah; angka jarak berbeda antarsumber. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-nu-fathu-makkah",
+      "type": "website",
+      "title": "Fathu Makkah, Rekonsiliasi Terbesar Sepanjang Sejarah Konflik",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/sirah-nabawiyah/fathu-makkah-rekonsiliasi-terbesar-sepanjang-sejarah-konflik-qxz5h",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Fathu Makkah pada Ramadan 8 H (630 M), sekitar 10.000 pasukan, jaminan keamanan bagi penduduk dan pemaafan Nabi. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "c-detik-larangan-masjid",
+      "type": "website",
+      "title": "6 Larangan di Masjidil Haram dan Masjid Nabawi, Salah Satunya Merokok",
+      "publisher": "detikHikmah",
+      "url": "https://www.detik.com/hikmah/khazanah/d-7381855/6-larangan-di-masjidil-haram-dan-masjid-nabawi-salah-satunya-merokok",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Aturan praktis bagi jemaah di Masjidil Haram, termasuk larangan merokok. Diverifikasi melalui cuplikan hasil penelusuran web; halaman belum dapat dibuka langsung dari lingkungan penulisan, perlu dicek ulang oleh penelaah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-haj-gov-sa-rawdah",
+      "type": "official",
+      "title": "Permit to Visit Al-Rawdah Al-Sharifiyah",
+      "publisher": "Kementerian Haji dan Umrah Arab Saudi",
+      "url": "https://haj.gov.sa/en/E-Services/Permit-to-Visit-Al-Rawdah-Al-Sharifiyah-for-Men?sc_lang=en",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Halaman layanan resmi: izin Raudhah diterbitkan melalui aplikasi Nusuk, memilih tanggal dan jam sesuai ketersediaan, tanpa biaya. Isi diperoleh lewat hasil penelusuran; halaman belum dibuka langsung.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-gulfnews-rawdah-repeat",
+      "type": "website",
+      "title": "Worshippers close to Prophet's Mosque can repeat visit to Al Rawda Al Sharifa",
+      "publisher": "Gulf News",
+      "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-worshippers-close-to-prophets-mosque-can-repeat-visit-to-al-rawda-al-sharifa-1.500012438",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Laporan berita: aturan lama membatasi pemesanan sekali per 365 hari; pembaruan Nusuk memungkinkan kunjungan ulang bagi yang berada dekat Masjid Nabawi. Aturan dapat berubah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-kontan-raudhah",
+      "type": "website",
+      "title": "Ada Dua Cara Masuk Raudhah di Masjid Nabawi",
+      "publisher": "Kontan",
+      "url": "https://nasional.kontan.co.id/news/ada-dua-cara-masuk-raudhah-di-masjid-nabawi-ini-mekanismenya",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Akses resmi Raudhah hanya dengan barcode, melalui tasreh kolektif atau aplikasi Nusuk; di luar itu patut diwaspadai sebagai penipuan.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-bukhari-1196",
+      "type": "hadith",
+      "title": "Sahih al-Bukhari 1196",
+      "publisher": "sunnah.com",
+      "url": "https://sunnah.com/bukhari:1196",
+      "edition": null,
+      "locator": "Bukhari 1196; Muslim 1391",
+      "license": null,
+      "note": "Hadis Abu Hurairah: antara rumah dan mimbar Nabi adalah salah satu taman surga.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-bukhari-1190",
+      "type": "hadith",
+      "title": "Sahih al-Bukhari 1190",
+      "publisher": "sunnah.com",
+      "url": "https://sunnah.com/bukhari:1190",
+      "edition": null,
+      "locator": "Bukhari 1190 (lihat juga 1189)",
+      "license": null,
+      "note": "Keutamaan salat di Masjid Nabawi lebih baik dari seribu salat di masjid lain kecuali Masjidil Haram; hadis 1189 menyebut tiga masjid tujuan perjalanan ibadah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-nu-nabawi-hijrah",
+      "type": "website",
+      "title": "Pembangunan Masjid Nabawi sebagai Pilar Pertama Hijrah Nabi",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/sirah-nabawiyah/pembangunan-masjid-nabawi-sebagai-pilar-pertama-hijrah-nabi-SMYRG",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Sirah: Masjid Nabawi dibangun setelah Nabi tiba di Madinah, Nabi ikut bekerja, sebagai fondasi masyarakat Muslim.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-nu-masjid-quba",
+      "type": "website",
+      "title": "Masjid Quba, Batu Batanya Dipikul oleh Rasulullah",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/warta/masjid-quba-batu-batanya-dipikul-oleh-rasulullah-UJmy9",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Masjid Quba dibangun dalam perjalanan hijrah, sekitar Rabiul Awal tahun 622 M.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-nu-etika-ziarah-nabi",
+      "type": "website",
+      "title": "Perhatikan Lima Etika Ini saat Ziarah ke Makam Rasulullah",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/tasawuf-akhlak/perhatikan-lima-etika-ini-saat-ziarah-ke-makam-rasulullah-tzqMv",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Adab ziarah: doa masuk masjid, salat tahiyatul masjid, salam kepada Nabi lalu Abu Bakar dan Umar, merendahkan suara.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-metrotv-kemenag-madinah",
+      "type": "website",
+      "title": "Jemaah Haji Wajib Tahu, Tips Nyaman dan Aman Beribadah di Madinah ala Kemenag",
+      "publisher": "Metro TV News",
+      "url": "https://www.metrotvnews.com/read/kELCzz4D-jemaah-haji-wajib-tahu-ini-tips-nyaman-dan-aman-saat-beribadah-di-madinah-ala-kemenag",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Mengutip Kemenag: ziarah ke makam Rasulullah bukan rukun atau wajib haji, hukumnya sunah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-tafsiralquran-2-197",
+      "type": "website",
+      "title": "Larangan dan Anjuran ketika Berhaji",
+      "publisher": "tafsiralquran.id",
+      "url": "https://tafsiralquran.id/larangan-dan-anjuran-ketika-berhaji/",
+      "edition": null,
+      "locator": "QS 2:197",
+      "license": null,
+      "note": "Memuat terjemahan Kemenag RI QS Al-Baqarah 197 beserta penjelasannya.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-bukhari-6018",
+      "type": "hadith",
+      "title": "Sahih al-Bukhari 6018",
+      "publisher": "sunnah.com",
+      "url": "https://sunnah.com/bukhari:6018",
+      "edition": null,
+      "locator": "Bukhari 6018; Muslim 47",
+      "license": null,
+      "note": "Hadis: siapa beriman kepada Allah dan hari akhir hendaklah berkata baik atau diam; juga larangan menyakiti tetangga.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-muslim-223",
+      "type": "hadith",
+      "title": "Sahih Muslim 223",
+      "publisher": "sunnah.com",
+      "url": "https://sunnah.com/muslim:223",
+      "edition": null,
+      "locator": "Muslim 223",
+      "license": null,
+      "note": "Hadis Abu Malik al-Asy'ari: kesucian (at-tuhur) adalah separuh iman.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-muslim-35",
+      "type": "hadith",
+      "title": "Sahih Muslim 35",
+      "publisher": "sunnah.com",
+      "url": "https://sunnah.com/muslim:35b",
+      "edition": null,
+      "locator": "Muslim 35",
+      "license": null,
+      "note": "Hadis cabang-cabang iman; yang paling rendah adalah menyingkirkan gangguan dari jalan.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "quran-2-286",
+      "type": "quran",
+      "title": "QS Al-Baqarah: 286",
+      "publisher": "Kementerian Agama RI (terjemahan)",
+      "url": "https://quran.com/2/286",
+      "edition": "Teks Utsmani (QuranEnc) · Terjemahan Kemenag",
+      "locator": "QS 2:286",
+      "license": "CC-BY-4.0 (dataset quran-json)",
+      "note": "Teks Arab dan terjemahan Kemenag disalin dari dataset quran-json (sumber QuranEnc), bukan diketik ulang.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-bukhari-305",
+      "type": "hadith",
+      "title": "Sahih al-Bukhari 305",
+      "publisher": "sunnah.com",
+      "url": "https://sunnah.com/bukhari:305",
+      "edition": null,
+      "locator": "Bukhari 305 (lihat juga 1650)",
+      "license": null,
+      "note": "Hadis Aisyah yang haid saat berhaji: lakukan apa yang dilakukan jemaah haji kecuali tawaf di Ka'bah sampai suci.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-bukhari-1633",
+      "type": "hadith",
+      "title": "Sahih al-Bukhari 1633",
+      "publisher": "sunnah.com",
+      "url": "https://sunnah.com/bukhari:1633",
+      "edition": null,
+      "locator": "Bukhari 1633 (juga 464, 1619)",
+      "license": null,
+      "note": "Ummu Salamah mengeluh sakit, Nabi menyuruhnya tawaf di belakang orang-orang sambil berkendara. Bab: orang sakit boleh tawaf dengan berkendara.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-nu-syarat-suci-tawaf",
+      "type": "website",
+      "title": "Syarat Suci saat Tawaf dalam Ragam Pandangan Ulama",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/syariah/syarat-suci-saat-tawaf-dalam-ragam-pandangan-ulama-ebEWr",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Perbedaan ulama tentang kedudukan suci dalam tawaf (syarat sah atau kewajiban yang dapat diganti dam).",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-detik-haid-makkah",
+      "type": "website",
+      "title": "Haid saat Tiba di Makkah, Ini yang Harus Dilakukan Jemaah Wanita",
+      "publisher": "detikHikmah",
+      "url": "https://www.detik.com/hikmah/haji-dan-umrah/d-7908067/haid-saat-tiba-di-makkah-ini-yang-harus-dilakukan-jemaah-wanita",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Mengutip tuntunan manasik Kemenag 2025: menunggu suci bila waktu cukup; pendapat Abu Hanifah (tawaf dengan dam) dan Ibnu Taimiyah (darurat) sebagai alternatif.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-kemkes-jangan-tunggu-haus",
+      "type": "official",
+      "title": "Cegah Heat Stroke pada Musim Haji, Jangan Tunggu Haus",
+      "publisher": "Kementerian Kesehatan RI",
+      "url": "https://www.kemkes.go.id/id/cegah-heat-stroke-pada-musim-haji-jangan-tunggu-haus",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Anjuran minum air secara rutin tanpa menunggu haus dan mewaspadai gejala heat stroke.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-kemkes-jangan-lupa-minum",
+      "type": "official",
+      "title": "Jemaah Jangan Sampai Lupa Minum",
+      "publisher": "Kementerian Kesehatan RI",
+      "url": "https://www.kemkes.go.id/id/jemaah-jangan-sampai-lupa-minum",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Edukasi hidrasi jemaah: minum sedikit demi sedikit secara berkala, melindungi diri dari panas, melapor ke petugas kesehatan bila ada gejala.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-nu-skuter-elektrik",
+      "type": "website",
+      "title": "Skuter Elektrik, Pilihan Nyaman untuk Thawaf dan Sa'i",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/internasional/skuter-elektrik-pilihan-nyaman-untuk-thawaf-dan-sa-i-1TBJI",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Tersedia skuter listrik di Masjidil Haram untuk tawaf dan sa'i bagi jemaah yang membutuhkan.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-ukgov-saudi-emergency",
+      "type": "official",
+      "title": "General Information for British Visitors in Saudi Arabia",
+      "publisher": "Pemerintah Inggris (GOV.UK)",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1035960/Visitors_in_Saudi_Arabia_v7.pdf",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Nomor darurat Arab Saudi: 997 ambulans, 911 untuk semua jenis darurat. Periksa ulang sebelum berangkat.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "quran-41-30",
+      "type": "quran",
+      "title": "QS Fussilat: 30",
+      "publisher": "Kementerian Agama RI (terjemahan)",
+      "url": "https://quran.com/41/30",
+      "edition": "Teks Utsmani (QuranEnc) · Terjemahan Kemenag",
+      "locator": "QS 41:30",
+      "license": "CC-BY-4.0 (dataset quran-json)",
+      "note": "Teks Arab dan terjemahan Kemenag disalin dari dataset quran-json (sumber QuranEnc), bukan diketik ulang.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-bukhari-6464",
+      "type": "hadith",
+      "title": "Sahih al-Bukhari 6464",
+      "publisher": "sunnah.com",
+      "url": "https://sunnah.com/bukhari:6464",
+      "edition": null,
+      "locator": "Bukhari 6464; Muslim 783",
+      "license": null,
+      "note": "Amal yang paling dicintai Allah adalah yang paling rutin walaupun sedikit; dalam bab bersikap pertengahan dan rutin dalam beramal.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-muslim-38",
+      "type": "hadith",
+      "title": "Sahih Muslim 38",
+      "publisher": "sunnah.com",
+      "url": "https://sunnah.com/muslim:38",
+      "edition": null,
+      "locator": "Muslim 38",
+      "license": null,
+      "note": "Hadis Sufyan bin Abdullah: katakanlah aku beriman kepada Allah, lalu istikamahlah.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-nu-pengertian-mabrur",
+      "type": "website",
+      "title": "Pengertian Haji Mabrur dan Tandanya",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/bahtsul-masail/pengertian-haji-mabrur-dan-tandanya-1VEru",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Penetapan kemabruran adalah hak Allah; tanda-tanda yang disebut ulama bersifat indikasi.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "d-nu-khutbah-capaian-haji",
+      "type": "website",
+      "title": "Khutbah Jumat: Merenungi Hasil Capaian Ibadah Haji",
+      "publisher": "NU Online",
+      "url": "https://nu.or.id/khutbah/khutbah-jumat-merenungi-hasil-capaian-ibadah-haji-dQaTV",
+      "edition": null,
+      "locator": null,
+      "license": null,
+      "note": "Tanda kebaikan setelah ibadah: menjadi lebih baik, lebih taat, lebih istikamah, dan tidak mengulangi maksiat.",
+      "verifiedAt": "2026-12-02",
+      "review": {
+        "status": "draft",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "quranenc-kemenag",
+      "type": "website",
+      "title": "QuranEnc: Terjemahan Bahasa Indonesia (Kementerian Agama RI)",
+      "publisher": "The Noble Qur'an Encyclopedia",
+      "url": "https://quranenc.com/id/browse/indonesian_affairs",
+      "edition": null,
+      "locator": null,
+      "license": "CC-BY-4.0 (via quran-json)",
+      "note": "Sumber teks Arab Utsmani dan terjemahan Kemenag yang dipakai di pelajaran.",
+      "verifiedAt": "2026-12-02",
       "review": {
         "status": "draft",
         "reviewer": null,

@@ -63,3 +63,10 @@ Berkas konten saat ini (lihat `data/content-manifest.json`):
 Nomor darurat hanya tampil bila `number`, `source` dan `verifiedAt` terisi (dipaksa schema dan runtime).
 
 Status saat ini: **semua konten berstatus draft. Belum ada telaah ahli.**
+
+## Materi Academy (Desember 2026)
+
+- 16 pelajaran (satu per modul) disusun dari riset web (Kemenag, NU Online, sunnah.com, Kemenkes, situs resmi Saudi, dll.). Karena jaringan sesi penulisan memblokir pembukaan halaman, fakta diambil dari ringkasan hasil pencarian dan dicek silang; setiap sumber diberi catatan tersebut di `note`.
+- Ayat Al-Qur'an: teks Arab Utsmani dan terjemahan Kemenag disalin otomatis dari dataset `quran-json` (QuranEnc) lewat `node scripts/dev/enrich-quran.mjs`. Bagian DALIL = ayat resmi; bagian PENJELASAN = uraian penulis.
+- Teks Arab hadis belum dimuat (hanya dirujuk). Beberapa detail (mis. aturan Raudhah, nomor hadis tertentu, anjuran yang bersumber dari buku manasik umum) perlu dicek ulang; lihat catatan di `references.json`.
+- Alat bantu penulis: `node scripts/dev/check-lesson.mjs <lesson.json> [fragmen-referensi.json]`.

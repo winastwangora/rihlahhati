@@ -18,6 +18,7 @@ for (const scheme of ['light', 'dark']) {
     for (const r of routes) {
       await page.goto('./' + r);
       await expect(page.locator('main h1')).toBeVisible();
+      await expect(page.locator('#preloader')).toHaveCount(0);
       const res = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze();
       for (const v of res.violations) found.push(`${r} ${v.id}: ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`);
     }

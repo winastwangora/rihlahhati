@@ -1,0 +1,176 @@
+{
+  "id": "lesson-m15-01",
+  "moduleId": "m15",
+  "order": 1,
+  "title": "Kondisi Khusus: Lansia, Perempuan, Disabilitas, dan Sakit",
+  "durationMinutes": 12,
+  "version": "1.0.0",
+  "sections": [
+    {
+      "type": "tujuan",
+      "text": "Setelah pelajaran ini, Anda dapat mengenali kemudahan yang tersedia bagi jemaah lansia, perempuan, penyandang disabilitas, dan jemaah yang sakit; memahami pandangan utama ulama tentang haid saat umrah; serta tahu kapan dan kepada siapa harus meminta bantuan.",
+      "referenceIds": []
+    },
+    {
+      "type": "ringkasan",
+      "text": "Islam tidak membebani seseorang melebihi kesanggupannya. Nabi saw. mengizinkan Ummu Salamah yang sakit untuk tawaf sambil berkendara, dan mengajarkan Aisyah yang haid untuk tetap melakukan amalan lain kecuali tawaf sampai suci. Hari ini tersedia kursi roda dan skuter listrik resmi, layanan kesehatan, dan petugas. Kuncinya: kenali batas tubuh, istirahat dan minum cukup, ikuti arahan pembimbing, dan segera cari pertolongan bila ada tanda bahaya.",
+      "referenceIds": [
+        "quran-2-286",
+        "d-bukhari-1633",
+        "d-bukhari-305"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Jemaah lansia dan penyandang disabilitas. Ibadah boleh dilakukan dengan cara yang sesuai kemampuan. Tawaf dan sa'i dapat dilakukan dengan kursi roda atau skuter listrik resmi yang disediakan pengelola Masjidil Haram, umumnya di lantai atas jalur tawaf dan di jalur sa'i. Pesan dan gunakan hanya melalui layanan resmi, dan periksa ketentuan terbaru di lokasi atau kepada pembimbing karena tarif, lokasi, dan cara pemesanan dapat berubah. Pilih waktu yang lebih lengang, hindari puncak keramaian, dan pastikan ada pendamping. Jemaah dengan penyakit kronis sebaiknya membawa obat pribadi dalam tas kecil, membawa catatan riwayat penyakit, dan memberi tahu ketua rombongan serta tenaga kesehatan rombongan tentang kondisinya.",
+      "referenceIds": [
+        "d-nu-skuter-elektrik",
+        "d-bukhari-1633",
+        "d-kemkes-jangan-lupa-minum"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Jemaah perempuan dan haid. Perempuan yang haid tetap boleh berniat ihram di miqat dan melakukan amalan lain seperti zikir dan doa, tetapi tidak tawaf sampai suci. Ini berdasar hadis Aisyah. Pandangan mayoritas ulama, termasuk yang banyak dirujuk di Indonesia, adalah menunggu suci lalu mandi, kemudian tawaf, sa'i, dan tahalul; bila waktu masih cukup, inilah pilihan utama. Para ulama berbeda pendapat bila waktu tidak cukup dan jemaah harus segera pulang: ada pendapat Imam Abu Hanifah yang membolehkan tawaf dalam keadaan haid dengan membayar dam, dan pendapat Ibnu Taimiyah yang dalam keadaan darurat tidak menjadikan suci sebagai syarat sah tawaf. Detail ini perlu diputuskan bersama pembimbing ibadah atau ustazah yang memahami fikih manasik, dengan mempertimbangkan kondisi masing-masing. Rencanakan sejak awal, misalnya dengan berkonsultasi kepada dokter tentang jadwal haid sebelum berangkat, dan jangan memutuskan sendiri dalam keadaan bingung.",
+      "referenceIds": [
+        "d-bukhari-305",
+        "d-nu-syarat-suci-tawaf",
+        "d-detik-haid-makkah"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Istirahat, hidrasi, dan tanda bahaya. Cuaca Arab Saudi bisa sangat panas dan aktivitas ibadah melelahkan. Kemenkes menganjurkan jemaah minum air secara rutin sedikit demi sedikit tanpa menunggu haus, menghindari minuman manis dan berkafein berlebihan, memakai pelindung seperti payung atau topi saat di luar, dan cukup tidur. Jangan memaksakan diri mengejar semua salat di masjid bila tubuh sedang lemah. Waspadai gejala seperti pusing berat, mual dan muntah, kulit panas dan kering, kebingungan, sesak napas, nyeri dada, atau pingsan. Bila muncul, hentikan aktivitas, pindah ke tempat sejuk, dan segera hubungi petugas kesehatan rombongan atau layanan darurat. Materi ini bersifat edukasi umum dan tidak menggantikan nasihat dokter.",
+      "referenceIds": [
+        "d-kemkes-jangan-tunggu-haus",
+        "d-kemkes-jangan-lupa-minum"
+      ]
+    },
+    {
+      "type": "dalil",
+      "text": "Terjemahan Kemenag: QS Al-Baqarah [2]: 286 — \"Allah tidak membebani seseorang melainkan sesuai dengan kesanggupannya. Dia mendapat (pahala) dari kebajikan yang dikerjakannya dan dia mendapat (siksa) dari (kejahatan) yang diperbuatnya. (Mereka berdoa), \"Ya Tuhan kami, janganlah Engkau hukum kami jika kami lupa atau kami melakukan kesalahan. Ya Tuhan kami, janganlah Engkau bebani kami dengan beban yang berat sebagaimana Engkau bebankan kepada orang-orang sebelum kami. Ya Tuhan kami, janganlah Engkau pikulkan kepada kami apa yang tidak sanggup kami memikulnya. Maafkanlah kami, ampunilah kami, dan rahmatilah kami. Engkaulah pelindung kami, maka tolonglah kami menghadapi orang-orang kafir\"",
+      "arabic": "لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ﴿٢٨٦﴾",
+      "referenceIds": [
+        "quran-2-286",
+        "quranenc-kemenag"
+      ]
+    },
+    {
+      "type": "penjelasan",
+      "text": "Allah berfirman bahwa Dia tidak membebani seseorang melainkan sesuai dengan kesanggupannya (QS Al-Baqarah: 286; lihat terjemahan resmi di Qur'an Kemenag). Ummu Salamah ra. mengadu kepada Rasulullah saw. bahwa ia sakit, lalu beliau menyuruhnya tawaf di belakang orang-orang sambil berkendara (HR. Bukhari no. 1633). Ketika Aisyah ra. haid dalam perjalanan haji, Rasulullah saw. menenangkannya dan bersabda agar ia melakukan apa yang dilakukan jemaah haji, kecuali tawaf di Ka'bah sampai ia suci (HR. Bukhari no. 305).",
+      "referenceIds": [
+        "quran-kemenag",
+        "d-bukhari-1633",
+        "d-bukhari-305"
+      ]
+    },
+    {
+      "type": "praktis",
+      "text": "Kapan dan bagaimana meminta bantuan: 1) Simpan nomor ketua rombongan, pembimbing, dan tenaga kesehatan rombongan di ponsel dan di kertas. 2) Catat nomor darurat Arab Saudi: 997 untuk ambulans dan 911 untuk layanan darurat terpadu; periksa ulang sebelum berangkat. 3) Bila tersesat, cari petugas berseragam di masjid dan tunjukkan kartu identitas atau gelang rombongan. 4) Bila merasa sakit, laporkan sejak gejala ringan, jangan menunggu parah. 5) Untuk keadaan darurat medis, hubungi layanan darurat atau petugas kesehatan terdekat dan jangan menunda. 6) Untuk masalah fikih seperti haid atau keraguan dalam tawaf, tanyakan kepada pembimbing ibadah atau ustazah.",
+      "referenceIds": [
+        "d-ukgov-saudi-emergency",
+        "d-kemkes-jangan-tunggu-haus"
+      ]
+    },
+    {
+      "type": "hikmah",
+      "text": "Kemudahan dalam syariat adalah bentuk kasih sayang Allah. Menggunakan kursi roda, menunda tawaf karena haid, atau beristirahat ketika sakit tidak mengurangi kesungguhan seseorang. Justru menjaga diri adalah bagian dari amanah atas tubuh yang Allah titipkan.",
+      "referenceIds": [
+        "quran-2-286"
+      ]
+    },
+    {
+      "type": "contoh",
+      "text": "Ibu Rina datang bersama ayahnya yang berusia tujuh puluh tahun. Mereka memilih tawaf dengan kursi roda resmi setelah isya ketika lebih lengang. Di hari ketiga, Ibu Rina mendapati dirinya haid. Ia tetap tenang, memperbanyak zikir di hotel, lalu berkonsultasi dengan ustazah rombongan tentang jadwal kepulangan. Ketika ayahnya mengeluh pusing dan mual di siang hari, ia segera membawanya ke tempat sejuk, memberinya minum, dan memanggil dokter rombongan.",
+      "referenceIds": []
+    },
+    {
+      "type": "refleksi",
+      "text": "Kondisi khusus apa yang mungkin saya atau anggota keluarga saya alami selama umrah, dan siapa yang akan saya hubungi lebih dulu bila itu terjadi?",
+      "referenceIds": []
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Apa yang diajarkan Nabi saw. kepada Aisyah yang haid saat berhaji?",
+      "options": [
+        {
+          "text": "Membatalkan seluruh ibadahnya",
+          "correct": false,
+          "explanation": "Haid tidak membatalkan ihram; Aisyah tetap melanjutkan amalan lain."
+        },
+        {
+          "text": "Melakukan semua amalan kecuali tawaf sampai suci",
+          "correct": true,
+          "explanation": "Ini isi HR. Bukhari no. 305 dan menjadi dasar pandangan mayoritas ulama."
+        },
+        {
+          "text": "Tawaf lebih dahulu sebelum amalan lain",
+          "correct": false,
+          "explanation": "Justru tawaf yang ditunda sampai suci."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Apa anjuran Kemenkes tentang minum selama di Tanah Suci?",
+      "options": [
+        {
+          "text": "Minum hanya saat sangat haus",
+          "correct": false,
+          "explanation": "Kemenkes menganjurkan jangan menunggu haus."
+        },
+        {
+          "text": "Perbanyak minuman manis dan berkafein",
+          "correct": false,
+          "explanation": "Minuman manis dan berkafein berlebihan justru dapat memperburuk dehidrasi."
+        },
+        {
+          "text": "Minum air secara rutin sedikit demi sedikit tanpa menunggu haus",
+          "correct": true,
+          "explanation": "Ini membantu mencegah dehidrasi dan heat stroke."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "Apa yang sebaiknya dilakukan bila jemaah mengalami nyeri dada atau pingsan?",
+      "options": [
+        {
+          "text": "Segera hubungi petugas kesehatan atau layanan darurat",
+          "correct": true,
+          "explanation": "Tanda bahaya perlu penanganan medis secepatnya; nomor ambulans Arab Saudi adalah 997."
+        },
+        {
+          "text": "Menunggu sampai selesai salat berikutnya",
+          "correct": false,
+          "explanation": "Menunda pertolongan dapat berbahaya."
+        },
+        {
+          "text": "Melanjutkan tawaf agar ibadah tidak terputus",
+          "correct": false,
+          "explanation": "Keselamatan didahulukan; ibadah dapat dilanjutkan setelah kondisi aman."
+        }
+      ]
+    }
+  ],
+  "referenceIds": [
+    "quran-2-286",
+    "d-bukhari-1633",
+    "d-bukhari-305",
+    "d-nu-skuter-elektrik",
+    "d-kemkes-jangan-lupa-minum",
+    "d-nu-syarat-suci-tawaf",
+    "d-detik-haid-makkah",
+    "d-kemkes-jangan-tunggu-haus",
+    "quran-kemenag",
+    "d-ukgov-saudi-emergency"
+  ],
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  },
+  "assets": []
+}

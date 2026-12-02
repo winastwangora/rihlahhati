@@ -88,6 +88,10 @@ Service worker butuh `localhost` atau HTTPS.
 | FR-08 (P2) | `#/jurnal/brankas` | Brankas jurnal opsional. Judul + isi catatan dan draf dienkripsi AES-GCM 256; kunci dari kata sandi via PBKDF2-SHA256 600.000 iterasi, salt acak 16 byte, IV acak per enkripsi; kunci hanya di memori, terkunci otomatis 10 menit / saat aplikasi dibuka ulang. Kategori & tanggal tidak dienkripsi. Aktifkan/ganti/nonaktifkan = tulis ulang atomik. Cadangan membawa ciphertext; gabung hanya antar-brankas yang sama. **Parameter perlu ditelaah reviewer keamanan.** |
 | FR-19 | `#/simulasi/3d` | Three.js r187 (subset, di-bundle esbuild, MIT) + model `.glb` skematis yang dibuat skrip — keduanya di paket opsional `model-3d`, dimuat malas, tidak pernah saat startup. Orbit kamera, hotspot dengan daftar alternatif teks, walkthrough (tawaf berlawanan jarum jam lalu sa'i), reduced motion, fallback 2D tanpa WebGL. Bangun ulang: `npm run vendor:3d`. |
 
+## Materi Academy
+
+16 pelajaran lengkap (± 12.900 kata, 46 soal kuis, 116 sumber) dengan ayat berharakat (teks Utsmani + terjemahan Kemenag dari dataset `quran-json`) dan ilustrasi SVG skematis (alur umrah, peta miqat, pakaian ihram, denah tawaf, lintasan sa'i). Lihat `CONTENT-REVIEW.md` untuk metode dan batasannya.
+
 ## Desain visual
 
 - Palet cerah: teal-emerald, saffron, langit, mawar, ungu (`css/tokens.css`). Warna jenuh untuk isian/ikon/ilustrasi; pasangan warna teks dijaga ≥ 4.5:1 dan diaudit axe di setiap E2E.

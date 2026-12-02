@@ -1,0 +1,190 @@
+{
+  "id": "lesson-m09-01",
+  "moduleId": "m09",
+  "order": 1,
+  "title": "Maqam Ibrahim dan Zamzam",
+  "durationMinutes": 10,
+  "version": "1.0.0",
+  "sections": [
+    {
+      "type": "tujuan",
+      "text": "Setelah mempelajari pelajaran ini, Anda dapat menjelaskan apa itu Maqam Ibrahim dan sumur Zamzam, menyebutkan dalil dan sejarah singkat keduanya, serta mempraktikkan salat dua rakaat setelah tawaf dan minum Zamzam dengan adab yang baik, sambil memahami bahwa keduanya termasuk amalan sunah, bukan rukun umrah.",
+      "referenceIds": []
+    },
+    {
+      "type": "ringkasan",
+      "text": "Maqam Ibrahim adalah batu tempat Nabi Ibrahim berdiri ketika membangun Ka'bah. Al-Qur'an memerintahkan agar sebagian Maqam Ibrahim dijadikan tempat salat, dan Nabi Muhammad salat dua rakaat di belakangnya setelah tawaf. Zamzam adalah air yang memancar untuk Hajar dan Ismail, dan Nabi menyebutnya air yang diberkahi. Menurut mayoritas ulama mazhab Syafi'i, salat dua rakaat tawaf hukumnya sunah, dan minum Zamzam juga anjuran. Keduanya bukan rukun umrah, sehingga umrah tetap sah bila salat itu dikerjakan di tempat lain atau Zamzam tidak sempat diminum.",
+      "referenceIds": [
+        "c-nu-shalat-tawaf-penuh",
+        "quran-2-125",
+        "c-hadis-muslim-2473"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Maqam Ibrahim. Kata maqam berarti tempat berdiri, bukan makam atau kuburan. Tafsir Kemenag menjelaskan bahwa maqam Ibrahim adalah bekas telapak kaki Nabi Ibrahim tempat beliau berdiri waktu membangun Ka'bah. Batu itu kini disimpan dalam bingkai berkaca di dekat Ka'bah, di sisi yang menghadap pintu Ka'bah, sehingga jemaah dapat melihatnya ketika tawaf. QS Ali Imran ayat 97 menyebut maqam Ibrahim sebagai salah satu tanda yang jelas di Baitullah. Jadi ketika berdiri di belakangnya, jemaah diingatkan pada kerja keras Ibrahim dan Ismail membangun rumah ibadah pertama bagi manusia.",
+      "referenceIds": [
+        "quran-3-97",
+        "quran-2-125"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Zamzam. Air Zamzam berasal dari sumur di dekat Ka'bah. Dalam riwayat panjang Ibnu Abbas di Sahih al-Bukhari, Hajar yang ditinggal bersama bayinya Ismail di lembah Makkah kehabisan air, lalu bolak-balik antara Safa dan Marwah mencari pertolongan. Setelah itu Allah memancarkan air di tempat itulah yang kemudian dikenal sebagai Zamzam. Nabi Muhammad bersabda kepada Abu Dzar bahwa Zamzam adalah air yang diberkahi dan makanan yang mengenyangkan (HR Muslim). Ada pula hadis riwayat Ibnu Majah bahwa air Zamzam sesuai dengan niat orang yang meminumnya; para ahli hadis berbeda pendapat tentang kekuatan sanadnya, sebagian menilainya hasan atau sahih dan sebagian melemahkannya. Kini Zamzam tersedia dalam wadah dan keran di banyak titik Masjidil Haram, sehingga jemaah tidak perlu turun ke sumurnya.",
+      "referenceIds": [
+        "c-hadis-bukhari-3364",
+        "c-hadis-muslim-2473",
+        "c-nu-zamzam",
+        "c-hadis-ibnmajah-3062"
+      ]
+    },
+    {
+      "type": "dalil",
+      "text": "Terjemahan Kemenag: QS Al-Baqarah [2]: 125 — \"Dan (ingatlah), ketika Kami menjadikan rumah (Ka'bah) tempat berkumpul dan tempat yang aman bagi manusia. Dan jadikanlah maqam Ibrahim itu tempat salat. Dan telah Kami perintahkan kepada Ibrahim dan Ismail, \"Bersihkanlah rumah-Ku untuk orang-orang yang tawaf, orang yang itikaf, orang yang rukuk dan orang yang sujud\"",
+      "arabic": "وَإِذۡ جَعَلۡنَا ٱلۡبَيۡتَ مَثَابَةٗ لِّلنَّاسِ وَأَمۡنٗا وَٱتَّخِذُواْ مِن مَّقَامِ إِبۡرَٰهِـۧمَ مُصَلّٗىۖ وَعَهِدۡنَآ إِلَىٰٓ إِبۡرَٰهِـۧمَ وَإِسۡمَٰعِيلَ أَن طَهِّرَا بَيۡتِيَ لِلطَّآئِفِينَ وَٱلۡعَٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ ﴿١٢٥﴾",
+      "referenceIds": [
+        "quran-2-125",
+        "quranenc-kemenag"
+      ]
+    },
+    {
+      "type": "penjelasan",
+      "text": "QS Al-Baqarah ayat 125 (terjemahan Kemenag, bagian awal): Dan (ingatlah), ketika Kami menjadikan rumah (Ka'bah) tempat berkumpul dan tempat yang aman bagi manusia. Dan jadikanlah maqam Ibrahim itu tempat salat. NU Online menjelaskan bahwa ayat ini turun setelah Umar bin Khattab berkata kepada Rasulullah bahwa alangkah baiknya bila maqam Ibrahim dijadikan tempat salat. Dalam riwayat Jabir (antara lain Jami' at-Tirmidzi no. 856 dan hadis panjang Jabir dalam Sahih Muslim), setelah tawaf Nabi membaca ayat ini lalu salat dua rakaat dengan Maqam Ibrahim berada di antara beliau dan Ka'bah. Teks Arab ayat tidak dicantumkan di sini karena belum dapat disalin langsung dari mushaf digital resmi; silakan membacanya pada mushaf Anda.",
+      "referenceIds": [
+        "c-nu-tafsir-2-125",
+        "c-hadis-jabir-maqam"
+      ]
+    },
+    {
+      "type": "fikih",
+      "text": "Hukum salat dua rakaat tawaf. Mayoritas ulama mazhab Syafi'i berpendapat salat ini sunah, sementara sebagian kecil ulama Syafi'iyah menilainya wajib. Tempat yang paling utama adalah di belakang Maqam Ibrahim. NU Online mengutip Imam An-Nawawi: bila tempat itu tidak memungkinkan, salat dapat dikerjakan di Hijir Ismail, lalu di bagian mana saja dari Masjidil Haram, dan bila itu pun sulit, boleh di luar masjid. Jadi tidak ada keharusan berdesakan tepat di belakang Maqam. Minum Zamzam juga termasuk anjuran, bukan syarat atau rukun umrah. Yang menjadi rukun umrah menurut mazhab Syafi'i adalah ihram, tawaf, sa'i, mencukur atau memotong rambut, dan tertib.",
+      "referenceIds": [
+        "c-nu-shalat-tawaf-penuh",
+        "c-nu-rukun-umrah"
+      ]
+    },
+    {
+      "type": "praktis",
+      "text": "Langkah praktis setelah menyelesaikan tujuh putaran tawaf: 1) Keluar dari arus tawaf dengan tenang, jangan berhenti mendadak di jalur orang lain. 2) Bila ada ruang di belakang Maqam Ibrahim tanpa menghalangi orang yang bertawaf, salatlah dua rakaat di sana; bila padat, salatlah di bagian lain Masjidil Haram. 3) Banyak buku manasik menganjurkan membaca Al-Kafirun pada rakaat pertama dan Al-Ikhlas pada rakaat kedua, dan salat dikerjakan ringkas agar tidak mengganggu arus jemaah. 4) Setelah salat, berdoalah dengan bahasa yang Anda pahami. 5) Menuju tempat air Zamzam, minumlah dengan adab: menghadap kiblat bila mudah, membaca basmalah, minum dalam tiga tegukan sambil bernapas di luar gelas, lalu berdoa untuk kebaikan dunia dan akhirat. 6) Ambil secukupnya, jangan berebut, dan buang gelas bekas di tempat yang disediakan. 7) Lanjutkan ke Safa untuk memulai sa'i.",
+      "referenceIds": [
+        "c-nu-shalat-tawaf-penuh",
+        "c-detik-adab-zamzam",
+        "c-hadis-jabir-maqam"
+      ]
+    },
+    {
+      "type": "sejarah",
+      "text": "Posisi Maqam Ibrahim mempunyai catatan sejarah yang tidak seragam. Menurut riwayat yang dinukil Ibnu Katsir dan Ibnu Hajar, batu itu awalnya menempel di dinding Ka'bah, lalu Khalifah Umar bin Khattab menggesernya sedikit agar tidak menyempitkan orang yang tawaf dan salat. Riwayat lain menyebut batu itu sempat terseret banjir pada masa Umar, lalu dikembalikan ke tempat semula. Ada pula cerita bahwa batu itu dapat naik dan turun mengikuti tinggi bangunan; cerita ini bersumber dari tradisi dan tidak dapat dipastikan, sehingga sebaiknya disampaikan dengan hati-hati. Yang disepakati adalah bahwa batu itu terkait dengan pembangunan Ka'bah oleh Ibrahim dan Ismail.",
+      "referenceIds": [
+        "c-detik-maqam-umar",
+        "quran-2-125"
+      ]
+    },
+    {
+      "type": "hikmah",
+      "text": "Salat di belakang Maqam Ibrahim mengajarkan bahwa ibadah kita menyambung jejak para nabi: Ibrahim membangun dengan tangan dan doa, kita menghidupkan rumah itu dengan salat. Kelonggaran tempat salat juga menunjukkan bahwa syariat memudahkan dan tidak menuntut kita menyakiti orang lain demi keutamaan. Zamzam mengingatkan bahwa pertolongan Allah datang kepada orang yang berikhtiar dan bertawakal, sebagaimana Hajar berusaha di lembah yang gersang.",
+      "referenceIds": [
+        "c-nu-shalat-tawaf-penuh",
+        "c-hadis-bukhari-3364"
+      ]
+    },
+    {
+      "type": "contoh",
+      "text": "Pak Hasan selesai tawaf ketika area di belakang Maqam Ibrahim sangat padat. Ia teringat bahwa salat dua rakaat tawaf boleh dikerjakan di bagian mana pun Masjidil Haram, maka ia naik ke lantai atas dan salat dengan khusyuk tanpa berdesakan. Setelah itu ia mengambil segelas Zamzam, menghadap kiblat, membaca basmalah, minum dalam tiga tegukan, lalu berdoa agar keluarganya diberi kesehatan dan ilmu yang bermanfaat. Ia merasa ibadahnya sempurna tanpa menyakiti siapa pun.",
+      "referenceIds": [
+        "c-nu-shalat-tawaf-penuh",
+        "c-detik-adab-zamzam"
+      ]
+    },
+    {
+      "type": "refleksi",
+      "text": "Ketika nanti minum Zamzam, doa apa yang paling ingin saya panjatkan, dan ikhtiar apa yang akan saya lakukan untuk menyertai doa itu?",
+      "referenceIds": []
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Bagaimana hukum salat dua rakaat setelah tawaf menurut mayoritas ulama mazhab Syafi'i?",
+      "options": [
+        {
+          "text": "Rukun umrah, sehingga umrah batal bila tidak dikerjakan tepat di belakang Maqam Ibrahim",
+          "correct": false,
+          "explanation": "Salat tawaf tidak termasuk rukun umrah. Rukun umrah dalam mazhab Syafi'i adalah ihram, tawaf, sa'i, bercukur, dan tertib."
+        },
+        {
+          "text": "Sunah, paling utama di belakang Maqam Ibrahim tetapi boleh di tempat lain",
+          "correct": true,
+          "explanation": "Mayoritas Syafi'iyah menilainya sunah. Bila belakang Maqam padat, boleh dikerjakan di Hijir Ismail atau bagian mana saja dari Masjidil Haram."
+        },
+        {
+          "text": "Tidak disyariatkan sama sekali",
+          "correct": false,
+          "explanation": "Nabi salat dua rakaat di belakang Maqam Ibrahim setelah tawaf, dan ayat QS Al-Baqarah 125 memerintahkan menjadikan maqam Ibrahim tempat salat."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Apa yang dimaksud dengan Maqam Ibrahim?",
+      "options": [
+        {
+          "text": "Kuburan Nabi Ibrahim di dekat Ka'bah",
+          "correct": false,
+          "explanation": "Maqam berarti tempat berdiri, bukan makam. Maqam Ibrahim bukan kuburan."
+        },
+        {
+          "text": "Batu tempat Nabi Ibrahim berdiri ketika membangun Ka'bah",
+          "correct": true,
+          "explanation": "Tafsir Kemenag menjelaskan maqam Ibrahim sebagai bekas telapak kaki Ibrahim tempat beliau berdiri waktu membangun Ka'bah."
+        },
+        {
+          "text": "Nama lain dari sumur Zamzam",
+          "correct": false,
+          "explanation": "Zamzam adalah sumur air, sedangkan Maqam Ibrahim adalah batu pijakan."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "Manakah sikap yang paling tepat saat ingin minum Zamzam di Masjidil Haram?",
+      "options": [
+        {
+          "text": "Berebut dan mengisi banyak wadah sekaligus agar tidak kehabisan",
+          "correct": false,
+          "explanation": "Berebut dapat mengganggu dan menyakiti orang lain. Zamzam tersedia di banyak titik."
+        },
+        {
+          "text": "Mengambil secukupnya, membaca basmalah, minum dengan tenang, lalu berdoa",
+          "correct": true,
+          "explanation": "Inilah adab yang dianjurkan: tenang, basmalah, beberapa tegukan, dan berdoa."
+        },
+        {
+          "text": "Tidak perlu minum karena Zamzam hanya untuk jemaah haji",
+          "correct": false,
+          "explanation": "Zamzam boleh dan dianjurkan diminum oleh siapa saja, termasuk jemaah umrah."
+        }
+      ]
+    }
+  ],
+  "referenceIds": [
+    "c-nu-shalat-tawaf-penuh",
+    "quran-2-125",
+    "c-hadis-muslim-2473",
+    "quran-3-97",
+    "c-hadis-bukhari-3364",
+    "c-nu-zamzam",
+    "c-hadis-ibnmajah-3062",
+    "c-nu-tafsir-2-125",
+    "c-hadis-jabir-maqam",
+    "c-nu-rukun-umrah",
+    "c-detik-adab-zamzam",
+    "c-detik-maqam-umar"
+  ],
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  },
+  "assets": []
+}

@@ -1,0 +1,188 @@
+{
+  "id": "lesson-m05-01",
+  "moduleId": "m05",
+  "order": 1,
+  "title": "Fikih Umrah: Syarat, Rukun, Wajib, Sunah, dan Dam",
+  "durationMinutes": 10,
+  "version": "1.0.0",
+  "sections": [
+    {
+      "type": "tujuan",
+      "text": "Setelah pelajaran ini, Anda dapat membedakan syarat, rukun, wajib, sunah, dan larangan dalam umrah, serta memahami apa itu dam dan kapan ia berlaku. Dengan peta fikih ini, Anda tahu mana yang menentukan sah atau tidaknya umrah, mana yang bila tertinggal dapat diganti dam, dan mana yang sekadar menyempurnakan pahala.",
+      "referenceIds": []
+    },
+    {
+      "type": "ringkasan",
+      "text": "Dalam mazhab Syafi'i yang umum diajarkan di Indonesia, rukun umrah adalah ihram (niat), tawaf, sa'i, mencukur atau memotong rambut, dan tertib. Rukun tidak boleh ditinggalkan dan tidak dapat diganti dengan dam. Wajib umrah adalah berihram dari miqat dan menjauhi larangan ihram; bila dilanggar, umrah tetap sah tetapi wajib membayar dam atau fidyah. Selebihnya adalah amalan sunah yang menambah keutamaan.",
+      "referenceIds": [
+        "b-nu-rukun-umrah",
+        "b-nu-wajib-umrah",
+        "b-nu-rukun-wajib-syafii"
+      ],
+      "figure": {
+        "src": "assets/illustrations/lessons/alur-umrah.svg",
+        "alt": "Infografik empat langkah umrah berurutan: 1 Ihram (niat dari miqat dan pakaian ihram), 2 Tawaf tujuh putaran dengan Ka'bah di sebelah kiri, 3 Sa'i tujuh kali antara Safa dan Marwah berakhir di Marwah, 4 Tahallul mencukur atau memotong rambut.",
+        "caption": "Alur umrah: ihram, tawaf, sa'i, tahallul (berurutan)."
+      }
+    },
+    {
+      "type": "materi",
+      "text": "Syarat wajib umrah. Umrah diwajibkan atas orang yang memenuhi lima syarat: beragama Islam, balig, berakal, merdeka, dan mampu (istitha'ah), baik secara fisik, biaya, maupun keamanan perjalanan. Mengenai hukum umrah sendiri, ulama berbeda pendapat. Menurut pendapat yang paling kuat dalam mazhab Syafi'i, umrah wajib sekali seumur hidup bagi yang mampu, sedangkan sebagian mazhab lain memandangnya sunah muakkad. Umrah kedua dan seterusnya hukumnya sunah, kecuali karena nazar.",
+      "referenceIds": [
+        "b-detik-syarat-haji-umrah",
+        "b-nu-hukum-umrah-4-mazhab",
+        "b-detik-umrah"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Rukun umrah. Rukun adalah inti ibadah. Jika satu rukun ditinggalkan, umrah tidak sah dan tidak bisa ditambal dengan dam. Rumusan yang banyak diajarkan di Indonesia: 1) ihram, yaitu niat memulai umrah; 2) tawaf tujuh putaran mengelilingi Ka'bah; 3) sa'i tujuh kali antara Safa dan Marwah; 4) mencukur atau memotong sebagian rambut (tahallul); 5) tertib, yaitu mengerjakan semuanya sesuai urutan. Perlu diketahui, jumlah rukun ini dirumuskan berbeda oleh para ulama. Ada yang menyebut tiga (ihram, tawaf, sa'i), ada yang empat dengan menambahkan cukur, dan ada yang lima dengan menambahkan tertib. Di luar mazhab Syafi'i, sebagian mazhab menggolongkan cukur sebagai wajib, bukan rukun. Perbedaan ini wajar; ikuti rumusan yang diajarkan pembimbing Anda.",
+      "referenceIds": [
+        "b-nu-rukun-umrah",
+        "b-detik-umrah"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Wajib, sunah, dan larangan. Wajib umrah menurut ulama Syafi'iyah ada dua: berihram dari miqat dan menjauhi larangan-larangan ihram. Bedanya dengan rukun: wajib yang ditinggalkan tidak membatalkan umrah, tetapi menimbulkan kewajiban dam. Adapun amalan sunah antara lain mandi sebelum ihram, memakai wewangian di badan sebelum niat, salat sunah sebelum ihram, memperbanyak talbiyah, serta berbagai sunah dalam tawaf dan sa'i. Meninggalkan sunah tidak berdosa dan tidak dikenai dam, hanya kehilangan keutamaan. Larangan ihram, misalnya memakai wewangian, mencukur rambut, memotong kuku, berburu binatang darat, dan berhubungan suami istri, dibahas lebih rinci pada modul miqat dan ihram.",
+      "referenceIds": [
+        "b-nu-wajib-umrah",
+        "b-nu-14-larangan-ihram"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Mengenal dam. Dam secara bahasa berarti darah, karena pada asalnya berupa penyembelihan hewan. Dalam praktik, dam dan fidyah adalah denda atau tebusan karena meninggalkan wajib atau melanggar larangan ihram. Untuk meninggalkan wajib, misalnya melewati miqat tanpa berihram, ketentuan umumnya adalah menyembelih seekor kambing, dan bila tidak mampu diganti dengan bentuk lain sesuai rincian fikih. Untuk sebagian pelanggaran larangan, seperti mencukur rambut karena sakit, Al-Qur'an memberi pilihan: berpuasa, bersedekah, atau menyembelih hewan. Rincian jenis, kadar, dan tempat pelaksanaannya cukup teknis, sehingga setiap kasus sebaiknya ditanyakan langsung kepada pembimbing ibadah.",
+      "referenceIds": [
+        "b-nu-kafarat-fidyah-dam",
+        "b-nu-rukun-wajib-syafii",
+        "quran-2-196"
+      ]
+    },
+    {
+      "type": "dalil",
+      "text": "Terjemahan Kemenag: QS Al-Baqarah [2]: 196 — \"Dan sempurnakanlah ibadah haji dan umrah karena Allah. Tetapi jika kamu terkepung (oleh musuh), maka (sembelihlah) hadyu yang mudah didapat, dan jangan kamu mencukur kepalamu, sebelum hadyu sampai di tempat penyembelihannya. Jika ada di antara kamu yang sakit atau ada gangguan di kepalanya (lalu dia bercukur), maka dia wajib berfidyah, yaitu berpuasa, bersedekah atau berkurban. Apabila kamu dalam keadaan aman, maka barang siapa mengerjakan umrah sebelum haji, dia (wajib menyembelih) hadyu yang mudah didapat. Tetapi jika dia tidak mendapatkannya, maka dia (wajib) berpuasa tiga hari dalam (musim) haji dan tujuh (hari) setelah kamu kembali. Itulah sepuluh (hari) yang lengkap. Demikian itu, bagi orang yang keluarganya tidak ada (tinggal) disekitar Masjidilharam. Bertakwalah kepada Allah dan ketahuilah bahwa Allah sangat keras hukuman-Nya\"",
+      "arabic": "وَأَتِمُّواْ ٱلۡحَجَّ وَٱلۡعُمۡرَةَ لِلَّهِۚ فَإِنۡ أُحۡصِرۡتُمۡ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِۖ وَلَا تَحۡلِقُواْ رُءُوسَكُمۡ حَتَّىٰ يَبۡلُغَ ٱلۡهَدۡيُ مَحِلَّهُۥۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوۡ بِهِۦٓ أَذٗى مِّن رَّأۡسِهِۦ فَفِدۡيَةٞ مِّن صِيَامٍ أَوۡ صَدَقَةٍ أَوۡ نُسُكٖۚ فَإِذَآ أَمِنتُمۡ فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِۚ فَمَن لَّمۡ يَجِدۡ فَصِيَامُ ثَلَٰثَةِ أَيَّامٖ فِي ٱلۡحَجِّ وَسَبۡعَةٍ إِذَا رَجَعۡتُمۡۗ تِلۡكَ عَشَرَةٞ كَامِلَةٞۗ ذَٰلِكَ لِمَن لَّمۡ يَكُنۡ أَهۡلُهُۥ حَاضِرِي ٱلۡمَسۡجِدِ ٱلۡحَرَامِۚ وَٱتَّقُواْ ٱللَّهَ وَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ شَدِيدُ ٱلۡعِقَابِ ﴿١٩٦﴾",
+      "referenceIds": [
+        "quran-2-196",
+        "quranenc-kemenag"
+      ]
+    },
+    {
+      "type": "penjelasan",
+      "text": "Dasar pokok kewajiban menyempurnakan umrah adalah firman Allah dalam QS Al-Baqarah ayat 196, yang maknanya: sempurnakanlah ibadah haji dan umrah karena Allah. Ayat yang sama juga menjelaskan bahwa orang yang sakit atau memiliki gangguan di kepala sehingga harus bercukur saat berihram wajib membayar fidyah berupa puasa, sedekah, atau menyembelih hewan. Teks Arab dan terjemahan resmi dapat dibaca pada Al-Qur'an Kemenag.",
+      "referenceIds": [
+        "quran-kemenag"
+      ]
+    },
+    {
+      "type": "fikih",
+      "text": "Cara memilah sebuah amalan: 1) Tanyakan, apakah tanpanya umrah tidak sah? Jika ya, itu rukun, dan harus dikerjakan, tidak bisa diganti. 2) Apakah tanpanya umrah tetap sah tetapi muncul kewajiban dam? Itu wajib atau larangan. 3) Apakah hanya menambah pahala? Itu sunah. 4) Jika terjadi pelanggaran, bedakan antara sengaja dan karena uzur, lupa, atau tidak tahu. Menurut penjelasan NU Online, pelanggaran yang disengaja tanpa uzur berdosa dan wajib fidyah serta tobat; karena uzur tidak berdosa tetapi tetap membayar fidyah; sedangkan karena lupa atau tidak tahu pada sebagian larangan tidak berdosa dan tidak berfidyah. Ada larangan tertentu yang hukumnya berbeda, misalnya akad nikah saat ihram yang tidak sah. 5) Untuk kasus pribadi, segera tanyakan kepada pembimbing ibadah sebelum mengambil kesimpulan sendiri.",
+      "referenceIds": [
+        "b-nu-rukun-wajib-syafii",
+        "b-nu-14-larangan-ihram"
+      ]
+    },
+    {
+      "type": "hikmah",
+      "text": "Pembedaan rukun, wajib, dan sunah adalah rahmat. Rukun menjaga inti ibadah agar tidak berubah dari masa ke masa. Wajib dengan dam memberi jalan keluar bagi manusia yang bisa khilaf, sehingga ibadah tidak langsung gugur karena satu kesalahan. Sunah membuka ruang bagi siapa pun yang ingin menambah kebaikan sesuai kemampuannya. Memahami peta ini juga menenangkan hati: kita tahu mana yang harus dijaga dengan sungguh-sungguh dan mana yang tidak perlu membuat cemas berlebihan.",
+      "referenceIds": []
+    },
+    {
+      "type": "contoh",
+      "text": "Bu Rina sudah menyelesaikan tawaf dan sa'i, lalu kembali ke hotel dan lupa memotong rambut. Karena cukur termasuk rukun dalam rumusan mazhab Syafi'i, umrahnya belum selesai. Ia belum boleh melakukan hal-hal yang dilarang saat ihram sampai memotong sebagian rambutnya. Pak Darto lain lagi: pesawatnya melewati batas miqat saat ia tertidur dan belum berniat. Karena ihram dari miqat termasuk wajib, umrahnya tetap dapat dilanjutkan, tetapi ada kemungkinan kewajiban dam. Keduanya sebaiknya langsung bertanya kepada pembimbing rombongan untuk langkah yang tepat.",
+      "referenceIds": [
+        "b-nu-rukun-umrah",
+        "b-nu-wajib-umrah"
+      ]
+    },
+    {
+      "type": "refleksi",
+      "text": "Dari rukun, wajib, dan larangan umrah, bagian mana yang paling perlu saya pelajari lebih dalam agar ibadah saya tenang dan sah?",
+      "referenceIds": []
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Jika seorang jemaah tidak mengerjakan sa'i sama sekali, bagaimana status umrahnya menurut mazhab Syafi'i?",
+      "options": [
+        {
+          "text": "Umrahnya tidak sah sampai sa'i dikerjakan, karena sa'i adalah rukun",
+          "correct": true,
+          "explanation": "Benar. Sa'i termasuk rukun umrah. Rukun tidak dapat ditinggalkan dan tidak dapat diganti dengan dam."
+        },
+        {
+          "text": "Umrahnya sah, cukup membayar dam",
+          "correct": false,
+          "explanation": "Dam hanya berlaku untuk meninggalkan wajib atau melanggar larangan ihram, bukan untuk meninggalkan rukun."
+        },
+        {
+          "text": "Umrahnya sah tanpa konsekuensi apa pun karena sa'i hanya sunah",
+          "correct": false,
+          "explanation": "Sa'i bukan sunah. Ia termasuk rukun umrah."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Manakah yang termasuk wajib umrah menurut ulama Syafi'iyah?",
+      "options": [
+        {
+          "text": "Mandi sebelum ihram",
+          "correct": false,
+          "explanation": "Mandi sebelum ihram adalah sunah. Meninggalkannya tidak dikenai dam."
+        },
+        {
+          "text": "Berihram dari miqat",
+          "correct": true,
+          "explanation": "Benar. Berihram dari miqat dan menjauhi larangan ihram adalah wajib umrah; meninggalkannya menimbulkan kewajiban dam."
+        },
+        {
+          "text": "Tawaf tujuh putaran",
+          "correct": false,
+          "explanation": "Tawaf adalah rukun, bukan sekadar wajib. Tanpanya umrah tidak sah."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "Apa fungsi dam dalam ibadah umrah?",
+      "options": [
+        {
+          "text": "Mengganti rukun yang tertinggal",
+          "correct": false,
+          "explanation": "Rukun tidak bisa diganti dam; ia harus dikerjakan."
+        },
+        {
+          "text": "Tebusan karena meninggalkan wajib atau melanggar larangan ihram",
+          "correct": true,
+          "explanation": "Benar. Dam dan fidyah adalah tebusan atas wajib yang ditinggalkan atau larangan yang dilanggar, sementara umrah tetap sah."
+        },
+        {
+          "text": "Biaya administrasi visa umrah",
+          "correct": false,
+          "explanation": "Dam adalah istilah fikih, bukan biaya administrasi perjalanan."
+        }
+      ]
+    }
+  ],
+  "referenceIds": [
+    "b-detik-syarat-haji-umrah",
+    "b-detik-umrah",
+    "b-nu-14-larangan-ihram",
+    "b-nu-hukum-umrah-4-mazhab",
+    "b-nu-kafarat-fidyah-dam",
+    "b-nu-rukun-umrah",
+    "b-nu-rukun-wajib-syafii",
+    "b-nu-wajib-umrah",
+    "quran-2-196",
+    "quran-kemenag"
+  ],
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  },
+  "assets": []
+}

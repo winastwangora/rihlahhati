@@ -7,13 +7,22 @@ test('lesson reader: labels, references, quiz feedback, explicit completion, pro
   for (const label of ['TUJUAN', 'PRAKTIS', 'DALIL', 'REFLEKSI']) await expect(page.locator('.label-tag', { hasText: label }).first()).toBeVisible();
 
   // quiz feedback explains the answer
-  await page.getByLabel('Safa', { exact: true }).check();
+  const q1 = page.locator('.quiz__q[data-q="q1"]');
+  await q1.getByLabel('Safa', { exact: true }).check();
   await page.locator('#quiz-check').click();
   await expect(page.locator('#fb-q1')).toContainText('Belum tepat.');
-  await page.getByLabel('Marwah', { exact: true }).check();
+  await expect(page.locator('#fb-q2')).toHaveText('Belum dijawab.');
+  await q1.getByLabel('Marwah', { exact: true }).check();
   await page.locator('#quiz-check').click();
   await expect(page.locator('#fb-q1')).toContainText('Tepat.');
-  await expect(page.locator('#quiz-result')).toHaveText('1 dari 1 jawaban tepat.');
+  await expect(page.locator('#quiz-result')).toHaveText('1 dari 3 jawaban tepat.');
+
+  // verse shown with full Uthmani Arabic (lang/dir) and the official Kemenag translation
+  const dalil = page.locator('.lesson-section').filter({ hasText: 'Terjemahan Kemenag' }).first();
+  await expect(dalil.locator('[lang="ar"]')).toHaveAttribute('dir', 'rtl');
+  await expect(dalil).toContainText('Sesungguhnya Safa dan Marwah merupakan sebagian syiar');
+  // illustration with alt text
+  await expect(page.locator('.lesson-figure img')).toHaveAttribute('alt', /Safa/);
 
   // explicit completion
   await page.locator('#lesson-complete').click();
@@ -25,7 +34,7 @@ test('lesson reader: labels, references, quiz feedback, explicit completion, pro
 
   // reference opens the sources page at that entry
   await page.goto('./#/belajar/m10/lesson-m10-01');
-  await page.locator('.lesson-section').filter({ hasText: 'DALIL' }).getByRole('link').click();
+  await page.locator('.lesson-section').getByRole('link', { name: /Al-Baqarah: 158/ }).first().click();
   await expect(page.locator('#ref-quran-2-158')).toBeFocused();
 });
 
