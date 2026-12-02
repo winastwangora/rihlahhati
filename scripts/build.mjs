@@ -69,6 +69,13 @@ export async function build({ prod = false } = {}) {
     await writeFile(mapsPath, JSON.stringify(maps, null, 2) + '\n');
   }
 
+  if (!prod) {
+    // Development/preview builds must not be indexed by search engines (DRAFT content).
+    const idx = join(dist, 'index.html');
+    const html = await readFile(idx, 'utf8');
+    await writeFile(idx, html.replace('<meta name="referrer" content="no-referrer">', '<meta name="referrer" content="no-referrer">\n  <meta name="robots" content="noindex, nofollow">'));
+  }
+
   const pkg = JSON.parse(await readFile(join(root, 'package.json'), 'utf8'));
   const contentManifest = JSON.parse(await readFile(join(root, 'data/content-manifest.json'), 'utf8'));
 

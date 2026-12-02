@@ -105,6 +105,9 @@ tests/      unit/, e2e/
 
 ## Deploy
 
+**Pratinjau (GitHub Pages):** workflow `.github/workflows/pages.yml` membangun build *development* (berlabel DRAFT, `noindex`) dan menerbitkannya ke https://winastwangora.github.io/rihlahhati/ setiap push ke `main` (atau manual lewat *Run workflow*). Syarat satu kali: Settings → Pages → Source: **GitHub Actions**.
+
+
 Unggah isi `dist/` ke hosting statis HTTPS (Cloudflare Pages, GitHub Pages, Vercel). Tidak perlu rewrite. Saat ini hanya build development yang bisa dibuat, karena konten belum approved.
 
 ## Dokumen lain
