@@ -2,7 +2,6 @@
 // Schematic only; no competitive elements; no depiction of the Prophet.
 import { h, icon, fill } from '../core/dom.js';
 import { announce } from '../core/a11y.js';
-import { isDraft } from '../core/content.js';
 import { walkPosition, hasWebGL } from '../features/walk3d.js';
 
 const MODEL = './assets/models/manasik-skema.glb';
@@ -19,7 +18,7 @@ export async function sim3dView({ onLeave }) {
   const root = h('section', {},
     h('p', { class: 'meta-row' }, h('a', { href: '#/simulasi' }, 'Simulasi'), '›', '3D'),
     h('h1', {}, 'Penjelajah 3D'),
-    h('p', { class: 'banner' }, data.note, isDraft(data) ? ' (DRAFT)' : ''),
+    h('p', { class: 'banner' }, data.note),
   );
   const stage = h('div', { id: 'sim3d-stage' });
   root.append(stage);

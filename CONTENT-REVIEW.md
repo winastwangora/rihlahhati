@@ -19,7 +19,9 @@ Status `approved`/`published` wajib mengisi `reviewer` dan `reviewedAt` (dipaksa
 | `npm run validate` | Validasi schema dan referensi silang. Draft → peringatan. |
 | `npm run validate:prod` / `npm run build:prod` | **Gagal** jika ada konten wajib (`required: true` di `data/content-manifest.json`) yang belum approved. |
 
-Build development menampilkan banner dan label **DRAFT**. Runtime produksi juga menyaring item yang belum approved (`js/core/content.js`).
+Label/banner DRAFT **tidak ditampilkan** di UI (aplikasi dipakai untuk belajar pribadi); status telaah tetap dicatat di data dan gerbang `build:prod` tetap berlaku. Runtime produksi juga menyaring item yang belum approved (`js/core/content.js`).
+
+**Teks Arab wajib berharakat lengkap** (frasa, nama lokasi, doa, bagian pelajaran). Validator menolak kata Arab tanpa harakat.
 
 ## Aturan isi
 

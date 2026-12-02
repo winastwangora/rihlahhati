@@ -3,7 +3,6 @@ import { h, icon, clear, fill } from './core/dom.js';
 import { announce, focusHeading } from './core/a11y.js';
 import { loadPrefs, applyPrefs, readMirror } from './core/storage.js';
 import { registerSW, events as swEvents, applyUpdate } from './core/offline.js';
-import { getBuildInfo } from './core/content.js';
 import { routes, notFound } from './views/index.js';
 import './core/install.js';
 import { mountAudioPlayer } from './views/audio-player.js';
@@ -51,7 +50,7 @@ async function render() {
   if (token !== renderToken) { myHandlers.forEach((fn) => fn()); return; } // a newer navigation won
   leaveHandlers = myHandlers;
 
-  fill(main, await devBanner(), view);
+  fill(main, view);
   const title = main.querySelector('h1')?.textContent;
   document.title = title ? `${title} · Rihlah Hati` : 'Rihlah Hati';
   if (!firstRender) {
@@ -62,15 +61,6 @@ async function render() {
   firstRender = false;
 }
 
-async function devBanner() {
-  const info = await getBuildInfo();
-  if (info.mode === 'production') return '';
-  return h('div', { class: 'banner', role: 'note' },
-    icon('triangle-alert', { size: 'sm' }),
-    h('p', {}, h('strong', {}, 'DRAFT · Mode pengembangan. '),
-      'Konten belum ditelaah ahli dan bukan panduan ibadah yang disahkan.'),
-  );
-}
 
 function updateNetStatus() {
   const el = document.getElementById('net-status');

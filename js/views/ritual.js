@@ -1,7 +1,7 @@
 // Smart Ritual Mode (FR-05) + Tawaf & Sa'i counter UI (FR-06).
-import { h, icon, fill } from '../core/dom.js';
+import { h, icon, fill, ring, iconChip } from '../core/dom.js';
 import { announce, confirmDialog, infoDialog } from '../core/a11y.js';
-import { getRitualGuide, isDraft } from '../core/content.js';
+import { getRitualGuide } from '../core/content.js';
 import { readMirror } from '../core/storage.js';
 import { navigate } from '../router.js';
 import { MAX, canIncrement, canUndo, saiNext, saiPosition, createTapGuard } from '../features/counter.js';
@@ -46,10 +46,10 @@ export async function ritualHubView() {
     open.map((s) => sessionCard(s, true)),
     h('button', { type: 'button', id: 'start-session', class: 'btn btn--lg', onClick: start }, 'Mulai sesi umrah baru'),
     h('div', { class: 'grid-2 section-gap' },
-      h('a', { class: 'tile', href: '#/doa' }, icon('hand-heart'), h('span', {}, 'Doa & zikir')),
-      h('a', { class: 'tile', href: '#/bantuan' }, icon('life-buoy'), h('span', {}, 'Bantuan')),
-      h('a', { class: 'tile', href: '#/salat' }, icon('calendar'), h('span', {}, 'Jadwal salat')),
-      h('a', { class: 'tile', href: '#/kiblat' }, icon('compass'), h('span', {}, 'Arah kiblat')),
+      h('a', { class: 'tile', href: '#/doa', dataset: { tone: 'violet' } }, iconChip('hand-heart', 'violet'), h('span', {}, 'Doa & zikir')),
+      h('a', { class: 'tile', href: '#/bantuan', dataset: { tone: 'saffron' } }, iconChip('life-buoy', 'saffron'), h('span', {}, 'Bantuan')),
+      h('a', { class: 'tile', href: '#/salat', dataset: { tone: 'teal' } }, iconChip('clock', 'teal'), h('span', {}, 'Jadwal salat')),
+      h('a', { class: 'tile', href: '#/kiblat', dataset: { tone: 'sky' } }, iconChip('compass', 'sky'), h('span', {}, 'Arah kiblat')),
     ),
     done.length ? h('div', { class: 'section-gap' }, h('h2', {}, 'Riwayat sesi'), done.map((s) => sessionCard(s, false))) : null,
   );
@@ -181,11 +181,13 @@ export async function ritualSessionView({ params, onLeave }) {
 
     return h('div', { class: 'counter', role: 'group', aria: { labelledby: `${kind}-label` } },
       h('p', { class: 'counter__label', id: `${kind}-label` }, COUNTER_LABEL[kind]),
-      h('p', { class: 'counter__value', id: `${kind}-value`, dataset: { count: String(n) } },
-        h('span', { class: 'counter__num', aria: { hidden: 'true' } }, String(n)),
-        h('span', { class: 'counter__max', aria: { hidden: 'true' } }, `/${MAX}`),
-        h('span', { class: 'visually-hidden' }, counterText(kind, n)),
-      ),
+      h('div', { class: 'counter__dial' },
+        ring({ value: n, max: MAX, size: 196, stroke: 14, segments: MAX, label: false, tone: kind === 'tawaf' ? 'teal' : 'sky' }),
+        h('p', { class: 'counter__value', id: `${kind}-value`, dataset: { count: String(n) } },
+          h('span', { class: 'counter__num', aria: { hidden: 'true' } }, String(n)),
+          h('span', { class: 'counter__max', aria: { hidden: 'true' } }, `/${MAX}`),
+          h('span', { class: 'visually-hidden' }, counterText(kind, n)),
+        )),
       kind === 'sai'
         ? h('p', { class: 'counter__dir', id: 'sai-direction' },
           next ? `Perjalanan ke-${next.trip}: ${next.from} → ${next.to}` : 'Tujuh perjalanan selesai. Berakhir di Marwah.',
@@ -245,7 +247,7 @@ export async function ritualSessionView({ params, onLeave }) {
       ),
 
       h('div', { class: 'card ritual-step' },
-        h('p', { class: 'meta-row' }, `Tahap ${STEPS.indexOf(g.id) + 1} dari ${STEPS.length}`, '·', STEP_STATUS_LABEL[stepStatus], isDraft(g) ? h('span', { class: 'badge badge--draft' }, 'DRAFT') : null),
+        h('p', { class: 'meta-row' }, `Tahap ${STEPS.indexOf(g.id) + 1} dari ${STEPS.length}`, '·', STEP_STATUS_LABEL[stepStatus]),
         h('h2', {}, g.title),
         g.before.length ? h('details', { class: 'disclosure' }, h('summary', {}, 'Sebelum memulai'), h('ul', {}, g.before.map((t) => h('li', {}, t)))) : null,
         h('h3', {}, 'Saat ini'),

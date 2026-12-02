@@ -1,7 +1,7 @@
 // Umrah Academy (FR-02) + Hakikat path (FR-03).
-import { h, icon, fill } from '../core/dom.js';
+import { h, icon, fill, ring, iconChip } from '../core/dom.js';
 import { announce } from '../core/a11y.js';
-import { getModules, getModuleLessons, getLesson, getReferences, getReflectionPrompts, isDraft } from '../core/content.js';
+import { getModules, getModuleLessons, getLesson, getReferences, getReflectionPrompts } from '../core/content.js';
 import { listProgress, getProgress, touchLesson, setCompleted, saveQuizResult, gradeQuiz, moduleProgress } from '../features/learning.js';
 import { bookmarkButton } from './bookmark-button.js';
 import { notFoundView } from './notfound.js';
@@ -12,7 +12,8 @@ const TYPE_LABEL = {
 };
 const STATE_LABEL = { not_started: 'Belum mulai', in_progress: 'Sedang dipelajari', completed: 'Selesai' };
 
-const draftBadge = (item) => (isDraft(item) ? h('span', { class: 'badge badge--draft' }, 'DRAFT') : null);
+const draftBadge = () => null; // review labels are not shown (personal-learning build)
+const TONES = ['teal', 'sky', 'violet', 'rose', 'saffron'];
 
 /* ---------------------------------------------------------------- catalog */
 export async function catalogView({ query }) {
@@ -28,12 +29,14 @@ export async function catalogView({ query }) {
     const shown = rows.filter(({ m, p }) => (filter === 'all' || p.state === filter)
       && (!t || `${m.code} ${m.title} ${m.summary}`.toLowerCase().includes(t)));
     fill(list, shown.map(({ m, p }) => h('li', {},
-      h('a', { class: 'list-item', href: `#/belajar/${encodeURIComponent(m.id)}` },
+      h('a', { class: 'list-item module-item', href: `#/belajar/${encodeURIComponent(m.id)}`, dataset: { tone: TONES[(m.order - 1) % TONES.length] } },
+        h('span', { class: 'module-item__num', aria: { hidden: 'true' } }, m.code.slice(1)),
         h('span', { class: 'list-item__body' },
           h('span', { class: 'list-item__title' }, `${m.code} · ${m.title}`),
           h('span', { class: 'list-item__meta' }, m.summary),
           h('span', { class: 'list-item__meta' }, p.total ? `${p.completed}/${p.total} pelajaran selesai` : 'Pelajaran belum tersedia'),
         ),
+        p.total ? ring({ value: p.completed, max: p.total, size: 40, stroke: 5, label: false, tone: TONES[(m.order - 1) % TONES.length] }) : null,
         draftBadge(m),
         icon('chevron-right', { size: 'sm' }),
       ))));
@@ -57,12 +60,12 @@ export async function catalogView({ query }) {
     h('h1', {}, 'Umrah Academy'),
     h('p', { class: 'page-intro' }, 'Materi dasar dan mendalam, 5–15 menit per pelajaran.'),
     h('nav', { class: 'explore-row', aria: { label: 'Jelajah' } },
-      h('a', { class: 'tile', href: '#/simulasi' }, icon('play'), h('span', {}, 'Simulasi')),
-      h('a', { class: 'tile', href: '#/fikih' }, icon('list-checks'), h('span', {}, 'Fikih')),
-      h('a', { class: 'tile', href: '#/sirah' }, icon('map-pin'), h('span', {}, 'Sirah')),
+      h('a', { class: 'tile', href: '#/simulasi', dataset: { tone: 'sky' } }, iconChip('play', 'sky'), h('span', {}, 'Simulasi')),
+      h('a', { class: 'tile', href: '#/fikih', dataset: { tone: 'violet' } }, iconChip('list-checks', 'violet'), h('span', {}, 'Fikih')),
+      h('a', { class: 'tile', href: '#/sirah', dataset: { tone: 'saffron' } }, iconChip('map-pin', 'saffron'), h('span', {}, 'Sirah')),
     ),
     h('a', { class: 'list-item list-item--emph', href: '#/belajar/hakikat' },
-      icon('heart'),
+      iconChip('heart', 'rose'),
       h('span', { class: 'list-item__body' },
         h('span', { class: 'list-item__title' }, 'Hakikat Umrah'),
         h('span', { class: 'list-item__meta' }, 'Jalur refleksi dari persiapan hingga pulang'),

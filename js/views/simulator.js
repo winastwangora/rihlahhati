@@ -2,7 +2,7 @@
 // reduced motion respected. No scores, no competition, no depiction of the Prophet.
 import { h, fill } from '../core/dom.js';
 import { announce } from '../core/a11y.js';
-import { getRitualGuide, isDraft } from '../core/content.js';
+import { getRitualGuide } from '../core/content.js';
 import { tawafPoint, tawafLaps, TAWAF_STEPS_PER_LAP, TAWAF_POS_LABEL, SAI, saiEndpoint } from '../features/sim.js';
 import { saiTrip } from '../features/counter.js';
 
@@ -167,7 +167,7 @@ function orderSim(guide) {
 function scenarioSim(sc) {
   const fb = h('p', { class: 'sim__feedback', id: `fb-${sc.id}`, role: 'status' });
   return h('section', { class: 'card sim', id: `case-${sc.id}` },
-    h('h2', {}, `Latihan: ${sc.title}`, isDraft(sc) ? h('span', { class: 'badge badge--draft' }, 'DRAFT') : null),
+    h('h2', {}, `Latihan: ${sc.title}`),
     h('p', {}, sc.situation),
     h('div', { class: 'stack' }, sc.options.map((o, i) => h('button', {
       type: 'button', class: 'btn btn--secondary btn--block', id: `case-${sc.id}-${i}`,
@@ -183,7 +183,7 @@ export async function simulatorView({ onLeave }) {
   return h('section', {},
     h('p', { class: 'meta-row' }, h('a', { href: '#/belajar' }, 'Belajar'), '›', 'Simulasi'),
     h('h1', {}, 'Simulasi manasik'),
-    h('p', { class: 'banner' }, data.note, isDraft({ review: data.diagramReview }) ? ' (DRAFT)' : ''),
+    h('p', { class: 'banner' }, data.note),
     h('a', { class: 'list-item', href: '#/simulasi/3d', id: 'open-3d' },
       h('span', { class: 'list-item__body' }, h('span', { class: 'list-item__title' }, 'Penjelajah 3D (opsional)'), h('span', { class: 'list-item__meta' }, 'Perlu paket 3D dan WebGL'))),
     tawafSim(onLeave),

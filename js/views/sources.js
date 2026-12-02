@@ -1,5 +1,5 @@
 import { h, icon } from '../core/dom.js';
-import { getReferences, isDraft } from '../core/content.js';
+import { getReferences } from '../core/content.js';
 
 export async function sourcesView({ query, onLeave } = {}) {
   const focusRef = query?.get('ref');
@@ -14,7 +14,6 @@ export async function sourcesView({ query, onLeave } = {}) {
         r.publisher ? h('p', { class: 'list-item__meta' }, r.publisher) : null,
         r.note ? h('p', {}, r.note) : null,
         h('p', { class: 'meta-row' },
-          isDraft(r) ? h('span', { class: 'badge badge--draft' }, 'DRAFT') : null,
           r.verifiedAt ? `Diverifikasi ${r.verifiedAt}` : 'Belum diverifikasi',
         ),
         r.url ? h('a', { href: r.url, target: '_blank', rel: 'noopener noreferrer external' },

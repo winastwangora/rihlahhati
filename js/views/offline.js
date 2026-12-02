@@ -1,4 +1,4 @@
-import { h, icon, fill } from '../core/dom.js';
+import { h, icon, fill, iconChip } from '../core/dom.js';
 import { getShellStatus, events, hasActiveRitualSession } from '../core/offline.js';
 import { packageManager, getRecord, getAssetManifest } from '../core/packages-runtime.js';
 import { deriveState } from '../features/packages.js';
@@ -14,16 +14,19 @@ const LABELS = {
 
 /** Card used on Home and the offline screen. Never shows "ready" unless every file is cached. */
 export async function readinessCard({ compact = false } = {}) {
-  const card = h('div', { class: 'card', aria: { live: 'polite' } });
+  const card = h('div', { class: 'card card--row', aria: { live: 'polite' } });
   const refresh = async () => {
     const s = await getShellStatus();
     const [title, text] = LABELS[s.state] || LABELS.installing;
+    const ok = s.state === 'ready';
     fill(card,
-      h('p', { class: 'card__eyebrow' }, 'Kesiapan offline'),
-      h('h2', {}, icon(s.state === 'ready' ? 'circle-check' : 'download', { size: 'sm' }), ' ', title),
-      h('p', {}, text),
-      s.total ? h('p', { class: 'meta-row' }, `${s.cached}/${s.total} berkas · versi ${s.version}`) : null,
-      compact ? h('a', { class: 'btn btn--secondary', href: '#/offline' }, 'Detail') : null,
+      iconChip(ok ? 'shield-check' : s.state === 'unsupported' ? 'wifi-off' : 'download', ok ? 'teal' : 'saffron'),
+      h('div', { class: 'card__main' },
+        h('p', { class: 'card__eyebrow' }, 'Kesiapan offline'),
+        h('h2', {}, title),
+        h('p', {}, text),
+        s.total ? h('p', { class: 'meta-row' }, `${s.cached}/${s.total} berkas · versi ${s.version}`) : null,
+        compact ? h('a', { class: 'btn btn--secondary', href: '#/offline' }, 'Detail') : null),
     );
   };
   await refresh();

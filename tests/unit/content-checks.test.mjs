@@ -43,3 +43,10 @@ test('repo content: valid in dev, blocked in prod while drafts exist (T15)', asy
   const prod = await validateContent({ prod: true });
   assert.ok(prod.errors.some((e) => e.startsWith('PRODUCTION GATE')));
 });
+
+import { unvocalizedWords } from '../../scripts/lib/content-checks.mjs';
+test('Arabic must be vocalized for lay readers', () => {
+  assert.deepEqual(unvocalizedWords('أَيْنَ مَدْخَلُ الْمَسْجِدِ؟'), []);
+  assert.deepEqual(unvocalizedWords('أين مدخل الْمَسْجِدِ'), ['أين', 'مدخل']);
+  assert.deepEqual(unvocalizedWords('Hotel 123'), []);
+});

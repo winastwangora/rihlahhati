@@ -1,6 +1,6 @@
 // FR-15: practical Arabic phrases (offline, large display, no audio required).
 import { h, icon, fill } from '../core/dom.js';
-import { getPhrases, isDraft } from '../core/content.js';
+import { getPhrases } from '../core/content.js';
 import { normalize } from '../features/search.js';
 import { notFoundView } from './notfound.js';
 
@@ -19,7 +19,6 @@ export async function phrasesView() {
       h('p', { class: 'translit' }, p.transliteration),
       h('p', { class: 'list-item__title' }, p.indonesian),
       h('div', { class: 'meta-row' },
-        isDraft(p) ? h('span', { class: 'badge badge--draft' }, 'DRAFT') : null,
         h('a', { class: 'btn btn--secondary btn--sm', href: `#/frasa/${p.id}` }, icon('maximize', { size: 'sm' }), 'Tampilkan besar')),
     )) : h('li', { class: 'state' }, 'Tidak ada frasa yang cocok.'));
   };
@@ -49,6 +48,5 @@ export async function phraseLargeView({ params }) {
       h('p', { lang: 'ar', dir: 'rtl', class: 'help-card__ar phrase__huge' }, p.arabic),
       h('p', { class: 'help-card__id' }, p.indonesian),
       h('p', { class: 'translit' }, p.transliteration)),
-    isDraft(p) ? h('p', { class: 'field__hint' }, 'DRAFT · frasa belum diperiksa penutur bahasa Arab.') : null,
   );
 }

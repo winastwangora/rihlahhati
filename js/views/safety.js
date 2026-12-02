@@ -1,7 +1,7 @@
 // FR-11: Pilgrim Safety — help cards (offline, full screen, printable).
 import { h, icon, fill } from '../core/dom.js';
 import { getSetting, setSetting } from '../core/storage.js';
-import { getEmergency, getPhrases, isDraft } from '../core/content.js';
+import { getEmergency, getPhrases } from '../core/content.js';
 import { getActiveJourney } from '../features/journeys.js';
 import { notFoundView } from './notfound.js';
 
@@ -48,7 +48,7 @@ export async function safetyView() {
     ),
 
     h('div', { class: 'card' },
-      h('h2', {}, 'Informasi keselamatan', emergency.tipsDraft ? h('span', { class: 'badge badge--draft' }, 'DRAFT') : null),
+      h('h2', {}, 'Informasi keselamatan'),
       h('ul', {}, emergency.safetyTips.map((t) => h('li', {}, t))),
       h('p', { class: 'field__hint' }, 'Materi kesehatan bersifat edukasi, bukan pengganti tenaga kesehatan.'),
     ),
@@ -76,8 +76,7 @@ export async function safetyCardView({ params }) {
 
   const phraseBlock = (p) => (p ? h('div', { class: 'help-card__phrase' },
     h('p', { lang: 'ar', dir: 'rtl', class: 'help-card__ar' }, p.arabic),
-    h('p', { class: 'help-card__id' }, p.indonesian),
-    isDraft(p) ? h('p', { class: 'field__hint' }, 'DRAFT · frasa belum diperiksa penutur bahasa Arab.') : null) : null);
+    h('p', { class: 'help-card__id' }, p.indonesian)) : null);
 
   const hotelBlock = (label, hotel) => (hotel?.name || hotel?.nameAr ? h('div', { class: 'help-card__block' },
     h('p', { class: 'card__eyebrow' }, label),

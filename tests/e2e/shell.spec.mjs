@@ -25,10 +25,13 @@ test('app shell renders with navigation and no console errors', async ({ page })
   expect(errors).toEqual([]);
 });
 
-test('development build shows DRAFT banner', async ({ page }) => {
-  await page.goto('./#/belajar');
-  await expect(page.getByText('DRAFT · Mode pengembangan.')).toBeVisible();
-  await expect(page.locator('.badge--draft').first()).toHaveText('DRAFT');
+test('personal-learning build shows no review/DRAFT labels', async ({ page }) => {
+  for (const r of ['#/', '#/belajar', '#/belajar/m10/lesson-m10-01', '#/doa/talbiyah', '#/frasa', '#/sirah/kabah', '#/program', '#/simulasi']) {
+    await page.goto('./' + r);
+    await expect(page.locator('main h1')).toBeVisible();
+    await expect(page.locator('main')).not.toContainText(/DRAFT|PLACEHOLDER/);
+    await expect(page.locator('.badge--draft')).toHaveCount(0);
+  }
 });
 
 test('T02: offline cold start after core package is ready', async ({ browser }) => {

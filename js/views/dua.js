@@ -1,7 +1,7 @@
 // FR-07: doa & zikir catalog, detail, tasbih.
 import { h, icon, fill } from '../core/dom.js';
 import { announce, confirmDialog } from '../core/a11y.js';
-import { getDuas, getReferences, isDraft } from '../core/content.js';
+import { getDuas, getReferences } from '../core/content.js';
 import { readMirror, savePrefs, getSetting, setSetting } from '../core/storage.js';
 import { playAudio } from '../features/audio.js';
 import { bookmarkButton } from './bookmark-button.js';
@@ -39,7 +39,6 @@ export async function duaListView({ query }) {
       h('span', { class: 'list-item__body' },
         h('span', { class: 'list-item__title' }, d.title),
         h('span', { class: 'list-item__meta' }, `${CONTEXTS.find(([k]) => k === d.context)?.[1]} · ${STATUS_LABEL[d.status]}`)),
-      isDraft(d) ? h('span', { class: 'badge badge--draft' }, 'DRAFT') : null,
       icon('chevron-right', { size: 'sm' })))) : h('li', { class: 'state' }, 'Tidak ada doa yang cocok.'));
   };
   const chips = h('div', { class: 'chip-row', role: 'group', aria: { label: 'Saring menurut konteks' } },
@@ -68,7 +67,7 @@ export async function duaDetailView({ params }) {
   const refById = new Map(refs.map((r) => [r.id, r]));
   const hasText = d.arabic || d.translation;
   return h('section', {},
-    h('p', { class: 'meta-row' }, h('a', { href: '#/doa' }, 'Doa'), '›', CONTEXTS.find(([k]) => k === d.context)?.[1], isDraft(d) ? h('span', { class: 'badge badge--draft' }, 'DRAFT') : null),
+    h('p', { class: 'meta-row' }, h('a', { href: '#/doa' }, 'Doa'), '›', CONTEXTS.find(([k]) => k === d.context)?.[1]),
     h('h1', {}, d.title),
     h('p', { class: 'meta-row' }, h('span', { class: 'badge', id: 'dua-status' }, STATUS_LABEL[d.status])),
     fontControls(),
