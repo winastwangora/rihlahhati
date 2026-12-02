@@ -1,0 +1,177 @@
+{
+  "id": "lesson-m08-01",
+  "moduleId": "m08",
+  "order": 1,
+  "title": "Tawaf: Tujuh Putaran Berporos pada Allah",
+  "durationMinutes": 12,
+  "version": "1.0.0",
+  "sections": [
+    {
+      "type": "tujuan",
+      "text": "Setelah pelajaran ini, Anda dapat menyebutkan syarat sah tawaf, melaksanakan tujuh putaran dengan urutan yang benar dimulai dari Hajar Aswad, memahami sunah raml dan idtiba' bagi laki-laki, mengerjakan salat dua rakaat setelah tawaf, serta mengetahui cara menyikapi kondisi khusus.",
+      "referenceIds": []
+    },
+    {
+      "type": "ringkasan",
+      "text": "Tawaf adalah mengelilingi Ka'bah tujuh putaran, dimulai dan diakhiri sejajar Hajar Aswad, dengan Ka'bah berada di sebelah kiri sehingga arah putarannya berlawanan dengan arah jarum jam. Tawaf umrah termasuk rukun umrah. Menurut mazhab Syafi'i dan jumhur ulama, orang yang bertawaf harus suci dari hadas dan najis serta menutup aurat.",
+      "referenceIds": [
+        "b-nu-syarat-tawaf",
+        "b-nu-tata-cara-tawaf",
+        "b-nu-rukun-umrah"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Syarat sah tawaf menurut mazhab Syafi'i: 1) suci dari hadas kecil dan besar serta dari najis pada badan, pakaian, dan tempat; 2) menutup aurat; 3) memulai dari Hajar Aswad, dengan bahu kiri sejajar Hajar Aswad; 4) Ka'bah berada di sebelah kiri; 5) seluruh badan berada di luar Ka'bah, sehingga tidak melintas di dalam Hijir Ismail; 6) tujuh putaran yang diyakini; 7) dilakukan di dalam Masjidil Haram, termasuk lantai atas dan area perluasannya. Putaran yang dimulai sebelum sampai sejajar Hajar Aswad tidak dihitung. Lampu hijau atau garis penanda di area tawaf membantu jemaah mengetahui titik awal putaran.",
+      "referenceIds": [
+        "b-nu-syarat-tawaf",
+        "b-nu-tata-cara-tawaf"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Sunah-sunah tawaf. Bagi laki-laki, pada tawaf yang diikuti sa'i seperti tawaf umrah, disunahkan idtiba', yaitu meletakkan bagian tengah kain atas di bawah ketiak kanan dan menyampirkan ujungnya di atas bahu kiri sehingga bahu kanan terbuka, selama tawaf. Disunahkan pula raml, yaitu berjalan cepat dengan langkah pendek pada tiga putaran pertama, lalu berjalan biasa pada empat putaran berikutnya. Raml dan idtiba' tidak berlaku bagi perempuan. Sunah lainnya: istilam, yaitu mengusap atau mencium Hajar Aswad bila mudah, dan bila tidak mudah cukup memberi isyarat dengan tangan dari kejauhan; mengusap Rukun Yamani bila memungkinkan; serta memperbanyak zikir dan doa. Tidak ada doa khusus yang wajib per putaran; berdoalah dengan bahasa yang Anda pahami.",
+      "referenceIds": [
+        "b-detik-tawaf",
+        "b-nu-tata-cara-tawaf"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Salat dua rakaat setelah tawaf. Setelah tujuh putaran, laki-laki menutup kembali bahu kanannya, lalu salat sunah dua rakaat. Tempat yang paling utama adalah di belakang Maqam Ibrahim. Namun bila padat, salat ini boleh dikerjakan di bagian lain Masjidil Haram, bahkan di Tanah Haram. NU Online menjelaskan bahwa salat tawaf bukan rukun maupun syarat tawaf, dan para ulama mengingatkan agar tidak memaksakan diri salat di jalur orang yang sedang bertawaf. Setelah itu jemaah biasanya minum air zamzam lalu menuju Safa untuk sa'i.",
+      "referenceIds": [
+        "b-nu-shalat-tawaf-padat",
+        "b-islamqa-shalat-tawaf"
+      ]
+    },
+    {
+      "type": "dalil",
+      "text": "Perintah bertawaf disebutkan dalam QS Al-Hajj ayat 29, yang maknanya: hendaklah mereka bertawaf di sekeliling rumah tua, yaitu Baitullah. Adapun anjuran salat di Maqam Ibrahim bersumber dari QS Al-Baqarah ayat 125, yang maknanya: jadikanlah sebagian Maqam Ibrahim sebagai tempat salat. Teks Arab dan terjemahan resmi dapat dibaca pada Al-Qur'an Kemenag.",
+      "referenceIds": [
+        "quran-22-29",
+        "quran-2-125",
+        "quran-kemenag"
+      ]
+    },
+    {
+      "type": "fikih",
+      "text": "Kondisi khusus yang sering terjadi: 1) Berhadas di tengah tawaf, misalnya buang angin: hentikan tawaf, berwudu, lalu lanjutkan dari putaran yang tersisa; menurut NU Online lebih utama mengulang dari awal untuk keluar dari perbedaan pendapat. 2) Ragu jumlah putaran saat tawaf: ambil bilangan yang paling sedikit karena itulah yang diyakini. 3) Perempuan haid atau nifas: menurut jumhur ulama, termasuk mazhab Syafi'i, tidak boleh bertawaf dan menunggu sampai suci. Mazhab Hanafi tidak menjadikan suci sebagai syarat sah tawaf, dan sebagian ulama Syafi'iyah membuka kemungkinan bertaklid kepada pendapat ini dalam keadaan darurat, misalnya jadwal pulang yang tidak dapat diubah. Ini persoalan yang harus dikonsultasikan dengan pembimbing ibadah. 4) Bersentuhan kulit dengan lawan jenis bukan mahram di tengah kepadatan: dalam mazhab Syafi'i membatalkan wudu menurut pendapat yang kuat, sementara mazhab lain berpendapat tidak; NU Online menjelaskan keringanan bila tidak disengaja. 5) Lansia atau sakit boleh bertawaf dengan kursi roda atau didorong, dan raml tidak perlu dipaksakan bila padat.",
+      "referenceIds": [
+        "b-nu-hadas-saat-tawaf",
+        "b-nu-syarat-tawaf",
+        "b-nu-suci-tawaf-ikhtilaf"
+      ]
+    },
+    {
+      "type": "praktis",
+      "text": "Langkah tawaf umrah: 1) Pastikan sudah berwudu, lalu hentikan talbiyah ketika hendak memulai tawaf. 2) Laki-laki melakukan idtiba'. 3) Menuju garis sejajar Hajar Aswad, menghadap ke arahnya, berniat tawaf, lalu beristilam atau cukup mengangkat tangan kanan ke arahnya sambil bertakbir. 4) Berjalan dengan Ka'bah di sebelah kiri; laki-laki melakukan raml pada putaran satu sampai tiga bila memungkinkan. 5) Setiap melewati Hajar Aswad, hitung satu putaran dan beri isyarat kembali. 6) Setelah putaran ketujuh, tutup bahu kanan, salat dua rakaat di belakang Maqam Ibrahim atau di tempat lain yang lapang. 7) Minum zamzam, berdoa, lalu menuju Safa untuk sa'i.",
+      "referenceIds": [
+        "b-nu-tata-cara-tawaf",
+        "b-detik-tawaf",
+        "b-nu-shalat-tawaf-padat"
+      ]
+    },
+    {
+      "type": "hikmah",
+      "text": "Jutaan orang berputar mengelilingi satu pusat yang sama, seperti alam semesta yang bergerak teratur. Tawaf mengajarkan bahwa hidup seorang mukmin berporos pada Allah. Ka'bah di sebelah kiri, dekat dengan hati, menjadi pengingat agar hati senantiasa tertuju kepada-Nya. Kepadatan tawaf juga melatih kesabaran, kelembutan, dan kepedulian kepada jemaah yang lemah.",
+      "referenceIds": []
+    },
+    {
+      "type": "contoh",
+      "text": "Pak Yusuf bertawaf bersama istrinya pada jam yang sangat padat. Ia ingin melakukan raml, tetapi khawatir terpisah dan menyenggol orang lain, sehingga ia cukup mempercepat langkah sedikit tanpa mendorong. Pada putaran kelima ia ragu apakah itu putaran kelima atau keenam, maka ia menghitungnya sebagai putaran kelima. Selesai tawaf, area belakang Maqam Ibrahim penuh sesak, sehingga mereka salat dua rakaat di lantai atas yang lebih lapang.",
+      "referenceIds": [
+        "b-nu-syarat-tawaf",
+        "b-nu-shalat-tawaf-padat"
+      ]
+    },
+    {
+      "type": "refleksi",
+      "text": "Jika tawaf mengajarkan hidup yang berporos pada Allah, apa yang selama ini menjadi pusat putaran hidup saya?",
+      "referenceIds": []
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Dari mana tawaf dimulai, dan bagaimana posisi Ka'bah?",
+      "options": [
+        {
+          "text": "Dari Hajar Aswad, dengan Ka'bah di sebelah kiri",
+          "correct": true,
+          "explanation": "Benar. Tawaf dimulai sejajar Hajar Aswad dan Ka'bah berada di sebelah kiri, sehingga arah putaran berlawanan jarum jam."
+        },
+        {
+          "text": "Dari Rukun Yamani, dengan Ka'bah di sebelah kanan",
+          "correct": false,
+          "explanation": "Rukun Yamani bukan titik awal, dan Ka'bah harus berada di sebelah kiri."
+        },
+        {
+          "text": "Dari Maqam Ibrahim, arah putaran bebas",
+          "correct": false,
+          "explanation": "Titik awal adalah Hajar Aswad dan arah putaran tidak bebas."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Raml dan idtiba' disunahkan bagi siapa dan kapan?",
+      "options": [
+        {
+          "text": "Bagi semua jemaah pada setiap tawaf",
+          "correct": false,
+          "explanation": "Raml dan idtiba' tidak berlaku bagi perempuan dan tidak pada setiap tawaf."
+        },
+        {
+          "text": "Bagi laki-laki pada tawaf yang diikuti sa'i, seperti tawaf umrah; raml pada tiga putaran pertama",
+          "correct": true,
+          "explanation": "Benar. Idtiba' selama tawaf tersebut, dan raml pada putaran pertama sampai ketiga."
+        },
+        {
+          "text": "Bagi perempuan pada tawaf wada'",
+          "correct": false,
+          "explanation": "Perempuan tidak melakukan raml maupun idtiba'."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "Jika ragu apakah sudah enam atau tujuh putaran, apa yang dilakukan menurut mazhab Syafi'i?",
+      "options": [
+        {
+          "text": "Menganggapnya tujuh putaran agar cepat selesai",
+          "correct": false,
+          "explanation": "Keraguan tidak boleh diselesaikan dengan mengambil bilangan yang lebih banyak."
+        },
+        {
+          "text": "Mengambil bilangan yang lebih sedikit, yaitu enam, lalu menambah satu putaran",
+          "correct": true,
+          "explanation": "Benar. Tujuh putaran harus diyakini, sehingga diambil bilangan yang paling sedikit."
+        },
+        {
+          "text": "Membatalkan umrah dan mengulang dari ihram",
+          "correct": false,
+          "explanation": "Tidak perlu mengulang ihram; cukup menyempurnakan putaran yang kurang."
+        }
+      ]
+    }
+  ],
+  "referenceIds": [
+    "b-detik-tawaf",
+    "b-islamqa-shalat-tawaf",
+    "b-nu-hadas-saat-tawaf",
+    "b-nu-rukun-umrah",
+    "b-nu-shalat-tawaf-padat",
+    "b-nu-suci-tawaf-ikhtilaf",
+    "b-nu-syarat-tawaf",
+    "b-nu-tata-cara-tawaf",
+    "quran-2-125",
+    "quran-22-29",
+    "quran-kemenag"
+  ],
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  },
+  "assets": []
+}

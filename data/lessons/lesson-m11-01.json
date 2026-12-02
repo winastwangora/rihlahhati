@@ -1,0 +1,168 @@
+{
+  "id": "lesson-m11-01",
+  "moduleId": "m11",
+  "order": 1,
+  "title": "Tahallul: Penutup Rangkaian Umrah",
+  "durationMinutes": 9,
+  "version": "1.0.0",
+  "sections": [
+    {
+      "type": "tujuan",
+      "text": "Setelah mempelajari pelajaran ini, Anda dapat menjelaskan arti dan kedudukan tahallul dalam umrah, membedakan cara tahallul bagi laki-laki dan perempuan, mengetahui batas minimal memotong rambut menurut mazhab-mazhab, dan menutup rangkaian umrah dengan benar.",
+      "referenceIds": []
+    },
+    {
+      "type": "ringkasan",
+      "text": "Tahallul berarti keluar dari keadaan ihram, sehingga hal-hal yang sebelumnya dilarang selama ihram kembali dibolehkan. Dalam umrah, tahallul dilakukan setelah sa'i dengan mencukur atau memotong rambut kepala. Menurut pendapat yang kuat dalam mazhab Syafi'i, bercukur adalah rukun umrah yang tidak dapat diganti dengan denda; tiga mazhab lainnya menilainya wajib. Bagi laki-laki, mencukur habis lebih utama, sedangkan memendekkan juga sah. Bagi perempuan, yang disyariatkan adalah memotong sedikit ujung rambut, bukan mencukur.",
+      "referenceIds": [
+        "c-nu-tahallul-botak",
+        "c-nu-rukun-umrah",
+        "c-hadis-bukhari-1727",
+        "c-hadis-abudawud-1984"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Kedudukan dalam rangkaian umrah. Menurut mazhab Syafi'i, rukun umrah ada lima: ihram, tawaf, sa'i, mencukur atau memotong rambut, dan tertib (berurutan). Karena itu tahallul dikerjakan setelah sa'i selesai di Marwah. Berbeda dengan haji yang memiliki tahallul awal dan tahallul tsani, umrah hanya memiliki satu tahallul: setelah rambut dipotong, seluruh larangan ihram berakhir. Jemaah laki-laki boleh kembali mengenakan pakaian biasa, memakai wewangian, dan seterusnya.",
+      "referenceIds": [
+        "c-nu-rukun-umrah",
+        "c-nu-tahallul-botak"
+      ]
+    },
+    {
+      "type": "materi",
+      "text": "Batas minimal menurut mazhab. Mazhab Syafi'i: sah dengan menghilangkan sekurang-kurangnya tiga helai rambut kepala, baik dengan mencukur maupun memendekkan. Mazhab Hanafi: sekurang-kurangnya seperempat kepala. Mazhab Maliki dan Hanbali: mencakup seluruh atau umumnya rambut kepala. Walaupun tiga helai sudah sah menurut Syafi'iyah, yang lebih sempurna bagi laki-laki adalah mencukur seluruh kepala, mengikuti Nabi. Bagi perempuan, banyak ulama menganjurkan memotong kira-kira seruas ujung jari dari ujung rambut. Jemaah yang kepalanya sudah botak tidak perlu menunggu rambut tumbuh; ia disunahkan menjalankan alat cukur di atas kepalanya sebagai simbol.",
+      "referenceIds": [
+        "c-islamqa-ukuran-cukur",
+        "c-nu-tahallul-botak"
+      ]
+    },
+    {
+      "type": "dalil",
+      "text": "QS Al-Fath ayat 27 menyebut janji Allah bahwa kaum mukmin akan memasuki Masjidil Haram dengan aman, sebagian mencukur rambut kepala dan sebagian memendekkannya; ayat ini menunjukkan bahwa kedua cara itu dikenal dalam ibadah di Tanah Suci. Dalam hadis riwayat Bukhari (no. 1727) dan Muslim dari Ibnu Umar, Rasulullah berdoa: Ya Allah, rahmatilah orang-orang yang mencukur. Para sahabat bertanya, dan orang-orang yang memendekkan? Beliau mengulang doa untuk yang mencukur, lalu pada kali berikutnya menyertakan yang memendekkan. Hadis ini menjadi dasar bahwa bagi laki-laki mencukur lebih utama. Adapun bagi perempuan, Ibnu Abbas meriwayatkan sabda Nabi bahwa perempuan tidak dikenai cukur, yang ada bagi mereka hanyalah memendekkan (HR Abu Dawud no. 1984). Teks Arab tidak dicantumkan karena belum dapat disalin langsung dari sumber resmi yang bervokal.",
+      "referenceIds": [
+        "quran-48-27",
+        "c-hadis-bukhari-1727",
+        "c-hadis-abudawud-1984"
+      ]
+    },
+    {
+      "type": "fikih",
+      "text": "Beberapa catatan fikih yang sering ditanyakan. Pertama, yang dihitung adalah rambut kepala; memotong kuku, kumis, atau rambut di bagian tubuh lain tidak menggantikan tahallul. Kedua, memotong rambut sebelum waktunya, misalnya sebelum sa'i selesai, termasuk melanggar larangan ihram, sehingga jemaah perlu menanyakan konsekuensinya kepada pembimbing ibadah. Ketiga, karena dalam mazhab Syafi'i bercukur adalah rukun, umrah belum selesai sebelum rambut dipotong, walaupun tawaf dan sa'i sudah dikerjakan. Keempat, perbedaan batas minimal antarmazhab adalah perbedaan ijtihad yang diakui; jemaah Indonesia umumnya mengikuti mazhab Syafi'i, tetapi memotong lebih banyak dari tiga helai adalah sikap hati-hati yang keluar dari perbedaan pendapat. Bila ragu, ikutilah arahan pembimbing manasik rombongan Anda.",
+      "referenceIds": [
+        "c-nu-tahallul-botak",
+        "c-islamqa-ukuran-cukur",
+        "c-nu-rukun-umrah"
+      ]
+    },
+    {
+      "type": "praktis",
+      "text": "Langkah tahallul umrah: 1) Pastikan sa'i sudah genap tujuh perjalanan dan berakhir di Marwah. 2) Laki-laki: cukur habis di tempat cukur di sekitar Masjidil Haram, atau bila memilih memendekkan, potonglah rambut dari berbagai bagian kepala, jangan hanya satu sisi. 3) Perempuan: kumpulkan ujung rambut lalu potong kira-kira seruas jari, di tempat tertutup agar aurat tetap terjaga, dibantu suami, mahram, atau sesama perempuan. 4) Mulailah dari sisi kanan kepala bila memungkinkan. 5) Jangan memotong rambut sebelum sa'i selesai, karena itu termasuk larangan ihram. 6) Setelah rambut dipotong, ucapkan syukur; umrah Anda telah selesai dan larangan ihram berakhir.",
+      "referenceIds": [
+        "c-nu-rukun-umrah",
+        "c-islamqa-ukuran-cukur",
+        "c-hadis-bukhari-1727"
+      ]
+    },
+    {
+      "type": "hikmah",
+      "text": "Mencukur rambut adalah tanda kerendahan hati: seseorang rela melepaskan sesuatu yang biasa ia rawat demi menaati Allah. Rambut yang dipotong menjadi simbol menanggalkan keadaan lama dan memulai lembaran baru setelah umrah. Doa Nabi yang diulang untuk orang yang mencukur menunjukkan bahwa pengorbanan kecil yang ikhlas bernilai besar di sisi Allah.",
+      "referenceIds": [
+        "c-hadis-bukhari-1727"
+      ]
+    },
+    {
+      "type": "contoh",
+      "text": "Pak Rudi ragu antara mencukur habis atau memendekkan rambutnya. Setelah mengingat doa Nabi untuk orang yang mencukur, ia memilih mencukur habis di tempat cukur dekat Marwah. Istrinya, Bu Rina, kembali ke kamar hotel dan meminta Pak Rudi memotong sedikit ujung rambutnya yang telah dikumpulkan. Teman sekamarnya yang botak cukup menjalankan alat cukur di atas kepalanya. Ketiganya lalu berganti pakaian dengan tenang karena umrah mereka telah selesai.",
+      "referenceIds": [
+        "c-hadis-bukhari-1727",
+        "c-islamqa-ukuran-cukur",
+        "c-nu-tahallul-botak"
+      ]
+    },
+    {
+      "type": "refleksi",
+      "text": "Kebiasaan lama apa yang ingin saya tinggalkan bersama potongan rambut saat tahallul, dan kebiasaan baik apa yang ingin saya mulai setelah pulang?",
+      "referenceIds": []
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Menurut mazhab Syafi'i, berapa batas minimal rambut yang dipotong agar tahallul sah?",
+      "options": [
+        {
+          "text": "Tiga helai rambut kepala",
+          "correct": true,
+          "explanation": "Syafi'iyah menyatakan tahallul sah dengan sekurang-kurangnya tiga helai rambut, meski mencukur seluruh kepala lebih utama bagi laki-laki."
+        },
+        {
+          "text": "Seperempat kepala",
+          "correct": false,
+          "explanation": "Seperempat kepala adalah pendapat mazhab Hanafi."
+        },
+        {
+          "text": "Tidak perlu memotong rambut, cukup berniat",
+          "correct": false,
+          "explanation": "Menurut pendapat kuat mazhab Syafi'i, bercukur adalah rukun umrah yang tidak dapat ditinggalkan."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Bagaimana tahallul yang disyariatkan bagi perempuan?",
+      "options": [
+        {
+          "text": "Mencukur habis seperti laki-laki",
+          "correct": false,
+          "explanation": "Hadis riwayat Abu Dawud menyebut perempuan tidak dikenai cukur; yang disyariatkan adalah memendekkan."
+        },
+        {
+          "text": "Memotong sedikit ujung rambut, kira-kira seruas jari",
+          "correct": true,
+          "explanation": "Perempuan memendekkan rambut; ukuran seruas jari dianjurkan banyak ulama."
+        },
+        {
+          "text": "Perempuan tidak perlu bertahallul",
+          "correct": false,
+          "explanation": "Perempuan juga bertahallul dengan memendekkan rambut."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "Kapan tahallul umrah dilakukan?",
+      "options": [
+        {
+          "text": "Sebelum tawaf",
+          "correct": false,
+          "explanation": "Memotong rambut sebelum menyelesaikan rukun lainnya melanggar larangan ihram dan merusak urutan (tertib)."
+        },
+        {
+          "text": "Setelah sa'i selesai di Marwah",
+          "correct": true,
+          "explanation": "Urutan rukun umrah: ihram, tawaf, sa'i, lalu mencukur atau memotong rambut."
+        },
+        {
+          "text": "Di antara perjalanan keenam dan ketujuh sa'i",
+          "correct": false,
+          "explanation": "Sa'i harus disempurnakan tujuh perjalanan terlebih dahulu."
+        }
+      ]
+    }
+  ],
+  "referenceIds": [
+    "c-nu-tahallul-botak",
+    "c-nu-rukun-umrah",
+    "c-hadis-bukhari-1727",
+    "c-hadis-abudawud-1984",
+    "c-islamqa-ukuran-cukur",
+    "quran-48-27"
+  ],
+  "review": {
+    "status": "draft",
+    "reviewer": null,
+    "reviewedAt": null
+  },
+  "assets": []
+}

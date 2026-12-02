@@ -75,7 +75,7 @@ export function checkDecisionTree(tree) {
  * Returns the words that have none. Pure.
  */
 export function unvocalizedWords(text) {
-  const HARAKAT = /[ً-ْٰ]/;
+  const HARAKAT = /[\u064B-\u0652\u0670\u06D6-\u06ED]/; // harakat + Uthmani Qur'anic marks
   return String(text ?? '')
     .split(/[\s،؟.!,:;]+/)
     .filter((w) => /[ء-ي]/.test(w))
