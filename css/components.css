@@ -195,7 +195,7 @@ fieldset.field legend { padding: 0; }
   border: 2px solid var(--border); border-radius: var(--radius-pill); cursor: pointer; background: var(--surface);
   transition: border-color var(--dur), background var(--dur);
 }
-.segmented input { width: 20px; height: 20px; accent-color: var(--primary-fill); margin: 0; }
+.segmented input { width: 20px; height: 20px; flex: none; accent-color: var(--primary-fill); margin: 0; }
 .segmented label:has(input:checked) { border-color: var(--primary); background: var(--primary-soft); }
 .switch-row {
   display: flex; align-items: center; justify-content: space-between; gap: var(--s-4);

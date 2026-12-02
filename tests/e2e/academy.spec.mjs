@@ -21,6 +21,11 @@ test('lesson reader: labels, references, quiz feedback, explicit completion, pro
   const dalil = page.locator('.lesson-section').filter({ hasText: 'Terjemahan Kemenag' }).first();
   await expect(dalil.locator('[lang="ar"]')).toHaveAttribute('dir', 'rtl');
   await expect(dalil).toContainText('Sesungguhnya Safa dan Marwah merupakan sebagian syiar');
+  // radio buttons keep their size when an option label wraps (phone width)
+  await page.setViewportSize({ width: 360, height: 740 });
+  const sizes = await page.locator('#quiz input[type="radio"]').evaluateAll((els) => els.map((e) => Math.round(e.getBoundingClientRect().width)));
+  expect(new Set(sizes).size).toBe(1);
+  await page.setViewportSize({ width: 1280, height: 720 });
   // illustration with alt text
   await expect(page.locator('.lesson-figure img')).toHaveAttribute('alt', /Safa/);
 
